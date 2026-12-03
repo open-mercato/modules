@@ -1,7 +1,7 @@
 {
   "locator": "npm:@freighttech/terminal-tracking",
   "version": "0.7.7",
-  "computedAt": "2026-12-03T00:30:19Z",
+  "computedAt": "2026-12-03T01:28:36Z",
   "identity": {
     "type": "community",
     "typeReason": "No repository; npm scope @freighttech is listed in policy/community.yml.",
@@ -27,9 +27,9 @@
   },
   "signals": {
     "receipt": {
-      "0.10": "untested",
+      "0.10": "quarantine",
       "0.9": "untested",
-      "next": "untested"
+      "next": "quarantine"
     },
     "fit": {
       "0.10": "ok",
@@ -133,7 +133,7 @@
         },
         {
           "code": "NOT_VERIFIED",
-          "text": "No receipt for 0.7.7 on 0.10 yet; the receipt is for 0.7.5 (broken at typecheck, 25 Nov)."
+          "text": "Not yet tested in a new app on 0.10. In isolation (empty preset): in the age gate on 3 Dec."
         }
       ],
       "until": "2026-12-07"
@@ -169,7 +169,7 @@
         },
         {
           "code": "NOT_VERIFIED",
-          "text": "No receipt for 0.7.7 on next yet; the receipt is for 0.7.5 (broken at typecheck, 30 Nov)."
+          "text": "Not yet tested in a new app on next. In isolation (empty preset): in the age gate on 3 Dec."
         }
       ],
       "until": "2026-12-07"
