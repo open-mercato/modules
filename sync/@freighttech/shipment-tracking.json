@@ -1,23 +1,23 @@
 {
   "locator": "npm:@freighttech/shipment-tracking",
-  "checkedAt": "2026-11-30T15:29:34Z",
+  "checkedAt": "2026-12-03T18:28:49Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@freighttech/shipment-tracking",
     "distTags": {
-      "latest": "0.10.1"
+      "latest": "0.10.4"
     },
-    "latestStable": "0.10.1",
-    "previousStable": "0.10.0",
+    "latestStable": "0.10.4",
+    "previousStable": "0.10.1",
     "preview": null,
     "publishedAt": {
-      "0.10.1": "2026-11-05T13:12:11Z",
-      "0.10.0": "2026-11-05T12:32:58Z"
+      "0.10.4": "2026-12-03T13:36:05Z",
+      "0.10.1": "2026-11-05T13:12:11Z"
     },
     "deprecated": null,
     "license": "MIT",
     "repositoryUrl": null,
-    "gitHead": "ff7ab601ec856db7bdb234abdc4d8ece43843aaa",
+    "gitHead": "94505644e9a39401cee158304370b17cea796fbc",
     "keywords": [],
     "maintainers": [
       "fto-admin"
@@ -47,20 +47,28 @@
     },
     "dependencies": {},
     "installScripts": [],
-    "integrity": "sha512-M3NVpGOhDPwASoyR72LHV/XwdqKQDoo8sCGUPdv+0nykdbrN43QYgpRup/MacvUXZ3d76QsLZ9uprAJ4M+vpJw==",
-    "tarball": "https://registry.npmjs.org/@freighttech/shipment-tracking/-/shipment-tracking-0.10.1.tgz"
+    "integrity": "sha512-pL3rTty1ypxqEQA47Fo5IuaNwFlCQdW/Igf4IZ0Lhl2EzoqZDmiJF/urVkW7gWCsxF4PRz9NRkQP/uQC/bQMVA==",
+    "tarball": "https://registry.npmjs.org/@freighttech/shipment-tracking/-/shipment-tracking-0.10.4.tgz"
   },
   "github": {
     "repo": "FreightTech/open-mercato-modules",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-11-25T11:06:27Z",
+    "pushedAt": "2026-12-03T13:36:20Z",
     "defaultBranch": "main",
     "stars": 2,
     "license": "MIT",
     "topics": [],
     "ownerType": "Organization",
     "tags": [
+      {
+        "name": "terminal-tracking-v0.7.7",
+        "sha": "25797e5acec3fd29e1003c886b24d09f4ff87919"
+      },
+      {
+        "name": "terminal-tracking-v0.7.6",
+        "sha": "d94893d3a784a9d36159d1d09f228024e328e3a4"
+      },
       {
         "name": "terminal-tracking-v0.7.1",
         "sha": "7489abb5da337ff6b33cc966080c65372b715083"
@@ -96,6 +104,6 @@
   "advisories": [],
   "type": "community",
   "typeReason": "No repository; npm scope @freighttech is listed in policy/community.yml.",
-  "downloads30d": 1339,
+  "downloads30d": 1361,
   "errors": []
 }

@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-03T12:28:53Z",
+  "at": "2026-12-03T18:28:49Z",
   "entries": {
     "github:Chmarusso/open-mercato-enrichment-treg": {
       "downloads30d": null,
@@ -26,7 +26,7 @@
       "stars": 2
     },
     "npm:@freighttech/shipment-tracking": {
-      "downloads30d": 1339,
+      "downloads30d": 1361,
       "stars": 2
     },
     "npm:@freighttech/terminal-tracking": {

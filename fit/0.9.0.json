@@ -1,6 +1,6 @@
 {
   "om": "0.9.0",
-  "computedAt": "2026-12-03T12:30:11.642Z",
+  "computedAt": "2026-12-03T18:30:23.043Z",
   "driftAgainst": "0.10.1",
   "cells": {
     "github:fullstackhouse/open-mercato-client-auth@0.4.0": {
@@ -806,6 +806,27 @@
     "npm:@freighttech/shipment-tracking@0.10.1": {
       "status": "drift",
       "checked": 37,
+      "missing": [],
+      "drift": [
+        "@open-mercato/core/modules/audit_logs/data/entities#ActionLog",
+        "@open-mercato/shared/lib/commands#CommandBus",
+        "@open-mercato/shared/lib/commands#CommandHandler",
+        "@open-mercato/shared/lib/commands#CommandRuntimeContext",
+        "@open-mercato/shared/modules/notifications/types#NotificationTypeDefinition",
+        "@open-mercato/shared/modules/registry#ModuleCli",
+        "@open-mercato/shared/modules/registry#ModuleInfo",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig"
+      ],
+      "declared": {
+        "range": "0.9.0",
+        "kind": "exact-pin",
+        "satisfied": true
+      },
+      "hostDuplicates": []
+    },
+    "npm:@freighttech/shipment-tracking@0.10.4": {
+      "status": "drift",
+      "checked": 40,
       "missing": [],
       "drift": [
         "@open-mercato/core/modules/audit_logs/data/entities#ActionLog",

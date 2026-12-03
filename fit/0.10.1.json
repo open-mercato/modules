@@ -1,6 +1,6 @@
 {
   "om": "0.10.1",
-  "computedAt": "2026-12-03T12:30:11.642Z",
+  "computedAt": "2026-12-03T18:30:23.043Z",
   "driftAgainst": "0.10.1",
   "cells": {
     "github:fullstackhouse/open-mercato-client-auth@0.4.0": {
@@ -426,6 +426,18 @@
     "npm:@freighttech/shipment-tracking@0.10.1": {
       "status": "ok",
       "checked": 37,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": "0.9.0",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@freighttech/shipment-tracking@0.10.4": {
+      "status": "ok",
+      "checked": 40,
       "missing": [],
       "drift": [],
       "declared": {
