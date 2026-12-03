@@ -1,12 +1,12 @@
 {
   "locator": "npm:@open-mercato/web-research-firecrawl",
-  "checkedAt": "2026-12-02T21:30:58Z",
+  "checkedAt": "2026-12-03T00:28:43Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@open-mercato/web-research-firecrawl",
     "distTags": {
       "latest": "0.10.1",
-      "develop": "0.11.1-develop.9003.1.ce86c31a07"
+      "develop": "0.11.1-develop.9010.1.2ee64f97fa"
     },
     "latestStable": "0.10.1",
     "previousStable": "0.10.0",
@@ -38,7 +38,7 @@
     "repo": "open-mercato/open-mercato",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-02T21:29:04Z",
+    "pushedAt": "2026-12-02T23:13:07Z",
     "defaultBranch": "main",
     "stars": 1982,
     "license": "MIT",
