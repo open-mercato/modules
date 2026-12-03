@@ -1,7 +1,7 @@
 {
   "locator": "npm:@open-mercato/channel-imap",
   "version": "0.10.1",
-  "computedAt": "2026-12-03T00:30:19Z",
+  "computedAt": "2026-12-03T12:30:13Z",
   "identity": {
     "type": "official",
     "typeReason": "Scope @open-mercato.",
@@ -168,7 +168,7 @@
   "evaluated": {
     "0.10": "0.10.1",
     "0.9": "0.9.0",
-    "next": "0.11.1-develop.9010.1.2ee64f97fa"
+    "next": "0.11.1-develop.9013.1.65f330a5df"
   },
   "verdictPreset": "classic"
 }

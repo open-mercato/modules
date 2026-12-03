@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T06:28:40.022Z",
-  "next": "0.11.1-develop.9010.1.2ee64f97fa",
+  "generatedAt": "2026-12-03T12:30:12.578Z",
+  "next": "0.11.1-develop.9013.1.65f330a5df",
   "base": "0.10.1",
-  "summary": "16 of 16 modules outside the @open-mercato scope use APIs that changed since 0.10.1. 12 break statically. Receipts on next: 0 verified, 0 broken.",
+  "summary": "16 of 16 modules outside the @open-mercato scope use APIs that changed since 0.10.1. 13 break statically. Receipts on next: 0 verified, 0 broken.",
   "changedApis": [
     {
       "symbol": "@open-mercato/shared/lib/di/container#createRequestContainer",
@@ -75,6 +75,56 @@
       ]
     },
     {
+      "symbol": "@open-mercato/ui/backend/utils/apiCall",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/billing",
+        "npm:@dainamite/cpq",
+        "npm:@dainamite/cpq-billing-connector",
+        "npm:@fastwhitecat/integration-ksef-direct",
+        "npm:@northbound-run/channel-cloudflare-email",
+        "npm:@piotrkarwatka/marketing-consents",
+        "npm:@piotrkarwatka/visits"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/primitives/button",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/billing",
+        "npm:@dainamite/cpq",
+        "npm:@dainamite/cpq-billing-connector",
+        "npm:@fastwhitecat/integration-ksef-direct",
+        "npm:@northbound-run/channel-cloudflare-email",
+        "npm:@piotrkarwatka/marketing-consents",
+        "npm:@piotrkarwatka/visits"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/backend/FlashMessages",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/billing",
+        "npm:@dainamite/cpq",
+        "npm:@dainamite/cpq-billing-connector",
+        "npm:@fastwhitecat/integration-ksef-direct",
+        "npm:@northbound-run/channel-cloudflare-email",
+        "npm:@piotrkarwatka/marketing-consents"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/primitives/dialog",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/billing",
+        "npm:@dainamite/cpq",
+        "npm:@fastwhitecat/integration-ksef-direct",
+        "npm:@northbound-run/channel-cloudflare-email",
+        "npm:@piotrkarwatka/marketing-consents",
+        "npm:@piotrkarwatka/visits"
+      ]
+    },
+    {
       "symbol": "@open-mercato/core/modules/directory/utils/organizationScope",
       "change": "removed",
       "modules": [
@@ -97,14 +147,58 @@
       ]
     },
     {
-      "symbol": "@open-mercato/ui/backend/injection/useGuardedMutation#useGuardedMutation",
-      "change": "signature",
+      "symbol": "@open-mercato/ui/backend/DataTable",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/billing",
+        "npm:@dainamite/cpq",
+        "npm:@fastwhitecat/integration-ksef-direct",
+        "npm:@piotrkarwatka/marketing-consents",
+        "npm:@piotrkarwatka/visits"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/backend/injection/useGuardedMutation",
+      "change": "removed",
       "modules": [
         "npm:@dainamite/billing",
         "npm:@dainamite/cpq-billing-connector",
         "npm:@fastwhitecat/integration-ksef-direct",
         "npm:@northbound-run/channel-cloudflare-email",
         "npm:@piotrkarwatka/marketing-consents"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/backend/Page",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/billing",
+        "npm:@dainamite/cpq",
+        "npm:@fastwhitecat/integration-ksef-direct",
+        "npm:@piotrkarwatka/marketing-consents",
+        "npm:@piotrkarwatka/visits"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/primitives/alert",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/billing",
+        "npm:@dainamite/cpq",
+        "npm:@dainamite/cpq-billing-connector",
+        "npm:@fastwhitecat/integration-ksef-direct",
+        "npm:@piotrkarwatka/marketing-consents"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/primitives/input",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/billing",
+        "npm:@dainamite/cpq",
+        "npm:@dainamite/cpq-billing-connector",
+        "npm:@fastwhitecat/integration-ksef-direct",
+        "npm:@northbound-run/channel-cloudflare-email"
       ]
     },
     {
@@ -115,6 +209,26 @@
         "npm:@dainamite/billing",
         "npm:@dainamite/cpq",
         "npm:@fastwhitecat/integration-ksef-direct"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/backend/detail",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/billing",
+        "npm:@dainamite/cpq-billing-connector",
+        "npm:@fastwhitecat/integration-ksef-direct",
+        "npm:@piotrkarwatka/marketing-consents"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/backend/RowActions",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/billing",
+        "npm:@dainamite/cpq",
+        "npm:@piotrkarwatka/marketing-consents",
+        "npm:@piotrkarwatka/visits"
       ]
     },
     {
@@ -169,6 +283,60 @@
         "npm:@fullstackhouse/open-mercato-data-sync-durable",
         "npm:@northbound-run/channel-cloudflare-email",
         "npm:@piotrkarwatka/marketing-consents"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/backend/FilterBar",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/billing",
+        "npm:@dainamite/cpq",
+        "npm:@piotrkarwatka/marketing-consents"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/primitives/checkbox",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/billing",
+        "npm:@dainamite/cpq",
+        "npm:@piotrkarwatka/marketing-consents"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/primitives/icon-button",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/billing",
+        "npm:@dainamite/cpq",
+        "npm:@fastwhitecat/integration-ksef-direct"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/primitives/label",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/cpq-billing-connector",
+        "npm:@northbound-run/channel-cloudflare-email",
+        "npm:@piotrkarwatka/marketing-consents"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/primitives/select",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/billing",
+        "npm:@dainamite/cpq",
+        "npm:@dainamite/cpq-billing-connector"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/primitives/status-badge",
+      "change": "removed",
+      "modules": [
+        "npm:@fastwhitecat/integration-ksef-direct",
+        "npm:@piotrkarwatka/marketing-consents",
+        "npm:@piotrkarwatka/visits"
       ]
     },
     {
@@ -281,6 +449,78 @@
       "modules": [
         "npm:@dainamite/billing",
         "npm:@northbound-run/sync-shopify"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/backend/confirm-dialog",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/billing",
+        "npm:@dainamite/cpq"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/backend/forms",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/billing",
+        "npm:@dainamite/cpq"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/primitives/date-format",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/billing",
+        "npm:@dainamite/cpq"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/primitives/radio",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/billing",
+        "npm:@dainamite/cpq-billing-connector"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/primitives/segmented-control",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/billing",
+        "npm:@dainamite/cpq"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/primitives/tabs",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/billing",
+        "npm:@dainamite/cpq"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/primitives/tag",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/billing",
+        "npm:@dainamite/cpq"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/primitives/textarea",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/billing",
+        "npm:@dainamite/cpq"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/primitives/tooltip",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/billing",
+        "npm:@dainamite/cpq"
       ]
     },
     {
@@ -802,17 +1042,122 @@
       ]
     },
     {
-      "symbol": "@open-mercato/ui/backend/CrudForm#CrudForm",
-      "change": "signature",
+      "symbol": "@open-mercato/ui/backend/CrudForm",
+      "change": "removed",
       "modules": [
         "npm:@piotrkarwatka/marketing-consents"
       ]
     },
     {
-      "symbol": "@open-mercato/ui/backend/RowActions#RowActionItem",
-      "change": "signature",
+      "symbol": "@open-mercato/ui/backend/forms/ActionsDropdown",
+      "change": "removed",
       "modules": [
         "npm:@dainamite/cpq"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/backend/forms/FormHeader",
+      "change": "removed",
+      "modules": [
+        "npm:@piotrkarwatka/marketing-consents"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/backend/injection/InjectionSpot",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/cpq"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/backend/injection/useAppEvent",
+      "change": "removed",
+      "modules": [
+        "npm:@fastwhitecat/integration-ksef-direct"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/backend/inputs",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/billing"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/backend/SectionHeader",
+      "change": "removed",
+      "modules": [
+        "npm:@fastwhitecat/integration-ksef-direct"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/backend/utils/crud",
+      "change": "removed",
+      "modules": [
+        "npm:@piotrkarwatka/marketing-consents"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/backend/utils/serverErrors",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/billing"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/hooks/useDialogKeyHandler",
+      "change": "removed",
+      "modules": [
+        "npm:@piotrkarwatka/marketing-consents"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/primitives/form-field",
+      "change": "removed",
+      "modules": [
+        "npm:@fastwhitecat/integration-ksef-direct"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/primitives/kbd",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/billing"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/primitives/password-input",
+      "change": "removed",
+      "modules": [
+        "npm:@northbound-run/channel-cloudflare-email"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/primitives/radio-field",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/billing"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/primitives/spinner",
+      "change": "removed",
+      "modules": [
+        "npm:@fastwhitecat/integration-ksef-direct"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/primitives/switch",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/billing"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ui/primitives/table",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/billing"
       ]
     }
   ],
@@ -833,7 +1178,37 @@
         "@open-mercato/core/modules/attachments/data/entities",
         "@open-mercato/core/modules/attachments/lib/createFromBuffer",
         "@open-mercato/core/modules/attachments/lib/drivers",
-        "@open-mercato/core/modules/directory/data/entities"
+        "@open-mercato/core/modules/directory/data/entities",
+        "@open-mercato/ui/backend/confirm-dialog",
+        "@open-mercato/ui/backend/DataTable",
+        "@open-mercato/ui/backend/detail",
+        "@open-mercato/ui/backend/FilterBar",
+        "@open-mercato/ui/backend/FlashMessages",
+        "@open-mercato/ui/backend/forms",
+        "@open-mercato/ui/backend/injection/useGuardedMutation",
+        "@open-mercato/ui/backend/inputs",
+        "@open-mercato/ui/backend/Page",
+        "@open-mercato/ui/backend/RowActions",
+        "@open-mercato/ui/backend/utils/apiCall",
+        "@open-mercato/ui/backend/utils/serverErrors",
+        "@open-mercato/ui/primitives/alert",
+        "@open-mercato/ui/primitives/button",
+        "@open-mercato/ui/primitives/checkbox",
+        "@open-mercato/ui/primitives/date-format",
+        "@open-mercato/ui/primitives/dialog",
+        "@open-mercato/ui/primitives/icon-button",
+        "@open-mercato/ui/primitives/input",
+        "@open-mercato/ui/primitives/kbd",
+        "@open-mercato/ui/primitives/radio",
+        "@open-mercato/ui/primitives/radio-field",
+        "@open-mercato/ui/primitives/segmented-control",
+        "@open-mercato/ui/primitives/select",
+        "@open-mercato/ui/primitives/switch",
+        "@open-mercato/ui/primitives/table",
+        "@open-mercato/ui/primitives/tabs",
+        "@open-mercato/ui/primitives/tag",
+        "@open-mercato/ui/primitives/textarea",
+        "@open-mercato/ui/primitives/tooltip"
       ]
     },
     {
@@ -852,20 +1227,69 @@
         "@open-mercato/core/modules/feature_toggles/data/entities",
         "@open-mercato/core/modules/feature_toggles/lib/feature-flag-check",
         "@open-mercato/core/modules/sales/data/entities",
-        "@open-mercato/core/modules/sales/services/salesDocumentNumberGenerator"
+        "@open-mercato/core/modules/sales/services/salesDocumentNumberGenerator",
+        "@open-mercato/ui/backend/confirm-dialog",
+        "@open-mercato/ui/backend/DataTable",
+        "@open-mercato/ui/backend/FilterBar",
+        "@open-mercato/ui/backend/FlashMessages",
+        "@open-mercato/ui/backend/forms",
+        "@open-mercato/ui/backend/forms/ActionsDropdown",
+        "@open-mercato/ui/backend/injection/InjectionSpot",
+        "@open-mercato/ui/backend/Page",
+        "@open-mercato/ui/backend/RowActions",
+        "@open-mercato/ui/backend/utils/apiCall",
+        "@open-mercato/ui/primitives/alert",
+        "@open-mercato/ui/primitives/button",
+        "@open-mercato/ui/primitives/checkbox",
+        "@open-mercato/ui/primitives/date-format",
+        "@open-mercato/ui/primitives/dialog",
+        "@open-mercato/ui/primitives/icon-button",
+        "@open-mercato/ui/primitives/input",
+        "@open-mercato/ui/primitives/segmented-control",
+        "@open-mercato/ui/primitives/select",
+        "@open-mercato/ui/primitives/tabs",
+        "@open-mercato/ui/primitives/tag",
+        "@open-mercato/ui/primitives/textarea",
+        "@open-mercato/ui/primitives/tooltip"
       ]
     },
     {
       "locator": "npm:@dainamite/cpq-billing-connector",
       "missing": [
         "@open-mercato/core/modules/directory/utils/organizationScope",
-        "@open-mercato/core/modules/notifications/lib/notificationService"
+        "@open-mercato/core/modules/notifications/lib/notificationService",
+        "@open-mercato/ui/backend/detail",
+        "@open-mercato/ui/backend/FlashMessages",
+        "@open-mercato/ui/backend/injection/useGuardedMutation",
+        "@open-mercato/ui/backend/utils/apiCall",
+        "@open-mercato/ui/primitives/alert",
+        "@open-mercato/ui/primitives/button",
+        "@open-mercato/ui/primitives/input",
+        "@open-mercato/ui/primitives/label",
+        "@open-mercato/ui/primitives/radio",
+        "@open-mercato/ui/primitives/select"
       ]
     },
     {
       "locator": "npm:@fastwhitecat/integration-ksef-direct",
       "missing": [
-        "@open-mercato/core/modules/directory/data/entities"
+        "@open-mercato/core/modules/directory/data/entities",
+        "@open-mercato/ui/backend/DataTable",
+        "@open-mercato/ui/backend/detail",
+        "@open-mercato/ui/backend/FlashMessages",
+        "@open-mercato/ui/backend/injection/useAppEvent",
+        "@open-mercato/ui/backend/injection/useGuardedMutation",
+        "@open-mercato/ui/backend/Page",
+        "@open-mercato/ui/backend/SectionHeader",
+        "@open-mercato/ui/backend/utils/apiCall",
+        "@open-mercato/ui/primitives/alert",
+        "@open-mercato/ui/primitives/button",
+        "@open-mercato/ui/primitives/dialog",
+        "@open-mercato/ui/primitives/form-field",
+        "@open-mercato/ui/primitives/icon-button",
+        "@open-mercato/ui/primitives/input",
+        "@open-mercato/ui/primitives/spinner",
+        "@open-mercato/ui/primitives/status-badge"
       ]
     },
     {
@@ -951,7 +1375,15 @@
         "@open-mercato/core/modules/inbox_ops/data/entities",
         "@open-mercato/core/modules/inbox_ops/events",
         "@open-mercato/core/modules/inbox_ops/lib/htmlToPlainText",
-        "@open-mercato/core/modules/integrations/lib/credentials-service"
+        "@open-mercato/core/modules/integrations/lib/credentials-service",
+        "@open-mercato/ui/backend/FlashMessages",
+        "@open-mercato/ui/backend/injection/useGuardedMutation",
+        "@open-mercato/ui/backend/utils/apiCall",
+        "@open-mercato/ui/primitives/button",
+        "@open-mercato/ui/primitives/dialog",
+        "@open-mercato/ui/primitives/input",
+        "@open-mercato/ui/primitives/label",
+        "@open-mercato/ui/primitives/password-input"
       ]
     },
     {
@@ -981,7 +1413,37 @@
     {
       "locator": "npm:@piotrkarwatka/marketing-consents",
       "missing": [
-        "@open-mercato/core/modules/directory/utils/organizationScope"
+        "@open-mercato/core/modules/directory/utils/organizationScope",
+        "@open-mercato/ui/backend/CrudForm",
+        "@open-mercato/ui/backend/DataTable",
+        "@open-mercato/ui/backend/detail",
+        "@open-mercato/ui/backend/FilterBar",
+        "@open-mercato/ui/backend/FlashMessages",
+        "@open-mercato/ui/backend/forms/FormHeader",
+        "@open-mercato/ui/backend/injection/useGuardedMutation",
+        "@open-mercato/ui/backend/Page",
+        "@open-mercato/ui/backend/RowActions",
+        "@open-mercato/ui/backend/utils/apiCall",
+        "@open-mercato/ui/backend/utils/crud",
+        "@open-mercato/ui/hooks/useDialogKeyHandler",
+        "@open-mercato/ui/primitives/alert",
+        "@open-mercato/ui/primitives/button",
+        "@open-mercato/ui/primitives/checkbox",
+        "@open-mercato/ui/primitives/dialog",
+        "@open-mercato/ui/primitives/label",
+        "@open-mercato/ui/primitives/status-badge"
+      ]
+    },
+    {
+      "locator": "npm:@piotrkarwatka/visits",
+      "missing": [
+        "@open-mercato/ui/backend/DataTable",
+        "@open-mercato/ui/backend/Page",
+        "@open-mercato/ui/backend/RowActions",
+        "@open-mercato/ui/backend/utils/apiCall",
+        "@open-mercato/ui/primitives/button",
+        "@open-mercato/ui/primitives/dialog",
+        "@open-mercato/ui/primitives/status-badge"
       ]
     }
   ],

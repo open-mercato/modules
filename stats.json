@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-03T00:28:43Z",
+  "at": "2026-12-03T12:28:53Z",
   "entries": {
     "github:Chmarusso/open-mercato-enrichment-treg": {
       "downloads30d": null,
@@ -70,67 +70,67 @@
       "stars": 0
     },
     "npm:@open-mercato/ai-assistant": {
-      "downloads30d": 120265,
+      "downloads30d": 119133,
       "stars": null
     },
     "npm:@open-mercato/carrier-inpost": {
-      "downloads30d": 53103,
+      "downloads30d": 51620,
       "stars": null
     },
     "npm:@open-mercato/channel-apns": {
-      "downloads30d": 70698,
+      "downloads30d": 69930,
       "stars": null
     },
     "npm:@open-mercato/channel-discord": {
-      "downloads30d": 67647,
+      "downloads30d": 66440,
       "stars": null
     },
     "npm:@open-mercato/channel-expo": {
-      "downloads30d": 71125,
+      "downloads30d": 69906,
       "stars": null
     },
     "npm:@open-mercato/channel-fcm": {
-      "downloads30d": 71821,
+      "downloads30d": 70774,
       "stars": null
     },
     "npm:@open-mercato/channel-gmail": {
-      "downloads30d": 83409,
+      "downloads30d": 82369,
       "stars": null
     },
     "npm:@open-mercato/channel-imap": {
-      "downloads30d": 83423,
+      "downloads30d": 82487,
       "stars": null
     },
     "npm:@open-mercato/channel-resend": {
-      "downloads30d": 75074,
+      "downloads30d": 74238,
       "stars": null
     },
     "npm:@open-mercato/channel-ses": {
-      "downloads30d": 69128,
+      "downloads30d": 68147,
       "stars": null
     },
     "npm:@open-mercato/channel-smtp": {
-      "downloads30d": 54758,
+      "downloads30d": 53449,
       "stars": null
     },
     "npm:@open-mercato/checkout": {
-      "downloads30d": 89805,
+      "downloads30d": 88755,
       "stars": null
     },
     "npm:@open-mercato/content": {
-      "downloads30d": 95340,
+      "downloads30d": 94254,
       "stars": null
     },
     "npm:@open-mercato/documents": {
-      "downloads30d": 69504,
+      "downloads30d": 68244,
       "stars": null
     },
     "npm:@open-mercato/enterprise": {
-      "downloads30d": 77343,
+      "downloads30d": 75846,
       "stars": null
     },
     "npm:@open-mercato/events": {
-      "downloads30d": 111355,
+      "downloads30d": 110031,
       "stars": null
     },
     "npm:@open-mercato/forms": {
@@ -138,7 +138,7 @@
       "stars": null
     },
     "npm:@open-mercato/gateway-autopay": {
-      "downloads30d": 53962,
+      "downloads30d": 52538,
       "stars": null
     },
     "npm:@open-mercato/gateway-payu": {
@@ -150,15 +150,15 @@
       "stars": null
     },
     "npm:@open-mercato/gateway-stripe": {
-      "downloads30d": 90529,
+      "downloads30d": 90617,
       "stars": null
     },
     "npm:@open-mercato/gateway-tpay": {
-      "downloads30d": 55733,
+      "downloads30d": 54103,
       "stars": null
     },
     "npm:@open-mercato/onboarding": {
-      "downloads30d": 93257,
+      "downloads30d": 92158,
       "stars": null
     },
     "npm:@open-mercato/pay-by-links": {
@@ -166,63 +166,63 @@
       "stars": null
     },
     "npm:@open-mercato/scheduler": {
-      "downloads30d": 101043,
+      "downloads30d": 100085,
       "stars": null
     },
     "npm:@open-mercato/search": {
-      "downloads30d": 100670,
+      "downloads30d": 99692,
       "stars": null
     },
     "npm:@open-mercato/storage-s3": {
-      "downloads30d": 67043,
+      "downloads30d": 65182,
       "stars": null
     },
     "npm:@open-mercato/sync-akeneo": {
-      "downloads30d": 91101,
+      "downloads30d": 91086,
       "stars": null
     },
     "npm:@open-mercato/telemetry": {
-      "downloads30d": 101125,
+      "downloads30d": 99535,
       "stars": null
     },
     "npm:@open-mercato/tillio": {
-      "downloads30d": 69568,
+      "downloads30d": 68341,
       "stars": null
     },
     "npm:@open-mercato/web-research": {
-      "downloads30d": 76116,
+      "downloads30d": 74257,
       "stars": null
     },
     "npm:@open-mercato/web-research-browser": {
-      "downloads30d": 53843,
+      "downloads30d": 52023,
       "stars": null
     },
     "npm:@open-mercato/web-research-exa": {
-      "downloads30d": 54229,
+      "downloads30d": 52495,
       "stars": null
     },
     "npm:@open-mercato/web-research-firecrawl": {
-      "downloads30d": 54286,
+      "downloads30d": 52570,
       "stars": null
     },
     "npm:@open-mercato/web-research-model": {
-      "downloads30d": 53626,
+      "downloads30d": 51839,
       "stars": null
     },
     "npm:@open-mercato/web-research-searxng": {
-      "downloads30d": 54144,
+      "downloads30d": 52528,
       "stars": null
     },
     "npm:@open-mercato/web-research-serp": {
-      "downloads30d": 54872,
+      "downloads30d": 53104,
       "stars": null
     },
     "npm:@open-mercato/web-research-tavily": {
-      "downloads30d": 54085,
+      "downloads30d": 52359,
       "stars": null
     },
     "npm:@open-mercato/webhooks": {
-      "downloads30d": 87873,
+      "downloads30d": 86932,
       "stars": null
     },
     "npm:@piotrkarwatka/marketing-consents": {
