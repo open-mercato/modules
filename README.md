@@ -66,7 +66,7 @@ yarn test    # vitest
 yarn om      # list repo commands
 ```
 
-Rules for coding agents working on this repository are in [AGENTS.md](AGENTS.md). Security reports: [SECURITY.md](SECURITY.md).
+Rules for coding agents working on this repository are in [AGENTS.md](AGENTS.md). How the nightly run, the `data` branch and the schedules are operated: [docs/RUNBOOK.md](docs/RUNBOOK.md). Security reports: [SECURITY.md](SECURITY.md).
 
 ## License
 

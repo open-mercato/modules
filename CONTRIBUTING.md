@@ -37,6 +37,7 @@ You can add your own module, fix a summary, add screenshots or correct a field. 
 - A person reads the summary and the descriptor, then merges.
 - The nightly install runs only for entries merged to `main`, never for PR content.
 - Phrases that look like instructions to an AI model are flagged for a human reviewer.
+- Maintainers: the checklist for reviewing a descriptor pull request and the operations of the nightly run are in the [runbook](docs/RUNBOOK.md#curator-checklist-for-a-descriptor-pull-request).
 
 ## File structure
 
