@@ -92,6 +92,34 @@ describe('every workflow in .github/workflows', () => {
     expect(count).toBeGreaterThan(10)
   })
 
+  it('declares least-privilege permissions: explicit at the top, write only where a job writes, never more', () => {
+    // what each workflow may write, and why: watch/sync/collect push to the data branch with the job token; sync edits
+    // the discovery issue; watch (keepalive: enable workflow) and collect (retry dispatch) use the Actions API.
+    // Nothing needs pull-requests, id-token, pages, packages or attestations: the default token can be read-only and
+    // Actions can be forbidden to approve pull requests.
+    const WRITE: Record<string, string[]> = {
+      'watch.yml': ['actions', 'contents'],
+      'collect.yml': ['actions', 'contents'],
+      'sync.yml': ['contents', 'issues'],
+    }
+    for (const f of files) {
+      const w = wf(f)
+      expect(w.permissions, `${f}: top-level permissions`).toBeDefined()
+      expect(typeof w.permissions, f).toBe('object')
+      const grants: [string, string][] = [
+        ...Object.entries(w.permissions),
+        ...Object.values(w.jobs).flatMap((j) => Object.entries((j.permissions ?? {}) as Record<string, string>)),
+      ]
+      const writes = [...new Set(grants.filter(([, v]) => v === 'write').map(([k]) => k))].sort()
+      expect(writes, `${f}: write scopes`).toEqual(WRITE[f] ?? [])
+      for (const [k, v] of grants) {
+        expect(['read', 'write', 'none'], `${f}: ${k}`).toContain(v)
+        const forbidden = ['pull-requests', 'id-token', 'pages', 'packages', 'attestations']
+        expect(forbidden.includes(k) && v === 'write', `${f}: ${k}`).toBe(false)
+      }
+    }
+  })
+
   it('sets defaults.run.shell: bash', () => {
     for (const f of files) expect(wf(f).defaults?.run?.shell, f).toBe('bash')
   })
