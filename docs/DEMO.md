@@ -22,7 +22,7 @@ GitHub Actions or under the build lock of a shared machine).
    node test/e2e/serve.ts out/e2e/real 4410
    ```
 
-   Then open `http://127.0.0.1:4410/`. The public catalog is https://modules.openmercato.com/run/modules (the main
+   Then open `http://127.0.0.1:4410/`. The public catalog is https://www.openmercato.com/run/modules (the main
    site at the root, the catalog under `/run`, docs/RUNBOOK.md); present the local build, which has the paths below at
    the root and the data you chose.
 

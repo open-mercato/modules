@@ -22,7 +22,7 @@ This repository is the registry of the catalog: the module and template descript
 
 Fields, categories and text rules are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
-The form at https://modules.openmercato.com/run/submit does the same in your browser: paste your npm name, it runs the checks, writes the YAML and opens GitHub with the file filled in.
+The form at https://www.openmercato.com/run/submit does the same in your browser: paste your npm name, it runs the checks, writes the YAML and opens GitHub with the file filled in.
 
 ## What the catalog measures
 

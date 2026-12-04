@@ -2,7 +2,7 @@
 
 A template is a whole Open Mercato app in a public GitHub repository that a new app starts from. You save your app with [`create-mercato-template`](https://github.com/open-mercato/create-mercato-template), list it in the catalog with a pull request, and anyone can then create an app from it.
 
-Listed templates are in the [Open Mercato template gallery](https://modules.openmercato.com/run/templates).
+Listed templates are in the [Open Mercato template gallery](https://www.openmercato.com/run/templates).
 
 ## 1. Prepare your app
 
