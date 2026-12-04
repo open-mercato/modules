@@ -36,6 +36,7 @@ You can add your own module, fix a summary, add screenshots or correct a field. 
 - CI runs `yarn om validate` and `yarn check` on every PR, and `yarn test` when the PR changes files outside `modules/`. A PR that changes only `modules/` skips the suite, because `validate` already reports those descriptors. CI writes up to 10 lines per entry in the job summary. There are no bot comments.
 - A person reads the summary and the descriptor, then merges.
 - The nightly install runs only for entries merged to `main`, never for PR content.
+- A module that fails a step of the nightly install is a result: its receipt records the step and the site shows it. The `nightly` run stays green. A red `nightly` run means the harness broke (a harness step, a missing cell job or log artifact), and its `harness` job names the cells.
 - Phrases that look like instructions to an AI model are flagged for a human reviewer.
 
 ## File structure
