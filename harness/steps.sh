@@ -18,7 +18,8 @@
 #   THIRD_PARTY    1 when the package is outside @open-mercato/* (adds --allow-third-party)
 #   REQUIRES_SPECS space-separated, deepest first: core:<id>, <npm>@<version> (a module) or lib:<npm>@<version> (a
 #                  library the module peers on: yarn add, not module add)
-#   REPLACES       space-separated core module IDs removed from src/modules.ts before add (slot swap)
+#   REPLACES       space-separated core module IDs the entry replaces (slot swap): removed from src/modules.ts in patch,
+#                  or, when the entry ships the same ID, pointed at MODULE_NPM in add after its requirements
 #   PATCHES        space-separated harness patch IDs (harness/lines.yml) that apply to OM_VERSION
 #   MODE           realistic | early (early: the package is preapproved for this run only)
 #   SMOKE_API      GET route of the module that requires auth (from facts), or empty
@@ -317,9 +318,15 @@ patch)
     cell "$APP" "bash $HARNESS/patches/$p.sh"
     [[ "$(patched)" == "$before" ]] || applied+=("$p")
   done
-  if [[ "$BASELINE" == 0 && -n "${REPLACES:-}" ]]; then
+  # A replaced ID the entry also ships (a drop-in) keeps its slot until add points it at the package: removed here, the
+  # requirements that add installs first would fail the app-wide dependency check (run 47005210885, classic preset).
+  removed=()
+  if [[ "$BASELINE" == 0 ]]; then
+    for id in ${REPLACES:-}; do [[ " ${MODULE_IDS:-} " == *" $id "* ]] || removed+=("$id"); done
+  fi
+  if ((${#removed[@]})); then
     before=$(patched)
-    cell "$APP" "bash $HARNESS/patches/slot-swap.sh $REPLACES"
+    cell "$APP" "bash $HARNESS/patches/slot-swap.sh ${removed[*]}"
     [[ "$(patched)" == "$before" ]] || applied+=(slot-swap)
   fi
   write_json_list "$OUT/patches.json" ${applied[@]+"${applied[@]}"}
@@ -379,6 +386,26 @@ add)
       cell "$APP" "$YARN_SAFE yarn mercato module add $s$extra"
     fi
   done
+  # Slot swap of a drop-in (README of data-sync-durable: "the whole change is one from"): yarn add of the tested version,
+  # then the core registration of the ID points at the package. Done after the requirements, which still need the core
+  # module, and never as a removal: until the package is registered, modules of the app that require the ID fail the
+  # dependency check of every mercato command.
+  REGISTERED=$(preset_entries)
+  swapped=()
+  for id in ${REPLACES:-}; do
+    [[ " ${MODULE_IDS:-} " == *" $id "* ]] && registered "$id" @open-mercato/core && swapped+=("$id")
+  done
+  if ((${#swapped[@]})); then
+    cell "$APP" "$YARN_SAFE yarn add $(printf '%q' "$MODULE_SPEC")"
+    cell "$APP" "bash $HARNESS/patches/slot-swap.sh --to $MODULE_NPM ${swapped[*]}"
+    node_root -e '
+      const fs = require("fs"); const f = process.argv[1]; let l = []
+      try { l = JSON.parse(fs.readFileSync(f, "utf8")) } catch {}
+      if (!l.includes("slot-swap")) l.push("slot-swap")
+      fs.writeFileSync(f, JSON.stringify(l) + "\n")
+    ' "$OUT/patches.json"
+    say "slot-swap: ${swapped[*]} now registered from $MODULE_NPM instead of @open-mercato/core"
+  fi
   REGISTERED=$(preset_entries)
   FLAGGED=$(flagged_entries)
   in_preset=1
@@ -391,7 +418,9 @@ add)
   [[ -n "${MODULE_IDS:-}" ]] || in_preset=0
   flag=''
   [[ -n "${MODULE_FLAG:-}" ]] && flag=" --module $MODULE_FLAG"
-  if [[ "$in_preset" == 1 ]]; then
+  if ((${#swapped[@]})) && [[ "$in_preset" == 1 && ${#switches[@]} == 0 ]]; then
+    : # every ID of the package is registered from it after the slot swap
+  elif [[ "$in_preset" == 1 ]]; then
     say "in-preset: src/modules.ts already registers ${MODULE_IDS} from $MODULE_NPM; add is yarn add only"
     cell "$APP" "$YARN_SAFE yarn add $MODULE_SPEC"
     # An ID behind a switch of the new app: the switch goes on in .env, as `module add` asks (generate reads .env).

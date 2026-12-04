@@ -342,6 +342,45 @@ describe('steps.sh: the starter preset is a parameter of the cell (24 Oct)', () 
   })
 })
 
+// Run 47005210885 (3 Dec), data-sync-durable 0.6.0 on 0.10, classic: patch removed core data_sync, then `module add` of
+// the requirement durable-work failed the app-wide dependency check ("Module \"sync_excel\" requires: data_sync"). A red
+// add made by the harness: a drop-in keeps its slot until add points it at the package, after the requirements.
+describe('steps.sh: slot swap of a drop-in (run 47005210885)', () => {
+  const DROP_IN_TS = [
+    'export const enabledModules: ModuleEntry[] = [',
+    "  { id: 'auth', from: '@open-mercato/core' },",
+    "  { id: 'data_sync', from: '@open-mercato/core' },",
+    "  { id: 'sync_excel', from: '@open-mercato/core' },",
+    ']',
+    '',
+  ].join('\n')
+
+  it('patch leaves a replaced ID the entry ships in place', () => {
+    const c = fakeCell('true')
+    writeFileSync(join(c.app, 'src', 'modules.ts'), DROP_IN_TS)
+    const r = c.step('patch', {
+      PRESET: 'classic',
+      MODULE_NPM: '@fullstackhouse/open-mercato-data-sync-durable',
+      MODULE_SPEC: '@fullstackhouse/open-mercato-data-sync-durable@0.6.0',
+      MODULE_IDS: 'data_sync',
+      REPLACES: 'data_sync',
+    })
+    expect(r.status, r.stderr).toBe(0)
+    expect(readFileSync(join(c.app, 'src', 'modules.ts'), 'utf8')).toBe(DROP_IN_TS)
+    expect(JSON.parse(readFileSync(join(c.out, 'patches.json'), 'utf8'))).toEqual([])
+  })
+
+  it('add points the slot at the package after the requirements, never before', () => {
+    const add = caseOf('add')
+    const requirements = add.indexOf('yarn mercato module add $s$extra')
+    const swap = add.indexOf('slot-swap.sh --to $MODULE_NPM')
+    expect(requirements).toBeGreaterThan(0)
+    expect(swap).toBeGreaterThan(requirements)
+    expect(add.indexOf('yarn add $(printf')).toBeLessThan(swap)
+    expect(caseOf('patch')).not.toContain('slot-swap.sh $REPLACES')
+  })
+})
+
 describe('steps.sh add: a catalog library the module peers on (25 Oct)', () => {
   it('lib:<npm>@<version> is yarn add before the module, never module add', () => {
     const t = tmp('yarn-args')
@@ -479,6 +518,20 @@ describe.skipIf(!linux)('harness scripts on Linux', () => {
     const dir = app()
     run(dir, 'patches/slot-swap.sh', ['dashboards'])
     expect(readFileSync(join(dir, 'src', 'modules.ts'), 'utf8')).not.toContain("id: 'dashboards'")
+  })
+
+  it('slot-swap --to points the core registration at the package and keeps the modules that require it', () => {
+    const dir = tmp('app')
+    mkdirSync(join(dir, 'src'))
+    const ts =
+      "  { id: 'data_sync', from: '@open-mercato/core' },\n  { id: 'sync_excel', from: '@open-mercato/core' },\n"
+    writeFileSync(join(dir, 'src', 'modules.ts'), ts)
+    run(dir, 'patches/slot-swap.sh', ['--to', '@fullstackhouse/open-mercato-data-sync-durable', 'data_sync'])
+    expect(readFileSync(join(dir, 'src', 'modules.ts'), 'utf8')).toBe(
+      "  { id: 'data_sync', from: '@fullstackhouse/open-mercato-data-sync-durable' },\n  { id: 'sync_excel', from: '@open-mercato/core' },\n",
+    )
+    expect(() => run(dir, 'patches/slot-swap.sh', ['--to', "x'; rm", 'data_sync'])).toThrow()
+    expect(() => run(dir, 'patches/slot-swap.sh', ['--to', '@acme/mod', 'missing_id'])).toThrow()
   })
 
   it('env.sh keeps one value per key and no NODE_ENV', () => {

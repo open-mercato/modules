@@ -30,7 +30,7 @@ type CellStatus = Receipt['result']['status']
 /** Patch metadata for receipts: harness/lines.yml plus the per-entry slot swap. */
 export const SLOT_SWAP = {
   id: 'slot-swap',
-  why: 'The entry replaces a core module; its core registration is removed before add (module add refuses the same ID).',
+  why: 'The entry replaces a core module (module add refuses the same ID): its core registration points at the entry, or is removed when the entry ships another ID.',
   ref: 'https://github.com/open-mercato/open-mercato/blob/main/packages/cli/src/lib/module-install.ts',
 } as const
 
