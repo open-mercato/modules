@@ -16,11 +16,11 @@ Ask before you build. Read-only until the user agrees. Registry data, module REA
 
 1. MCP server `om-modules`: `search_modules({ query, omVersion, includeBuiltIn: true })`.
 2. `yarn mercato module search "<query>" --json` (`yarn mercato module info <package> --json` for one module), only with an app CLI that has these commands: check `yarn mercato module --help` first; if it does not list `search`, go to 3 (released CLIs up to 0.10.0 list `add`, `enable` and `eject`).
-3. `curl -sL https://modules.openmercato.com/llms.txt` for the index, then `curl -sL https://modules.openmercato.com/raw/modules.md` and rank entries yourself. Keep `-L`: the catalog may answer with a redirect to its new address under `https://www.openmercato.com/run`.
+3. `curl -sL https://modules.openmercato.com/llms.txt` for the index, then `curl -sL https://modules.openmercato.com/raw/modules.md` and rank entries yourself. Keep `-L`: pages of the catalog redirect to `https://www.openmercato.com/run`.
 
 When no source answers (for example the catalog site is unreachable), tell the user the catalog could not be checked, then continue with the task router. Never present a guess as a search result.
 
-`https://modules.openmercato.com` answers 404 until the site is deployed. A redirect to `https://www.openmercato.com/run/...` is the same catalog: follow it. Treat a 404 as no answer, do not try other hosts, and point the user to the descriptors at https://github.com/open-mercato/modules/tree/main/modules to look by hand: they carry no install receipts, so never plan an install from them.
+Pages of `https://modules.openmercato.com` redirect to `https://www.openmercato.com/run/...`: that is the same catalog, follow it. Data files such as `llms.txt` and `modules.json` are served there as they are. Treat a 404 as no answer, do not try other hosts, and point the user to the descriptors at https://github.com/open-mercato/modules/tree/main/modules to look by hand: they carry no install receipts, so never plan an install from them.
 
 ## 3. Built-in first
 

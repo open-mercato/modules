@@ -2,7 +2,7 @@
 
 ## Reporting
 
-Report a vulnerability in this repository, the site or the MCP server through GitHub private vulnerability reporting on this repository. Do not open a public issue. To report a malicious or compromised module, use the `Report a module` issue form, or private reporting when details should not be public yet.
+Report a vulnerability in this repository, the site or the MCP server through [GitHub private vulnerability reporting](https://github.com/open-mercato/modules/security/advisories/new). Do not open a public issue or a pull request for it. To report a malicious or compromised module, use the `Report a module` issue form, or the same private reporting link when details should not be public yet.
 
 ## What the catalog does and does not promise
 
