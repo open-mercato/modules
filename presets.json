@@ -305,8 +305,8 @@
         "from": "@open-mercato/core"
       }
     ],
-    "at": "2026-12-03T02:59:35Z",
-    "measuredAt": "2026-12-03T00:40:29Z"
+    "at": "2026-12-04T03:04:05Z",
+    "measuredAt": "2026-12-04T02:28:01Z"
   },
   "0.8": {
     "omVersion": "0.8.0",
@@ -602,7 +602,7 @@
         "from": "@open-mercato/core"
       }
     ],
-    "at": "2026-12-03T02:59:35Z",
+    "at": "2026-12-04T03:04:05Z",
     "measuredAt": "2026-11-22T09:46:31Z"
   },
   "0.9": {
@@ -903,11 +903,11 @@
         "from": "@open-mercato/core"
       }
     ],
-    "at": "2026-12-03T02:59:35Z",
-    "measuredAt": "2026-11-29T10:24:19Z"
+    "at": "2026-12-04T03:04:05Z",
+    "measuredAt": "2026-12-04T02:28:01Z"
   },
   "next": {
-    "omVersion": "0.11.1-develop.9010.1.2ee64f97fa",
+    "omVersion": "0.11.1-develop.9023.1.2fccfd5df9",
     "empty": [
       {
         "id": "auth",
@@ -1216,7 +1216,7 @@
         "from": "@open-mercato/core"
       }
     ],
-    "at": "2026-12-03T02:59:35Z",
-    "measuredAt": "2026-12-03T00:40:29Z"
+    "at": "2026-12-04T03:04:05Z",
+    "measuredAt": "2026-12-04T02:28:01Z"
   }
 }

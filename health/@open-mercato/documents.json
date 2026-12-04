@@ -1,7 +1,7 @@
 {
   "locator": "npm:@open-mercato/documents",
   "version": "0.10.1",
-  "computedAt": "2026-12-04T00:30:38Z",
+  "computedAt": "2026-12-04T03:14:18Z",
   "identity": {
     "type": "official",
     "typeReason": "Scope @open-mercato.",
@@ -137,7 +137,7 @@
       "reasons": [
         {
           "code": "NOT_VERIFIED",
-          "text": "Not judged on 0.9: our test app failed on 29 Nov."
+          "text": "Not judged on 0.9: our test app failed on 4 Dec."
         },
         {
           "code": "IN_PRESET",
