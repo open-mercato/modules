@@ -38,6 +38,7 @@ You can add your own module, fix a summary, add screenshots or correct a field. 
 - The nightly install runs only for entries merged to `main`, never for PR content.
 - A module that fails a step of the nightly install is a result: its receipt records the step and the site shows it. The `nightly` run stays green. A red `nightly` run means the harness broke (a harness step, a missing cell job or log artifact), and its `harness` job names the cells.
 - Phrases that look like instructions to an AI model are flagged for a human reviewer.
+- Maintainers: the checklist for reviewing a descriptor pull request and the operations of the nightly run are in the [runbook](docs/RUNBOOK.md#curator-checklist-for-a-descriptor-pull-request).
 
 ## File structure
 
