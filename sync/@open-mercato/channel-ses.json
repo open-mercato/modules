@@ -1,12 +1,12 @@
 {
   "locator": "npm:@open-mercato/channel-ses",
-  "checkedAt": "2026-12-04T06:28:42Z",
+  "checkedAt": "2026-12-04T12:28:43Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@open-mercato/channel-ses",
     "distTags": {
       "latest": "0.10.1",
-      "develop": "0.11.1-develop.9026.1.b222faf7f2"
+      "develop": "0.11.1-develop.9099.1.2e30a7bfe9"
     },
     "latestStable": "0.10.1",
     "previousStable": "0.10.0",
@@ -23,6 +23,7 @@
     "maintainers": [
       "patzick",
       "pat-lewczuk",
+      "dpalatynski",
       "piotrkarwatka"
     ],
     "peerDependencies": {
@@ -47,7 +48,7 @@
     "repo": "open-mercato/open-mercato",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-04T06:22:55Z",
+    "pushedAt": "2026-12-04T12:28:32Z",
     "defaultBranch": "main",
     "stars": 1991,
     "license": "MIT",
@@ -245,6 +246,6 @@
   "advisories": [],
   "type": "official",
   "typeReason": "Scope @open-mercato.",
-  "downloads30d": 68147,
+  "downloads30d": 67783,
   "errors": []
 }

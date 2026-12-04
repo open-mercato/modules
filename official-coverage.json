@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-04T06:28:42Z",
+  "at": "2026-12-04T12:28:43Z",
   "listed": 39,
   "missing": [
     "@open-mercato/cache-provider-ignite",
@@ -17,6 +17,7 @@
     "@open-mercato/channel-ms365",
     "@open-mercato/gus-regon",
     "@open-mercato/kms-driver-vault",
+    "@open-mercato/marketing-automation",
     "@open-mercato/queue-provider-bullmq",
     "@open-mercato/queue-provider-kit",
     "@open-mercato/queue-provider-local",
@@ -61,6 +62,7 @@
     "@open-mercato/gateway-tpay",
     "@open-mercato/gus-regon",
     "@open-mercato/kms-driver-vault",
+    "@open-mercato/marketing-automation",
     "@open-mercato/onboarding",
     "@open-mercato/pay-by-links",
     "@open-mercato/queue-provider-bullmq",
