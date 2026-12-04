@@ -1,7 +1,7 @@
 {
   "locator": "npm:@open-mercato/channel-gmail",
   "version": "0.10.1",
-  "computedAt": "2026-12-04T12:30:33Z",
+  "computedAt": "2026-12-04T14:47:42Z",
   "identity": {
     "type": "official",
     "typeReason": "Scope @open-mercato.",
@@ -168,7 +168,7 @@
   "evaluated": {
     "0.10": "0.10.1",
     "0.9": "0.9.0",
-    "next": "0.11.1-develop.9099.1.2e30a7bfe9"
+    "next": "0.11.1-develop.9110.1.2c4b6b821a"
   },
   "verdictPreset": "classic"
 }

@@ -1,13 +1,13 @@
 {
   "locator": "npm:@open-mercato/storage-s3",
-  "checkedAt": "2026-12-04T12:28:43Z",
+  "checkedAt": "2026-12-04T14:46:08Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@open-mercato/storage-s3",
     "distTags": {
       "canary": "0.6.8-canary.322.1.0b9d350501",
       "latest": "0.10.1",
-      "develop": "0.11.1-develop.9099.1.2e30a7bfe9"
+      "develop": "0.11.1-develop.9110.1.2c4b6b821a"
     },
     "latestStable": "0.10.1",
     "previousStable": "0.10.0",
@@ -49,7 +49,7 @@
     "repo": "open-mercato/open-mercato",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-04T12:28:32Z",
+    "pushedAt": "2026-12-04T14:44:19Z",
     "defaultBranch": "main",
     "stars": 1991,
     "license": "MIT",
