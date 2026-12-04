@@ -286,6 +286,60 @@ describe('steps.sh: the starter preset is a parameter of the cell (24 Oct)', () 
     expect(log).toContain('in-preset: src/modules.ts already registers webhooks from @open-mercato/webhooks')
     expect(JSON.parse(readFileSync(join(c.out, 'notes.json'), 'utf8'))).toEqual(['in-preset'])
   })
+
+  // Runs 47019911269 and 47024124020 (3 Dec): a new app of next registers storage_s3 behind OM_ENABLE_STORAGE_S3, and
+  // `module add` refused it ("registered in src/modules.ts behind a condition that is currently off"): a red add of
+  // storage-s3 that was the harness, not the module.
+  const FLAGGED_TS = [
+    'export const enabledModules: ModuleEntry[] = [',
+    "  { id: 'auth', from: '@open-mercato/core' },",
+    ']',
+    'if (parseBooleanWithDefault(process.env.OM_ENABLE_STORAGE_S3, false)) {',
+    "  enabledModules.push({ id: 'storage_s3', from: '@open-mercato/storage-s3' })",
+    '}',
+    'if (parseBooleanWithDefault(process.env.OM_ENABLE_ENTERPRISE_MODULES_SSO, false)) {',
+    "  enabledModules.push({ id: 'sso', from: '@open-mercato/enterprise' })",
+    '}',
+    '',
+  ].join('\n')
+
+  it('add of a package the app registers behind its own switch is yarn add plus the switch in .env, note in-preset', () => {
+    const t = tmp('yarn-args')
+    const argsFile = join(t, 'yarn.args')
+    const c = fakeCell(`echo "$@" >> ${JSON.stringify(argsFile)}`)
+    writeFileSync(join(c.app, 'src', 'modules.ts'), FLAGGED_TS)
+    writeFileSync(join(c.app, '.env'), 'DATABASE_URL=x\nOM_ENABLE_STORAGE_S3=false\n')
+    const r = c.step('add', {
+      PRESET: 'classic',
+      MODULE_NPM: '@open-mercato/storage-s3',
+      MODULE_SPEC: '@open-mercato/storage-s3@0.10.1',
+      MODULE_IDS: 'storage_s3',
+      THIRD_PARTY: '0',
+    })
+    expect(r.status, r.stderr).toBe(0)
+    expect(readFileSync(argsFile, 'utf8').trim().split('\n')).toEqual(['add @open-mercato/storage-s3@0.10.1'])
+    expect(readFileSync(join(c.app, '.env'), 'utf8')).toBe('DATABASE_URL=x\nOM_ENABLE_STORAGE_S3=true\n')
+    expect(readFileSync(join(c.out, 'add.log'), 'utf8')).toContain('in-preset behind OM_ENABLE_STORAGE_S3')
+    expect(JSON.parse(readFileSync(join(c.out, 'notes.json'), 'utf8'))).toEqual(['in-preset'])
+  })
+
+  it('an enterprise switch or a switch of another package never turns on; that add stays module add', () => {
+    const t = tmp('yarn-args')
+    const argsFile = join(t, 'yarn.args')
+    const c = fakeCell(`echo "$@" >> ${JSON.stringify(argsFile)}`)
+    writeFileSync(join(c.app, 'src', 'modules.ts'), FLAGGED_TS)
+    writeFileSync(join(c.app, '.env'), 'DATABASE_URL=x\n')
+    const r = c.step('add', {
+      MODULE_NPM: '@open-mercato/enterprise',
+      MODULE_SPEC: '@open-mercato/enterprise@0.10.1',
+      MODULE_IDS: 'sso',
+      THIRD_PARTY: '0',
+    })
+    expect(r.status, r.stderr).toBe(0)
+    expect(readFileSync(argsFile, 'utf8')).toContain('mercato module add @open-mercato/enterprise@0.10.1')
+    expect(readFileSync(join(c.app, '.env'), 'utf8')).toBe('DATABASE_URL=x\n')
+    expect(JSON.parse(readFileSync(join(c.out, 'notes.json'), 'utf8'))).toEqual([])
+  })
 })
 
 describe('steps.sh add: a catalog library the module peers on (25 Oct)', () => {

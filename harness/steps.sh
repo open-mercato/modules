@@ -212,6 +212,21 @@ for (const m of (decl ? decl[1] : "").matchAll(re)) {
 }
 '
 preset_entries() { node_root -e "$PRESET_JS" "$APP/src/modules.ts"; }
+# `id from VAR` of entries a new app registers behind one switch of its own (next, 3 Dec: storage_s3 from
+# @open-mercato/storage-s3 when OM_ENABLE_STORAGE_S3 is on). Only the shape
+# `if (parseBooleanWithDefault(process.env.OM_ENABLE_<X>, false)) { enabledModules.push({ id, from }) }`; the
+# enterprise switches stay off. `module add` refuses such an ID ("registered behind a condition that is currently off").
+FLAGGED_JS='
+const fs = require("fs")
+const text = fs.readFileSync(process.argv[1], "utf8")
+const re = /if\s*\(\s*parseBooleanWithDefault\(\s*process\.env\.(OM_ENABLE_[A-Z0-9_]+)\s*,\s*false\s*\)\s*\)\s*\{\s*enabledModules\.push\(\s*\{\s*id:\s*[\x27"]([a-z][a-z0-9_]*)[\x27"]\s*,\s*from:\s*[\x27"]([^\x27"]+)[\x27"]\s*\}\s*\)\s*;?\s*\}/g
+for (const m of text.matchAll(re)) {
+  if (!m[1].startsWith("OM_ENABLE_ENTERPRISE")) process.stdout.write(m[2] + " " + m[3] + " " + m[1] + "\n")
+}
+'
+flagged_entries() { node_root -e "$FLAGGED_JS" "$APP/src/modules.ts"; }
+# The switch of an ID of the cell's package, or nothing.
+flag_of() { printf '%s\n' "$FLAGGED" | awk -v id="$1" -v from="$2" '$1 == id && $2 == from { print $3; exit }'; }
 registered() { [[ $'\n'"$REGISTERED"$'\n' == *$'\n'"$1 $2"$'\n'* ]]; }
 
 # A file om-cell owns, copied into $OUT: om-cell reads it (never the runner, so a symlink cannot reach a file only the
@@ -365,14 +380,25 @@ add)
     fi
   done
   REGISTERED=$(preset_entries)
+  FLAGGED=$(flagged_entries)
   in_preset=1
-  for id in ${MODULE_IDS:-}; do registered "$id" "$MODULE_NPM" || in_preset=0; done
+  switches=()
+  for id in ${MODULE_IDS:-}; do
+    registered "$id" "$MODULE_NPM" && continue
+    sw=$(flag_of "$id" "$MODULE_NPM")
+    if [[ "$sw" =~ ^OM_ENABLE_[A-Z0-9_]+$ ]]; then switches+=("$sw"); else in_preset=0; fi
+  done
   [[ -n "${MODULE_IDS:-}" ]] || in_preset=0
   flag=''
   [[ -n "${MODULE_FLAG:-}" ]] && flag=" --module $MODULE_FLAG"
   if [[ "$in_preset" == 1 ]]; then
     say "in-preset: src/modules.ts already registers ${MODULE_IDS} from $MODULE_NPM; add is yarn add only"
     cell "$APP" "$YARN_SAFE yarn add $MODULE_SPEC"
+    # An ID behind a switch of the new app: the switch goes on in .env, as `module add` asks (generate reads .env).
+    for sw in ${switches[@]+"${switches[@]}"}; do
+      cell "$APP" "{ grep -Ev '^[[:space:]]*(export[[:space:]]+)?$sw[[:space:]]*=' .env >.env.harness || true; } && mv .env.harness .env && echo $sw=true >>.env"
+      say "in-preset behind $sw: $sw=true in .env"
+    done
     notes+=(in-preset)
   elif [[ "${MODULE_SPEC#"$MODULE_NPM"@}" == https://* ]]; then
     cell "$APP" "$YARN_SAFE yarn add $(printf '%q' "$MODULE_SPEC") && $YARN_SAFE yarn mercato module enable $MODULE_NPM$third$flag"
