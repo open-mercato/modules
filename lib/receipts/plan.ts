@@ -76,6 +76,12 @@ export interface PlanInput {
   presets: Presets | null
   /** IDs of the modules of @open-mercato/core (data/builtin/<coreLatest>.json). */
   builtinIds: ReadonlySet<string>
+  /**
+   * The core modules each core module requires (data/builtin/<coreLatest>.json `requires`, `builtinRequiresOf`):
+   * `module enable` refuses a core module whose own requirements are off (night of 2 Dec: cpq on 0.10, "Module
+   * catalog requires module(s) that are not enabled: currencies, dictionaries"). Absent: no closure, as before.
+   */
+  builtinRequires?: ReadonlyMap<string, readonly string[]>
   baselineReceipts: readonly Receipt[]
   harness: HarnessLinesFile
   harnessHash: string
@@ -237,6 +243,13 @@ function resolveRequires(
   const add = (s: string) => {
     if (!out.includes(s)) out.push(s)
   }
+  // a core module after the core modules it requires itself, deepest first; the preset's and the cell's own IDs are on
+  const addCore = (id: string, path: readonly string[]) => {
+    if (path.includes(id) || out.includes(`core:${id}`)) return
+    for (const r of ctx.input.builtinRequires?.get(id) ?? [])
+      if (!preset.has(r) && !ids.includes(r)) addCore(r, [...path, id])
+    add(`core:${id}`)
+  }
   const visitEntry = (dep: PlanEntry): string | null => {
     if (stack.includes(dep.locator)) return null
     const v = installVersionOn(dep, line, ctx.input.now, presetId)
@@ -260,7 +273,7 @@ function resolveRequires(
       // a core module satisfies its own ID (review r4: sync-akeneo got the third-party data_sync replacement instead
       // of core data_sync, so an official receipt depended on someone else's code); the Install plan does the same
       if (!dep && (ctx.input.builtinIds.has(id) || req.resolvesTo === `core:${id}`)) {
-        add(`core:${id}`)
+        addCore(id, [])
         continue
       }
       // a catalog entry that replaces a core module never stands in for it in another module's requires
@@ -287,6 +300,21 @@ function resolveRequires(
   }
   if (out.length > 10) return { ok: false, reason: `requires closure has ${out.length} items (max 10)` }
   return { ok: true, specs: out }
+}
+
+/** `PlanInput.builtinRequires` from the modules of data/builtin: requirements that are core modules themselves. */
+export function builtinRequiresOf(
+  modules: readonly { id: string; requires: readonly { raw: string; resolvesTo: string | null }[] }[],
+): Map<string, string[]> {
+  const ids = new Set(modules.map((m) => m.id))
+  const out = new Map<string, string[]>()
+  for (const m of modules) {
+    const reqs = m.requires
+      .filter((r) => r.raw !== m.id && (r.resolvesTo === `core:${r.raw}` || (r.resolvesTo === null && ids.has(r.raw))))
+      .map((r) => r.raw)
+    if (reqs.length > 0) out.set(m.id, reqs)
+  }
+  return out
 }
 
 function label(

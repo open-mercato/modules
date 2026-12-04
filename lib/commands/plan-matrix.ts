@@ -26,7 +26,7 @@ import { readPresets, readReceiptStore } from '../receipts/data.ts'
 import { CellMode, Runner, type MatrixCell } from '../receipts/matrix.ts'
 import { StarterPreset } from '../schema/common.ts'
 import type { PresetId } from '../core/lines.ts'
-import { planMatrix, type PlanEntry } from '../receipts/plan.ts'
+import { builtinRequiresOf, planMatrix, type PlanEntry } from '../receipts/plan.ts'
 import { foreignCode } from './cells-local.ts'
 
 export const description = 'cells for the nightly install; out/matrix.json'
@@ -140,9 +140,9 @@ export default function planMatrixCommand(ctx: CommandContext): number {
   const lines = Lines.parse(readJson(linesFile))
   const harness = HarnessLinesFile.parse(parseYaml(readFileSync(join(ctx.root, 'harness', 'lines.yml'), 'utf8')))
   const builtinFile = join(data, 'builtin', `${lines.coreLatest}.json`)
-  const builtinIds = new Set(
-    existsSync(builtinFile) ? BuiltinData.parse(readJson(builtinFile)).modules.map((m) => m.id) : [],
-  )
+  const builtin = existsSync(builtinFile) ? BuiltinData.parse(readJson(builtinFile)).modules : []
+  const builtinIds = new Set(builtin.map((m) => m.id))
+  const builtinRequires = builtinRequiresOf(builtin)
   if (builtinIds.size === 0) console.error(`om plan-matrix: no ${builtinFile}; core requires stay unresolved.`)
   const store = readReceiptStore(data)
   const { entries, errors } = loadEntries(o.modules)
@@ -187,6 +187,7 @@ export default function planMatrixCommand(ctx: CommandContext): number {
     lines,
     presets: readPresets(data),
     builtinIds,
+    builtinRequires,
     baselineReceipts: store.history(null),
     harness,
     harnessHash: harnessHash(ctx.root),
