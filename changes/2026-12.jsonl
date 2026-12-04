@@ -1,3 +1,4 @@
 {"at":"2026-12-01T09:22:22Z","type":"tier-change","locator":"npm:@open-mercato/carrier-inpost","from":"none","to":"verified"}
 {"at":"2026-12-01T09:22:22Z","type":"status-change","locator":"npm:@open-mercato/carrier-inpost","from":"hold","to":"active"}
 {"at":"2026-12-04T03:14:18Z","type":"tier-change","locator":"npm:@fullstackhouse/open-mercato-data-sync-durable","from":"listed","to":"verified"}
+{"at":"2026-12-04T04:10:23Z","type":"tier-change","locator":"npm:@open-mercato/storage-s3","from":"listed","to":"verified"}

@@ -1,7 +1,7 @@
 {
   "locator": "npm:@open-mercato/storage-s3",
   "version": "0.10.1",
-  "computedAt": "2026-12-03T18:30:24Z",
+  "computedAt": "2026-12-04T04:10:23Z",
   "identity": {
     "type": "official",
     "typeReason": "Scope @open-mercato.",
@@ -27,7 +27,7 @@
   },
   "signals": {
     "receipt": {
-      "0.10": "broken",
+      "0.10": "verified",
       "0.9": "harness-red",
       "next": "broken"
     },
@@ -55,7 +55,7 @@
     "declaredVsObserved": {
       "status": "mismatch",
       "notes": [
-        "Built for 0.9, 0.10; verified on no line."
+        "Built for 0.9, 0.10; verified on 0.10."
       ]
     }
   },
@@ -92,8 +92,8 @@
     },
     {
       "id": "VER-1",
-      "pass": false,
-      "detail": "Broken at add on 0.10 since 26 Nov."
+      "pass": true,
+      "detail": "Receipt on 0.10: verified (0.10.1)."
     },
     {
       "id": "VER-2",
@@ -116,15 +116,15 @@
       "detail": "No repository in the descriptor to compare."
     }
   ],
-  "tier": "listed",
+  "tier": "verified",
   "quality": null,
   "agentPolicy": {
     "0.10": {
-      "decision": "refuse",
+      "decision": "allow",
       "reasons": [
         {
-          "code": "BROKEN",
-          "text": "Broken at add on 0.10 since 26 Nov."
+          "code": "OFFICIAL_VERIFIED",
+          "text": "Official, verified on 0.10."
         }
       ]
     },
@@ -143,14 +143,14 @@
       "reasons": [
         {
           "code": "BROKEN",
-          "text": "Broken at add on next since 26 Nov."
+          "text": "Broken at typecheck on next since 26 Nov."
         }
       ]
     }
   },
   "state": "active",
   "recommended": {
-    "0.10": null,
+    "0.10": "0.10.1",
     "0.9": "0.9.0",
     "next": null
   },
