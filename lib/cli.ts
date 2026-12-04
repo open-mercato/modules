@@ -52,6 +52,11 @@ export const COMMANDS: readonly { name: string; owner: string; description: stri
   { name: 'plan-matrix', owner: 'WP07', description: 'cells for the nightly install; out/matrix.json' },
   { name: 'collect', owner: 'WP07', description: 'receipts from a nightly run; .data/receipts' },
   {
+    name: 'harness-check',
+    owner: 'WP07',
+    description: 'fail a nightly run only when the harness broke, not when a module failed',
+  },
+  {
     name: 'cells-local',
     owner: 'WP07',
     description: 'preview: run matrix cells in Docker (local or ssh host) for collect --local',

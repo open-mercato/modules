@@ -4,7 +4,7 @@ import { Descriptor } from '../../lib/schema/descriptor.ts'
 import { Facts, Receipt, SyncRecord } from '../../lib/schema/data/index.ts'
 import { cellKey, receiptId } from '../../lib/receipts/cell-key.ts'
 import { Matrix } from '../../lib/receipts/matrix.ts'
-import { dueLines, MINUTES_PER_CELL, patchesFor, PARALLEL } from '../../lib/receipts/plan.ts'
+import { builtinRequiresOf, dueLines, MINUTES_PER_CELL, patchesFor, PARALLEL } from '../../lib/receipts/plan.ts'
 import { fixturePlanEntries, harness, HASH, loadFixture, LOC, NIGHT, plan, SUNDAY, type Extra } from './helpers.ts'
 
 const fx = loadFixture()
@@ -402,4 +402,80 @@ describe('requires of core modules (review r4)', () => {
       expect(c.requiresSpecs.join(' ')).not.toContain('data-sync-durable')
     },
   )
+
+  // Nights of 2 and 3 Dec: cpq and cpq-billing-connector on 0.10 (empty preset) were red at add with "Module catalog
+  // requires module(s) that are not enabled: currencies, dictionaries": core:catalog came before its own requirements.
+  it('a core requirement comes after the core modules it requires itself, deepest first, preset IDs skipped', () => {
+    const base = adapter('core:catalog')
+    const cpq: Extra = {
+      ...base,
+      facts: (v) => {
+        const f = base.facts!(v)!
+        const requires = ['catalog', 'sales', 'customers', 'dictionaries', 'feature_toggles'].map((raw) => ({
+          raw,
+          resolvesTo: `core:${raw}`,
+        }))
+        return { ...f, modules: f.modules.map((x) => ({ ...x, requires })) }
+      },
+    }
+    const core = (id: string, ...reqs: string[]) => ({
+      id,
+      requires: reqs.map((raw) => ({ raw, resolvesTo: `core:${raw}` })),
+    })
+    const builtin = [
+      core('catalog', 'attachments', 'currencies', 'dictionaries', 'entities'),
+      core('sales', 'catalog', 'customers', 'dictionaries'),
+      core('customers', 'progress', 'dictionaries', 'feature_toggles'),
+      core('currencies'),
+      core('dictionaries'),
+      core('progress'),
+      core('feature_toggles'),
+    ]
+    const builtinRequires = builtinRequiresOf(builtin)
+    expect(builtinRequires.get('catalog')).toEqual(['attachments', 'currencies', 'dictionaries', 'entities'])
+    expect(builtinRequires.has('currencies')).toBe(false)
+    const m = plan(fx, {
+      entries: fixturePlanEntries(fx, { extra: [cpq] }),
+      builtinIds: new Set([...fx.builtin.modules.map((x) => x.id), ...builtin.map((x) => x.id)]),
+      builtinRequires,
+    })
+    const c = m.cells.find((x) => x.locator === cpq.locator && x.line === '0.9')!
+    // attachments and entities are on in the empty preset of 0.9
+    expect(c.requiresSpecs).toEqual([
+      'core:currencies',
+      'core:dictionaries',
+      'core:catalog',
+      'core:progress',
+      'core:feature_toggles',
+      'core:customers',
+      'core:sales',
+    ])
+    // without the requirements of core modules the order is the one of facts, as before
+    const before = plan(fx, {
+      entries: fixturePlanEntries(fx, { extra: [cpq] }),
+      builtinIds: new Set(builtin.map((x) => x.id)),
+    })
+    expect(before.cells.find((x) => x.locator === cpq.locator && x.line === '0.9')!.requiresSpecs).toEqual([
+      'core:catalog',
+      'core:sales',
+      'core:customers',
+      'core:dictionaries',
+      'core:feature_toggles',
+    ])
+  })
+
+  it('builtinRequiresOf keeps only requirements that are core modules', () => {
+    const map = builtinRequiresOf([
+      {
+        id: 'sync_excel',
+        requires: [
+          { raw: 'customers', resolvesTo: 'core:customers' },
+          { raw: 'data_sync', resolvesTo: null },
+        ],
+      },
+      { id: 'customers', requires: [{ raw: 'x', resolvesTo: 'npm:@acme/x' }] },
+      { id: 'data_sync', requires: [] },
+    ])
+    expect([...map.entries()]).toEqual([['sync_excel', ['customers', 'data_sync']]])
+  })
 })

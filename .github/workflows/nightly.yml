@@ -4,6 +4,9 @@
 # with zero secrets and `contents: read`; app and module steps run as the user om-cell without sudo (`env -i`).
 # Each ladder step is its own GitHub step with `id` and `name` equal to the Step enum, so `collect` reads the true
 # status of every step from the Actions API. No actions/cache (D12). Logs go to artifacts (30 days).
+# A red ladder step is a result, not a broken run (D1a, 4 Dec): collect writes it to the receipts and the site shows it.
+# The cell job has `continue-on-error: true`, which keeps every step's conclusion for collect, and the `harness` job
+# fails the run only when the harness broke (a harness step, a missing cell job or log artifact).
 name: nightly
 run-name: nightly a${{ inputs.attempt || 1 }}${{ inputs.parent && format(' p{0}', inputs.parent) || '' }}
 
@@ -112,6 +115,9 @@ jobs:
     needs: plan
     if: needs.plan.outputs.count != '0'
     runs-on: ubuntu-latest
+    # A module that fails a ladder step does not fail the run; the `harness` job below judges the harness. On the job,
+    # not on the steps: continue-on-error on a step would turn its conclusion into success, which collect reads.
+    continue-on-error: true
     # a cell of the classic preset takes about 15 minutes with a warm Yarn cache (preview trial of 24 Oct), CI has none
     timeout-minutes: 40
     strategy:
@@ -251,3 +257,42 @@ jobs:
           path: ${{ runner.temp }}/cell
           retention-days: 30
           if-no-files-found: warn
+
+  harness:
+    name: harness
+    needs: [plan, cell]
+    # also after red cells (their job conclusion is failure); not when the run was cancelled or planned nothing
+    if: ${{ !cancelled() && needs.plan.result == 'success' && needs.plan.outputs.count != '0' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: Set up Node
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: .nvmrc
+
+      - name: Enable Corepack
+        run: corepack enable
+
+      - name: Install
+        run: yarn install --immutable
+
+      - name: Check the harness
+        # Red only for the harness: a harness step that failed, fewer cell jobs than planned or a cell without its log
+        # artifact (lib/receipts/harness-check.ts). Red ladder steps are listed by collect, not here.
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PLANNED: ${{ needs.plan.outputs.count }}
+          ATTEMPT: ${{ inputs.attempt || 1 }}
+        run: |
+          set -euo pipefail
+          yarn om harness-check --run "$GITHUB_RUN_ID" --attempt "$ATTEMPT" --planned "$PLANNED"

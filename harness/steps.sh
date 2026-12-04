@@ -18,7 +18,8 @@
 #   THIRD_PARTY    1 when the package is outside @open-mercato/* (adds --allow-third-party)
 #   REQUIRES_SPECS space-separated, deepest first: core:<id>, <npm>@<version> (a module) or lib:<npm>@<version> (a
 #                  library the module peers on: yarn add, not module add)
-#   REPLACES       space-separated core module IDs removed from src/modules.ts before add (slot swap)
+#   REPLACES       space-separated core module IDs the entry replaces (slot swap): removed from src/modules.ts in patch,
+#                  or, when the entry ships the same ID, pointed at MODULE_NPM in add after its requirements
 #   PATCHES        space-separated harness patch IDs (harness/lines.yml) that apply to OM_VERSION
 #   MODE           realistic | early (early: the package is preapproved for this run only)
 #   SMOKE_API      GET route of the module that requires auth (from facts), or empty
@@ -212,6 +213,21 @@ for (const m of (decl ? decl[1] : "").matchAll(re)) {
 }
 '
 preset_entries() { node_root -e "$PRESET_JS" "$APP/src/modules.ts"; }
+# `id from VAR` of entries a new app registers behind one switch of its own (next, 3 Dec: storage_s3 from
+# @open-mercato/storage-s3 when OM_ENABLE_STORAGE_S3 is on). Only the shape
+# `if (parseBooleanWithDefault(process.env.OM_ENABLE_<X>, false)) { enabledModules.push({ id, from }) }`; the
+# enterprise switches stay off. `module add` refuses such an ID ("registered behind a condition that is currently off").
+FLAGGED_JS='
+const fs = require("fs")
+const text = fs.readFileSync(process.argv[1], "utf8")
+const re = /if\s*\(\s*parseBooleanWithDefault\(\s*process\.env\.(OM_ENABLE_[A-Z0-9_]+)\s*,\s*false\s*\)\s*\)\s*\{\s*enabledModules\.push\(\s*\{\s*id:\s*[\x27"]([a-z][a-z0-9_]*)[\x27"]\s*,\s*from:\s*[\x27"]([^\x27"]+)[\x27"]\s*\}\s*\)\s*;?\s*\}/g
+for (const m of text.matchAll(re)) {
+  if (!m[1].startsWith("OM_ENABLE_ENTERPRISE")) process.stdout.write(m[2] + " " + m[3] + " " + m[1] + "\n")
+}
+'
+flagged_entries() { node_root -e "$FLAGGED_JS" "$APP/src/modules.ts"; }
+# The switch of an ID of the cell's package, or nothing.
+flag_of() { printf '%s\n' "$FLAGGED" | awk -v id="$1" -v from="$2" '$1 == id && $2 == from { print $3; exit }'; }
 registered() { [[ $'\n'"$REGISTERED"$'\n' == *$'\n'"$1 $2"$'\n'* ]]; }
 
 # A file om-cell owns, copied into $OUT: om-cell reads it (never the runner, so a symlink cannot reach a file only the
@@ -302,9 +318,15 @@ patch)
     cell "$APP" "bash $HARNESS/patches/$p.sh"
     [[ "$(patched)" == "$before" ]] || applied+=("$p")
   done
-  if [[ "$BASELINE" == 0 && -n "${REPLACES:-}" ]]; then
+  # A replaced ID the entry also ships (a drop-in) keeps its slot until add points it at the package: removed here, the
+  # requirements that add installs first would fail the app-wide dependency check (run 47005210885, classic preset).
+  removed=()
+  if [[ "$BASELINE" == 0 ]]; then
+    for id in ${REPLACES:-}; do [[ " ${MODULE_IDS:-} " == *" $id "* ]] || removed+=("$id"); done
+  fi
+  if ((${#removed[@]})); then
     before=$(patched)
-    cell "$APP" "bash $HARNESS/patches/slot-swap.sh $REPLACES"
+    cell "$APP" "bash $HARNESS/patches/slot-swap.sh ${removed[*]}"
     [[ "$(patched)" == "$before" ]] || applied+=(slot-swap)
   fi
   write_json_list "$OUT/patches.json" ${applied[@]+"${applied[@]}"}
@@ -364,15 +386,48 @@ add)
       cell "$APP" "$YARN_SAFE yarn mercato module add $s$extra"
     fi
   done
+  # Slot swap of a drop-in (README of data-sync-durable: "the whole change is one from"): yarn add of the tested version,
+  # then the core registration of the ID points at the package. Done after the requirements, which still need the core
+  # module, and never as a removal: until the package is registered, modules of the app that require the ID fail the
+  # dependency check of every mercato command.
   REGISTERED=$(preset_entries)
+  swapped=()
+  for id in ${REPLACES:-}; do
+    [[ " ${MODULE_IDS:-} " == *" $id "* ]] && registered "$id" @open-mercato/core && swapped+=("$id")
+  done
+  if ((${#swapped[@]})); then
+    cell "$APP" "$YARN_SAFE yarn add $(printf '%q' "$MODULE_SPEC")"
+    cell "$APP" "bash $HARNESS/patches/slot-swap.sh --to $MODULE_NPM ${swapped[*]}"
+    node_root -e '
+      const fs = require("fs"); const f = process.argv[1]; let l = []
+      try { l = JSON.parse(fs.readFileSync(f, "utf8")) } catch {}
+      if (!l.includes("slot-swap")) l.push("slot-swap")
+      fs.writeFileSync(f, JSON.stringify(l) + "\n")
+    ' "$OUT/patches.json"
+    say "slot-swap: ${swapped[*]} now registered from $MODULE_NPM instead of @open-mercato/core"
+  fi
+  REGISTERED=$(preset_entries)
+  FLAGGED=$(flagged_entries)
   in_preset=1
-  for id in ${MODULE_IDS:-}; do registered "$id" "$MODULE_NPM" || in_preset=0; done
+  switches=()
+  for id in ${MODULE_IDS:-}; do
+    registered "$id" "$MODULE_NPM" && continue
+    sw=$(flag_of "$id" "$MODULE_NPM")
+    if [[ "$sw" =~ ^OM_ENABLE_[A-Z0-9_]+$ ]]; then switches+=("$sw"); else in_preset=0; fi
+  done
   [[ -n "${MODULE_IDS:-}" ]] || in_preset=0
   flag=''
   [[ -n "${MODULE_FLAG:-}" ]] && flag=" --module $MODULE_FLAG"
-  if [[ "$in_preset" == 1 ]]; then
+  if ((${#swapped[@]})) && [[ "$in_preset" == 1 && ${#switches[@]} == 0 ]]; then
+    : # every ID of the package is registered from it after the slot swap
+  elif [[ "$in_preset" == 1 ]]; then
     say "in-preset: src/modules.ts already registers ${MODULE_IDS} from $MODULE_NPM; add is yarn add only"
     cell "$APP" "$YARN_SAFE yarn add $MODULE_SPEC"
+    # An ID behind a switch of the new app: the switch goes on in .env, as `module add` asks (generate reads .env).
+    for sw in ${switches[@]+"${switches[@]}"}; do
+      cell "$APP" "{ grep -Ev '^[[:space:]]*(export[[:space:]]+)?$sw[[:space:]]*=' .env >.env.harness || true; } && mv .env.harness .env && echo $sw=true >>.env"
+      say "in-preset behind $sw: $sw=true in .env"
+    done
     notes+=(in-preset)
   elif [[ "${MODULE_SPEC#"$MODULE_NPM"@}" == https://* ]]; then
     cell "$APP" "$YARN_SAFE yarn add $(printf '%q' "$MODULE_SPEC") && $YARN_SAFE yarn mercato module enable $MODULE_NPM$third$flag"

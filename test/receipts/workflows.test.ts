@@ -6,6 +6,7 @@ import { parse } from 'yaml'
 import { Step } from '../../lib/schema/common.ts'
 import { RETRY_WAIT_MAX_MS, retryDispatchInputs } from '../../lib/receipts/gather.ts'
 import { cellJobName, parseCellJobName } from '../../lib/receipts/matrix.ts'
+import { UPLOAD_STEP } from '../../lib/receipts/harness-check.ts'
 import { parseRunTitle, runTitle } from '../../lib/receipts/from-actions.ts'
 import { ROOT } from './helpers.ts'
 
@@ -20,6 +21,10 @@ type Wf = {
     string,
     {
       name?: string
+      needs?: string | string[]
+      if?: string
+      'continue-on-error'?: boolean
+      permissions?: Record<string, string>
       steps: {
         id?: string
         name?: string
@@ -107,6 +112,29 @@ describe('nightly.yml', () => {
     expect(cell.services!.postgres!.image).toBe(
       'pgvector/pgvector@sha256:724a4041afdb1750446e3f6b5cfa8f3b0ac5a2cf538ddfa6bfee4f94c2fa85c6',
     )
+  })
+
+  // D1a (4 Dec): a module that fails a ladder step is a result, the run stays green; red means the harness broke.
+  it('a red cell does not fail the run: continue-on-error on the cell job only, never on a step', () => {
+    expect(cell['continue-on-error']).toBe(true)
+    // on a step it would turn the conclusion the Actions API reports into success, and collect reads that conclusion
+    for (const s of cell.steps) expect(s, s.name).not.toHaveProperty('continue-on-error')
+    for (const [id, job] of Object.entries(nightly.jobs))
+      if (id !== 'cell') expect(job, id).not.toHaveProperty('continue-on-error')
+  })
+
+  it('the harness job judges the run after every cell, from the Actions API with read access only', () => {
+    const job = nightly.jobs.harness!
+    expect(job.needs).toEqual(['plan', 'cell'])
+    expect(job.if).toContain('!cancelled()')
+    expect(job.if).toContain("needs.plan.result == 'success'")
+    expect(job.permissions).toEqual({ contents: 'read', actions: 'read' })
+    const run = job.steps.map((s) => s.run ?? '').join('\n')
+    expect(run).toContain('yarn om harness-check --run "$GITHUB_RUN_ID" --attempt "$ATTEMPT" --planned "$PLANNED"')
+    // the upload step the check looks for, under the name it looks for
+    const upload = cell.steps.find((s) => s.name === UPLOAD_STEP)
+    expect(upload?.uses).toMatch(/^actions\/upload-artifact@/)
+    expect(upload?.if).toBe('always()')
   })
 
   it('the job name is the one collect parses back', () => {
