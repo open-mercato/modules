@@ -1,12 +1,12 @@
 {
   "locator": "npm:@open-mercato/documents",
-  "checkedAt": "2026-12-04T00:28:52Z",
+  "checkedAt": "2026-12-04T06:28:42Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@open-mercato/documents",
     "distTags": {
       "latest": "0.10.1",
-      "develop": "0.11.1-develop.9023.1.2fccfd5df9"
+      "develop": "0.11.1-develop.9026.1.b222faf7f2"
     },
     "latestStable": "0.10.1",
     "previousStable": "0.10.0",
@@ -82,9 +82,9 @@
     "repo": "open-mercato/open-mercato",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-04T00:28:43Z",
+    "pushedAt": "2026-12-04T06:22:55Z",
     "defaultBranch": "main",
-    "stars": 1989,
+    "stars": 1991,
     "license": "MIT",
     "topics": [
       "crm",
