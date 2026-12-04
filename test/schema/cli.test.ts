@@ -19,6 +19,7 @@ describe('lib/cli.ts (spec 5.4)', () => {
       'hive',
       'plan-matrix',
       'collect',
+      'harness-check',
       'cells-local',
       'emit',
       'plugin-sync',

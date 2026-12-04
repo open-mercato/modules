@@ -24,6 +24,29 @@ export interface GithubApiOptions {
   fetchImpl?: typeof fetch
 }
 
+/** Names of the artifacts of a run (`GET .../actions/runs/{id}/artifacts`), for the harness check of nightly.yml. */
+export async function listRunArtifacts(o: GithubApiOptions, runId: number): Promise<string[]> {
+  const base = (o.apiUrl ?? 'https://api.github.com').replace(/\/$/, '')
+  const f = o.fetchImpl ?? fetch
+  const out: string[] = []
+  for (let page = 1; page <= 20; page++) {
+    const path = `/repos/${o.repo}/actions/runs/${runId}/artifacts?per_page=100&page=${page}`
+    const res = await f(`${base}${path}`, {
+      headers: {
+        accept: 'application/vnd.github+json',
+        authorization: `Bearer ${o.token}`,
+        'x-github-api-version': '2022-11-28',
+        'user-agent': 'om-modules-collect',
+      },
+    })
+    if (!res.ok) throw new Error(`GET ${path}: ${res.status}`)
+    const r = (await res.json()) as { total_count: number; artifacts: { name: string; expired?: boolean }[] }
+    out.push(...r.artifacts.filter((a) => !a.expired).map((a) => a.name))
+    if (r.artifacts.length < 100 || page * 100 >= r.total_count) break
+  }
+  return out
+}
+
 export function githubActionsApi(o: GithubApiOptions): ActionsApi {
   const base = (o.apiUrl ?? 'https://api.github.com').replace(/\/$/, '')
   const f = o.fetchImpl ?? fetch
