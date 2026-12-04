@@ -1,13 +1,13 @@
 {
   "locator": "npm:@open-mercato/scheduler",
-  "checkedAt": "2026-12-03T18:28:49Z",
+  "checkedAt": "2026-12-04T00:28:52Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@open-mercato/scheduler",
     "distTags": {
       "canary": "0.6.8-canary.322.1.0b9d350501",
       "latest": "0.10.1",
-      "develop": "0.11.1-develop.9022.1.4a0659af46"
+      "develop": "0.11.1-develop.9023.1.2fccfd5df9"
     },
     "latestStable": "0.10.1",
     "previousStable": "0.10.0",
@@ -22,6 +22,7 @@
     "gitHead": null,
     "keywords": [],
     "maintainers": [
+      "patzick",
       "pat-lewczuk",
       "piotrkarwatka"
     ],
@@ -45,9 +46,9 @@
     "repo": "open-mercato/open-mercato",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-03T18:27:44Z",
+    "pushedAt": "2026-12-04T00:28:43Z",
     "defaultBranch": "main",
-    "stars": 1986,
+    "stars": 1989,
     "license": "MIT",
     "topics": [
       "crm",
