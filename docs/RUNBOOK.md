@@ -162,7 +162,7 @@ Timers on `cezar` (user systemd, UTC), in `~/.config/systemd/user/`:
 - `om-cron-sync.timer`: Mondays at 04:27, unit `om-cron@modules:sync.yml.service`.
 - `om-cron-release.timer` belongs to the site repository (`landing`, `release.yml`, 00/3:57 and 05:57). Leave it alone when you work on the registry.
 
-Each timer starts the template unit `om-cron@.service`, whose instance is `<repo>:<workflow file>`. It runs `~/bin/om-cron.sh <repo> <workflow file>`, for example `om-cron.sh modules watch.yml`. The script skips the slot when GitHub itself started a `schedule` run of that workflow in the last 45 minutes; otherwise it runs `gh workflow run <file> -R open-mercato/<repo>`. The timers fire 10 minutes after the GitHub cron, so a schedule run that GitHub did start is seen and the slot is skipped. If GitHub starts its run more than 45 minutes late, the workflow runs twice: `watch`, `sync` and `collect` queue behind their concurrency group, `nightly` has none and plans a second night (the memo skips cells already confirmed that day, but a plan made before the receipts exist does not know them).
+Each timer starts the template unit `om-cron@.service`, whose instance is `<repo>:<workflow file>`. It runs `~/bin/om-cron.sh <repo> <workflow file>`, for example `om-cron.sh modules watch.yml`. The script skips the slot only when GitHub created a `schedule` run of that workflow in the 45 minutes before the timer fires (for nightly, between 01:42 and 02:27 UTC). The timers fire 10 minutes after the GitHub cron, so a GitHub run that starts later than the timer, which is common because GitHub delays often exceed 10 minutes, is not seen, and neither is one that started more than 45 minutes before the timer. In both cases the workflow runs twice. `watch`, `sync` and `collect` queue behind their concurrency group. `nightly` has none and plans a second night (the memo skips cells already confirmed that day, but a plan made before the receipts exist does not know them), which costs a full second night of Actions minutes. Observed on 3 Dec: the GitHub schedule nightly ran at 00:40 UTC (run 47005210885), cezar dispatched another at 02:28 (run 47019911269), and both were collected into `data` (`chore(data): receipts 47005210885` and `receipts 47019911269`). The only `watch` schedule run since the split started 3h13m after its cron. When no recent GitHub run is found, the script runs `gh workflow run <file> -R open-mercato/<repo>`.
 
 The token is the `gh` CLI login of `wojciechszyjka` on `cezar` (OAuth; scopes `repo`, `workflow`, `read:org`, `gist`). Dispatches show in the run history with the event `workflow_dispatch`. `cezar` holds secrets: it never runs module code (AGENTS.md rule 4); the timers only send a dispatch.
 
@@ -198,7 +198,7 @@ ssh cezar 'systemctl --user start om-cron@modules:watch.yml.service'   # fires o
 4. If a slot is missed after that, enable them again with `enable --now` on the same names.
 5. Once the timers are gone for good, delete the dispatch path from this section.
 
-While both exist nothing needs to be done: the 45 minute rule keeps them from doubling a run.
+While both paths are live, doubled runs are expected, not exceptional (see the Schedule paragraph above, 3 Dec). After a double nightly, check for two receipts commits on `data` for the same night. To end the doubling, follow the one-week procedure above and then disable the timers.
 
 ## Repository setup
 
