@@ -1,13 +1,13 @@
 {
   "locator": "npm:@open-mercato/enterprise",
-  "checkedAt": "2026-12-05T15:33:56Z",
+  "checkedAt": "2026-12-05T18:28:43Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@open-mercato/enterprise",
     "distTags": {
       "canary": "0.6.8-canary.322.1.0b9d350501",
       "latest": "0.10.1",
-      "develop": "0.11.1-develop.9130.1.9fcaa88bfc"
+      "develop": "0.11.1-develop.9140.1.cd4e63f1f0"
     },
     "latestStable": "0.10.1",
     "previousStable": "0.10.0",
@@ -65,7 +65,7 @@
     "repo": "open-mercato/open-mercato",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-05T15:27:30Z",
+    "pushedAt": "2026-12-05T18:20:58Z",
     "defaultBranch": "main",
     "stars": 1994,
     "license": "MIT",
