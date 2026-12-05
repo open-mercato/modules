@@ -1,7 +1,7 @@
 {
   "locator": "npm:@dainamite/billing",
   "version": "1.2.0",
-  "computedAt": "2026-12-03T18:30:24Z",
+  "computedAt": "2026-12-05T03:13:02Z",
   "identity": {
     "type": "3rd-party",
     "typeReason": "Owner dainamite-technologies is not a public member of open-mercato and not in policy/community.yml.",
@@ -136,7 +136,7 @@
         },
         {
           "code": "NOT_VERIFIED",
-          "text": "Not judged on 0.9: our test app failed on 3 Dec."
+          "text": "Not judged on 0.9: our test app failed on 5 Dec."
         }
       ],
       "consentText": "Install @dainamite/billing@1.1.2"

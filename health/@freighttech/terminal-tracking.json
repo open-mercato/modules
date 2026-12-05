@@ -1,7 +1,7 @@
 {
   "locator": "npm:@freighttech/terminal-tracking",
   "version": "0.7.7",
-  "computedAt": "2026-12-04T03:14:18Z",
+  "computedAt": "2026-12-05T03:13:02Z",
   "identity": {
     "type": "community",
     "typeReason": "No repository; npm scope @freighttech is listed in policy/community.yml.",
@@ -169,7 +169,7 @@
         },
         {
           "code": "NOT_VERIFIED",
-          "text": "Not yet tested in a new app on next. In isolation (empty preset): in the age gate on 4 Dec."
+          "text": "Not yet tested in a new app on next. In isolation (empty preset): in the age gate on 5 Dec."
         }
       ],
       "until": "2026-12-07"
