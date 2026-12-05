@@ -1,12 +1,12 @@
 {
   "locator": "npm:@open-mercato/gateway-tpay",
-  "checkedAt": "2026-12-05T06:28:41Z",
+  "checkedAt": "2026-12-05T12:28:44Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@open-mercato/gateway-tpay",
     "distTags": {
       "latest": "0.10.1",
-      "develop": "0.11.1-develop.9125.1.bac5c113fa"
+      "develop": "0.11.1-develop.9127.1.568fdfb30e"
     },
     "latestStable": "0.10.1",
     "previousStable": "0.10.0",
@@ -46,7 +46,7 @@
     "repo": "open-mercato/open-mercato",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-05T05:43:08Z",
+    "pushedAt": "2026-12-05T12:17:31Z",
     "defaultBranch": "main",
     "stars": 1994,
     "license": "MIT",
@@ -244,6 +244,6 @@
   "advisories": [],
   "type": "official",
   "typeReason": "Scope @open-mercato.",
-  "downloads30d": 53038,
+  "downloads30d": 52839,
   "errors": []
 }

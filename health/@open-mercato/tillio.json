@@ -1,7 +1,7 @@
 {
   "locator": "npm:@open-mercato/tillio",
   "version": "0.10.1",
-  "computedAt": "2026-12-05T06:30:27Z",
+  "computedAt": "2026-12-05T12:30:19Z",
   "identity": {
     "type": "official",
     "typeReason": "Scope @open-mercato.",
@@ -168,7 +168,7 @@
   "evaluated": {
     "0.10": "0.10.1",
     "0.9": "0.9.0",
-    "next": "0.11.1-develop.9125.1.bac5c113fa"
+    "next": "0.11.1-develop.9127.1.568fdfb30e"
   },
   "verdictPreset": "classic"
 }
