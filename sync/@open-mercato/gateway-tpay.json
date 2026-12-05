@@ -1,12 +1,12 @@
 {
   "locator": "npm:@open-mercato/gateway-tpay",
-  "checkedAt": "2026-12-05T00:28:40Z",
+  "checkedAt": "2026-12-05T06:28:41Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@open-mercato/gateway-tpay",
     "distTags": {
       "latest": "0.10.1",
-      "develop": "0.11.1-develop.9121.1.1b6d34f5d8"
+      "develop": "0.11.1-develop.9125.1.bac5c113fa"
     },
     "latestStable": "0.10.1",
     "previousStable": "0.10.0",
@@ -46,9 +46,9 @@
     "repo": "open-mercato/open-mercato",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-05T00:24:55Z",
+    "pushedAt": "2026-12-05T05:43:08Z",
     "defaultBranch": "main",
-    "stars": 1992,
+    "stars": 1994,
     "license": "MIT",
     "topics": [
       "crm",
