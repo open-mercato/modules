@@ -305,7 +305,7 @@
         "from": "@open-mercato/core"
       }
     ],
-    "at": "2026-12-06T03:38:46Z",
+    "at": "2026-12-06T11:46:23Z",
     "measuredAt": "2026-12-04T02:28:01Z"
   },
   "0.8": {
@@ -602,7 +602,7 @@
         "from": "@open-mercato/core"
       }
     ],
-    "at": "2026-12-06T03:38:46Z",
+    "at": "2026-12-06T11:46:23Z",
     "measuredAt": "2026-11-22T09:46:31Z"
   },
   "0.9": {
@@ -903,11 +903,11 @@
         "from": "@open-mercato/core"
       }
     ],
-    "at": "2026-12-06T03:38:46Z",
+    "at": "2026-12-06T11:46:23Z",
     "measuredAt": "2026-12-04T02:28:01Z"
   },
   "next": {
-    "omVersion": "0.11.1-develop.9143.1.7c7b30f24f",
+    "omVersion": "0.11.1-develop.9150.1.743ef9f0fe",
     "empty": [
       {
         "id": "auth",
@@ -1216,7 +1216,7 @@
         "from": "@open-mercato/core"
       }
     ],
-    "at": "2026-12-06T03:38:46Z",
-    "measuredAt": "2026-12-06T02:28:00Z"
+    "at": "2026-12-06T11:46:23Z",
+    "measuredAt": "2026-12-06T10:32:03Z"
   }
 }
