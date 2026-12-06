@@ -1,7 +1,7 @@
 {
   "locator": "npm:@northbound-run/search-cloudflare",
   "version": "0.1.1",
-  "computedAt": "2026-12-01T09:22:22Z",
+  "computedAt": "2026-12-06T03:50:00Z",
   "identity": {
     "type": "3rd-party",
     "typeReason": "Owner Northbound-Run is not a public member of open-mercato and not in policy/community.yml.",
@@ -136,7 +136,7 @@
         },
         {
           "code": "NOT_VERIFIED",
-          "text": "Not judged on 0.9: our test app failed on 29 Nov."
+          "text": "Not judged on 0.9: our test app failed on 6 Dec."
         }
       ],
       "consentText": "Install @northbound-run/search-cloudflare@0.1.1"

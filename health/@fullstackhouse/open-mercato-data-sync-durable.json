@@ -1,7 +1,7 @@
 {
   "locator": "npm:@fullstackhouse/open-mercato-data-sync-durable",
   "version": "0.6.0",
-  "computedAt": "2026-12-04T03:14:18Z",
+  "computedAt": "2026-12-06T03:50:00Z",
   "identity": {
     "type": "community",
     "typeReason": "Repository fullstackhouse/open-mercato-durable returns 404; npm scope @fullstackhouse is listed in policy/community.yml.",
@@ -29,7 +29,7 @@
     "receipt": {
       "0.10": "verified",
       "0.9": "harness-red",
-      "next": "broken"
+      "next": "verified"
     },
     "fit": {
       "0.10": "ok",
@@ -55,7 +55,7 @@
     "declaredVsObserved": {
       "status": "mismatch",
       "notes": [
-        "Built for no tested line; verified on 0.10."
+        "Built for no tested line; verified on 0.10, next."
       ]
     }
   },
@@ -142,7 +142,7 @@
         },
         {
           "code": "NOT_VERIFIED",
-          "text": "Not judged on 0.9: our test app failed on 29 Nov."
+          "text": "Not judged on 0.9: our test app failed on 6 Dec."
         },
         {
           "code": "REPLACES",
@@ -152,12 +152,8 @@
       "consentText": "Install @fullstackhouse/open-mercato-data-sync-durable@0.6.0"
     },
     "next": {
-      "decision": "refuse",
+      "decision": "ask",
       "reasons": [
-        {
-          "code": "BROKEN",
-          "text": "Broken at add on next since 4 Nov."
-        },
         {
           "code": "THIRD_PARTY",
           "text": "Third-party code runs with access to all tenants' data."
@@ -166,14 +162,15 @@
           "code": "REPLACES",
           "text": "Replaces core data_sync. Remove the core registration first."
         }
-      ]
+      ],
+      "consentText": "Install @fullstackhouse/open-mercato-data-sync-durable@0.6.0"
     }
   },
   "state": "active",
   "recommended": {
     "0.10": "0.6.0",
     "0.9": "0.6.0",
-    "next": null
+    "next": "0.6.0"
   },
   "evaluated": {
     "0.10": "0.6.0",

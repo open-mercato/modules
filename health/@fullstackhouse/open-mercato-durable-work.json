@@ -1,7 +1,7 @@
 {
   "locator": "npm:@fullstackhouse/open-mercato-durable-work",
   "version": "0.6.0",
-  "computedAt": "2026-12-01T09:22:22Z",
+  "computedAt": "2026-12-06T03:50:00Z",
   "identity": {
     "type": "community",
     "typeReason": "Repository fullstackhouse/open-mercato-durable returns 404; npm scope @fullstackhouse is listed in policy/community.yml.",
@@ -136,7 +136,7 @@
         },
         {
           "code": "NOT_VERIFIED",
-          "text": "Not judged on 0.9: our test app failed on 29 Nov."
+          "text": "Not judged on 0.9: our test app failed on 6 Dec."
         }
       ],
       "consentText": "Install @fullstackhouse/open-mercato-durable-work@0.6.0"
