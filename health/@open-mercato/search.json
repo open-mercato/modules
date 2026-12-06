@@ -1,7 +1,7 @@
 {
   "locator": "npm:@open-mercato/search",
   "version": "0.10.1",
-  "computedAt": "2026-12-05T18:30:32Z",
+  "computedAt": "2026-12-06T00:02:15Z",
   "identity": {
     "type": "official",
     "typeReason": "Scope @open-mercato.",
@@ -168,7 +168,7 @@
   "evaluated": {
     "0.10": "0.10.1",
     "0.9": "0.9.0",
-    "next": "0.11.1-develop.9140.1.cd4e63f1f0"
+    "next": "0.11.1-develop.9143.1.7c7b30f24f"
   },
   "verdictPreset": "classic"
 }
