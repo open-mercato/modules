@@ -1,12 +1,12 @@
 {
   "locator": "npm:@open-mercato/web-research-tavily",
-  "checkedAt": "2026-12-06T00:00:39Z",
+  "checkedAt": "2026-12-06T06:28:39Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@open-mercato/web-research-tavily",
     "distTags": {
       "latest": "0.10.1",
-      "develop": "0.11.1-develop.9143.1.7c7b30f24f"
+      "develop": "0.11.1-develop.9150.1.743ef9f0fe"
     },
     "latestStable": "0.10.1",
     "previousStable": "0.10.0",
@@ -40,9 +40,9 @@
     "repo": "open-mercato/open-mercato",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-06T00:00:38Z",
+    "pushedAt": "2026-12-06T06:21:33Z",
     "defaultBranch": "main",
-    "stars": 1995,
+    "stars": 1996,
     "license": "MIT",
     "topics": [
       "crm",
