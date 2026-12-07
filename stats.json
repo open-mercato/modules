@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-07T08:00:23Z",
+  "at": "2026-12-07T12:28:44Z",
   "entries": {
     "github:Chmarusso/open-mercato-enrichment-treg": {
       "downloads30d": null,
@@ -50,7 +50,7 @@
       "stars": null
     },
     "npm:@fullstackhouse/open-mercato-health": {
-      "downloads30d": 3207,
+      "downloads30d": 3210,
       "stars": 0
     },
     "npm:@northbound-run/channel-cloudflare-email": {

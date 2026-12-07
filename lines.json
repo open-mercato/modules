@@ -1,5 +1,5 @@
 {
-  "resolvedAt": "2026-12-07T08:00:18Z",
+  "resolvedAt": "2026-12-07T12:28:38Z",
   "coreLatest": "0.10.1",
   "keepaliveAt": "2026-11-24T22:30:49Z",
   "lines": [
@@ -527,9 +527,9 @@
     },
     {
       "key": "next",
-      "version": "0.11.1-develop.9166.1.92a3424b33",
+      "version": "0.11.1-develop.9167.1.2e0cc6089c",
       "source": "develop",
-      "createApp": "create-mercato-app@0.11.1-develop.9166.1.92a3424b33",
+      "createApp": "create-mercato-app@0.11.1-develop.9167.1.2e0cc6089c",
       "cadence": "nightly",
       "preapproved": [
         "@open-mercato/*"
