@@ -1,7 +1,7 @@
 {
   "locator": "npm:@dainamite/billing",
   "version": "1.2.0",
-  "computedAt": "2026-12-07T04:30:27Z",
+  "computedAt": "2026-12-07T12:33:43Z",
   "identity": {
     "type": "3rd-party",
     "typeReason": "Owner dainamite-technologies is not a public member of open-mercato and not in policy/community.yml.",
@@ -149,19 +149,19 @@
           "text": "Third-party code runs with access to all tenants' data."
         }
       ],
-      "consentText": "Install @dainamite/billing@1.1.2"
+      "consentText": "Install @dainamite/billing@1.2.0"
     }
   },
   "state": "active",
   "recommended": {
     "0.10": "1.2.0",
     "0.9": null,
-    "next": "1.1.2"
+    "next": "1.2.0"
   },
   "evaluated": {
     "0.10": "1.2.0",
     "0.9": "1.2.0",
-    "next": "1.1.2"
+    "next": "1.2.0"
   },
   "verdictPreset": "classic"
 }
