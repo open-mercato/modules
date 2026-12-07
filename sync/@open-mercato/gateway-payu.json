@@ -1,6 +1,6 @@
 {
   "locator": "npm:@open-mercato/gateway-payu",
-  "checkedAt": "2026-11-30T15:29:34Z",
+  "checkedAt": "2026-12-07T04:28:39Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@open-mercato/gateway-payu",
@@ -19,8 +19,9 @@
     "gitHead": "5eb138494e7a71e5708a5d8257daa462478e526c",
     "keywords": [],
     "maintainers": [
+      "patzick",
       "pat-lewczuk",
-      "patryk.andrzejewski",
+      "dpalatynski",
       "piotrkarwatka"
     ],
     "peerDependencies": {},
@@ -41,6 +42,6 @@
   "advisories": [],
   "type": "official",
   "typeReason": "Scope @open-mercato.",
-  "downloads30d": 46,
+  "downloads30d": 189,
   "errors": []
 }

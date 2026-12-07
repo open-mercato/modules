@@ -1,6 +1,6 @@
 {
   "locator": "npm:@open-mercato/channel-fcm",
-  "checkedAt": "2026-12-07T00:28:45Z",
+  "checkedAt": "2026-12-07T04:28:39Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@open-mercato/channel-fcm",
@@ -47,7 +47,7 @@
     "repo": "open-mercato/open-mercato",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-07T00:26:09Z",
+    "pushedAt": "2026-12-07T04:27:26Z",
     "defaultBranch": "main",
     "stars": 1998,
     "license": "MIT",
