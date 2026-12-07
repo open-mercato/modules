@@ -1,7 +1,7 @@
 {
   "locator": "npm:@freighttech/terminal-tracking",
   "version": "0.7.7",
-  "computedAt": "2026-12-07T04:30:27Z",
+  "computedAt": "2026-12-07T15:20:11Z",
   "identity": {
     "type": "community",
     "typeReason": "No repository; npm scope @freighttech is listed in policy/community.yml.",
@@ -27,9 +27,9 @@
   },
   "signals": {
     "receipt": {
-      "0.10": "quarantine",
-      "0.9": "quarantine",
-      "next": "quarantine"
+      "0.10": "untested",
+      "0.9": "untested",
+      "next": "untested"
     },
     "fit": {
       "0.10": "ok",
@@ -94,7 +94,7 @@
     {
       "id": "VER-1",
       "pass": false,
-      "detail": "No installable version on 0.10."
+      "detail": "Not yet tested in a new app on 0.10. In isolation (empty preset): 0.7.7 in the age gate on 4 Dec."
     },
     {
       "id": "VER-2",
@@ -121,58 +121,46 @@
   "quality": null,
   "agentPolicy": {
     "0.10": {
-      "decision": "refuse",
+      "decision": "ask",
       "reasons": [
-        {
-          "code": "QUARANTINE",
-          "text": "Installs from 7 Dec (Yarn 5-day age gate)."
-        },
         {
           "code": "THIRD_PARTY",
           "text": "Third-party code runs with access to all tenants' data."
         },
         {
           "code": "NOT_VERIFIED",
-          "text": "Not yet tested in a new app on 0.10. In isolation (empty preset): in the age gate on 4 Dec."
+          "text": "Not yet tested in a new app on 0.10. In isolation (empty preset): 0.7.7 in the age gate on 4 Dec."
         }
       ],
-      "until": "2026-12-07"
+      "consentText": "Install @freighttech/terminal-tracking@0.7.6"
     },
     "0.9": {
-      "decision": "refuse",
+      "decision": "ask",
       "reasons": [
-        {
-          "code": "QUARANTINE",
-          "text": "Installs from 7 Dec (Yarn 5-day age gate)."
-        },
         {
           "code": "THIRD_PARTY",
           "text": "Third-party code runs with access to all tenants' data."
         },
         {
           "code": "NOT_VERIFIED",
-          "text": "Not yet tested in a new app on 0.9. In isolation (empty preset): in the age gate on 4 Dec."
+          "text": "Not yet tested in a new app on 0.9. In isolation (empty preset): 0.7.7 in the age gate on 4 Dec."
         }
       ],
-      "until": "2026-12-07"
+      "consentText": "Install @freighttech/terminal-tracking@0.7.6"
     },
     "next": {
-      "decision": "refuse",
+      "decision": "ask",
       "reasons": [
-        {
-          "code": "QUARANTINE",
-          "text": "Installs from 7 Dec (Yarn 5-day age gate)."
-        },
         {
           "code": "THIRD_PARTY",
           "text": "Third-party code runs with access to all tenants' data."
         },
         {
           "code": "NOT_VERIFIED",
-          "text": "Not yet tested in a new app on next. In isolation (empty preset): in the age gate on 7 Dec."
+          "text": "Not yet tested in a new app on next. In isolation (empty preset): 0.7.7 in the age gate on 7 Dec."
         }
       ],
-      "until": "2026-12-07"
+      "consentText": "Install @freighttech/terminal-tracking@0.7.6"
     }
   },
   "state": "active",
@@ -182,9 +170,9 @@
     "next": null
   },
   "evaluated": {
-    "0.10": "0.7.7",
-    "0.9": "0.7.7",
-    "next": "0.7.7"
+    "0.10": "0.7.6",
+    "0.9": "0.7.6",
+    "next": "0.7.6"
   },
   "verdictPreset": "classic"
 }

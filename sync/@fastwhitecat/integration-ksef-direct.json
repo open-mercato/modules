@@ -1,6 +1,6 @@
 {
   "locator": "npm:@fastwhitecat/integration-ksef-direct",
-  "checkedAt": "2026-12-07T04:28:39Z",
+  "checkedAt": "2026-12-07T15:17:52Z",
   "firstSeenAt": "2026-10-23T02:10:17Z",
   "npm": {
     "name": "@fastwhitecat/integration-ksef-direct",
@@ -97,6 +97,6 @@
   "advisories": [],
   "type": "community",
   "typeReason": "Repository owner FastWhiteCat is the GitHub org of certified partner Fast White Cat (policy/community.yml).",
-  "downloads30d": 893,
+  "downloads30d": 916,
   "errors": []
 }

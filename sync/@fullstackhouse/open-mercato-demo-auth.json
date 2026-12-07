@@ -1,6 +1,6 @@
 {
   "locator": "npm:@fullstackhouse/open-mercato-demo-auth",
-  "checkedAt": "2026-12-07T04:28:39Z",
+  "checkedAt": "2026-12-07T15:17:52Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@fullstackhouse/open-mercato-demo-auth",
@@ -41,7 +41,7 @@
     "repo": "fullstackhouse/open-mercato-demo-auth",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-11-30T17:08:55Z",
+    "pushedAt": "2026-12-07T12:35:14Z",
     "defaultBranch": "main",
     "stars": 0,
     "license": "MIT",
@@ -58,6 +58,6 @@
   "advisories": [],
   "type": "community",
   "typeReason": "Repository owner fullstackhouse is the GitHub org of certified partner Full Stack House (policy/community.yml).",
-  "downloads30d": 231,
+  "downloads30d": 232,
   "errors": []
 }

@@ -1,6 +1,6 @@
 {
   "locator": "npm:@dainamite/cpq-billing-connector",
-  "checkedAt": "2026-12-07T04:28:39Z",
+  "checkedAt": "2026-12-07T15:17:52Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@dainamite/cpq-billing-connector",
@@ -215,6 +215,6 @@
   "advisories": [],
   "type": "3rd-party",
   "typeReason": "Owner dainamite-technologies is not a public member of open-mercato and not in policy/community.yml.",
-  "downloads30d": 1994,
+  "downloads30d": 2001,
   "errors": []
 }

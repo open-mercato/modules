@@ -1,12 +1,12 @@
 {
   "locator": "npm:@open-mercato/tillio",
-  "checkedAt": "2026-12-07T12:28:44Z",
+  "checkedAt": "2026-12-07T15:17:52Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@open-mercato/tillio",
     "distTags": {
       "latest": "0.10.1",
-      "develop": "0.11.1-develop.9167.1.2e0cc6089c"
+      "develop": "0.11.1-develop.9171.1.fd2fe08d41"
     },
     "latestStable": "0.10.1",
     "previousStable": "0.10.0",
@@ -47,7 +47,7 @@
     "repo": "open-mercato/open-mercato",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-07T12:27:09Z",
+    "pushedAt": "2026-12-07T15:17:25Z",
     "defaultBranch": "main",
     "stars": 1998,
     "license": "MIT",

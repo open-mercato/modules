@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-07T12:28:44Z",
+  "at": "2026-12-07T15:17:52Z",
   "entries": {
     "github:Chmarusso/open-mercato-enrichment-treg": {
       "downloads30d": null,
@@ -10,43 +10,43 @@
       "stars": 0
     },
     "npm:@dainamite/billing": {
-      "downloads30d": 1977,
-      "stars": 1
-    },
-    "npm:@dainamite/cpq": {
-      "downloads30d": 2232,
-      "stars": 1
-    },
-    "npm:@dainamite/cpq-billing-connector": {
       "downloads30d": 1994,
       "stars": 1
     },
+    "npm:@dainamite/cpq": {
+      "downloads30d": 2250,
+      "stars": 1
+    },
+    "npm:@dainamite/cpq-billing-connector": {
+      "downloads30d": 2001,
+      "stars": 1
+    },
     "npm:@fastwhitecat/integration-ksef-direct": {
-      "downloads30d": 893,
+      "downloads30d": 916,
       "stars": 2
     },
     "npm:@freighttech/shipment-tracking": {
-      "downloads30d": 682,
+      "downloads30d": 672,
       "stars": 2
     },
     "npm:@freighttech/terminal-tracking": {
-      "downloads30d": 595,
+      "downloads30d": 590,
       "stars": 2
     },
     "npm:@freighttech/ui": {
-      "downloads30d": 176,
+      "downloads30d": 175,
       "stars": 2
     },
     "npm:@fullstackhouse/open-mercato-data-sync-durable": {
-      "downloads30d": 223,
+      "downloads30d": 224,
       "stars": null
     },
     "npm:@fullstackhouse/open-mercato-demo-auth": {
-      "downloads30d": 231,
+      "downloads30d": 232,
       "stars": 0
     },
     "npm:@fullstackhouse/open-mercato-durable-work": {
-      "downloads30d": 331,
+      "downloads30d": 380,
       "stars": null
     },
     "npm:@fullstackhouse/open-mercato-health": {
@@ -54,15 +54,15 @@
       "stars": 0
     },
     "npm:@northbound-run/channel-cloudflare-email": {
-      "downloads30d": 77,
+      "downloads30d": 82,
       "stars": 0
     },
     "npm:@northbound-run/search-cloudflare": {
-      "downloads30d": 101,
+      "downloads30d": 107,
       "stars": 0
     },
     "npm:@northbound-run/sync-google-sheets": {
-      "downloads30d": 98,
+      "downloads30d": 104,
       "stars": 0
     },
     "npm:@northbound-run/sync-shopify": {
@@ -134,7 +134,7 @@
       "stars": null
     },
     "npm:@open-mercato/forms": {
-      "downloads30d": 294,
+      "downloads30d": 297,
       "stars": null
     },
     "npm:@open-mercato/gateway-autopay": {
@@ -142,11 +142,11 @@
       "stars": null
     },
     "npm:@open-mercato/gateway-payu": {
-      "downloads30d": 189,
+      "downloads30d": 192,
       "stars": null
     },
     "npm:@open-mercato/gateway-przelewy24": {
-      "downloads30d": 185,
+      "downloads30d": 188,
       "stars": null
     },
     "npm:@open-mercato/gateway-stripe": {
@@ -162,7 +162,7 @@
       "stars": null
     },
     "npm:@open-mercato/pay-by-links": {
-      "downloads30d": 329,
+      "downloads30d": 336,
       "stars": null
     },
     "npm:@open-mercato/scheduler": {
@@ -226,23 +226,23 @@
       "stars": null
     },
     "npm:@piotrkarwatka/marketing-consents": {
-      "downloads30d": 63,
+      "downloads30d": 67,
       "stars": 1
     },
     "npm:@piotrkarwatka/visits": {
-      "downloads30d": 412,
+      "downloads30d": 411,
       "stars": null
     },
     "npm:create-mercato-module": {
-      "downloads30d": 215,
+      "downloads30d": 185,
       "stars": null
     },
     "npm:mercato-readiness-scanner": {
-      "downloads30d": 90,
+      "downloads30d": 87,
       "stars": null
     },
     "npm:open-mercato-generator": {
-      "downloads30d": 18,
+      "downloads30d": 17,
       "stars": 2
     }
   }
