@@ -1,13 +1,13 @@
 {
   "locator": "npm:@open-mercato/carrier-inpost",
-  "checkedAt": "2026-12-07T15:17:52Z",
+  "checkedAt": "2026-12-07T18:28:43Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@open-mercato/carrier-inpost",
     "distTags": {
       "canary": "1.0.0-canary.30085482738.1.198ca40",
       "latest": "0.10.1",
-      "develop": "0.11.1-develop.9171.1.fd2fe08d41"
+      "develop": "0.11.1-develop.9183.1.16df9087a5"
     },
     "latestStable": "0.10.1",
     "previousStable": "0.10.0",
@@ -48,7 +48,7 @@
     "repo": "open-mercato/open-mercato",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-07T15:17:25Z",
+    "pushedAt": "2026-12-07T18:26:10Z",
     "defaultBranch": "main",
     "stars": 1998,
     "license": "MIT",

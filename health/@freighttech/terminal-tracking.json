@@ -1,7 +1,7 @@
 {
   "locator": "npm:@freighttech/terminal-tracking",
   "version": "0.7.7",
-  "computedAt": "2026-12-07T15:20:11Z",
+  "computedAt": "2026-12-07T18:30:35Z",
   "identity": {
     "type": "community",
     "typeReason": "No repository; npm scope @freighttech is listed in policy/community.yml.",
@@ -27,9 +27,9 @@
   },
   "signals": {
     "receipt": {
-      "0.10": "untested",
-      "0.9": "untested",
-      "next": "untested"
+      "0.10": "quarantine",
+      "0.9": "quarantine",
+      "next": "quarantine"
     },
     "fit": {
       "0.10": "ok",
@@ -94,7 +94,7 @@
     {
       "id": "VER-1",
       "pass": false,
-      "detail": "Not yet tested in a new app on 0.10. In isolation (empty preset): 0.7.7 in the age gate on 4 Dec."
+      "detail": "Receipt on 0.10: new release in the install age gate on 4 Dec."
     },
     {
       "id": "VER-2",
@@ -129,10 +129,10 @@
         },
         {
           "code": "NOT_VERIFIED",
-          "text": "Not yet tested in a new app on 0.10. In isolation (empty preset): 0.7.7 in the age gate on 4 Dec."
+          "text": "Not yet tested in a new app on 0.10. In isolation (empty preset): in the age gate on 4 Dec."
         }
       ],
-      "consentText": "Install @freighttech/terminal-tracking@0.7.6"
+      "consentText": "Install @freighttech/terminal-tracking@0.7.7"
     },
     "0.9": {
       "decision": "ask",
@@ -143,10 +143,10 @@
         },
         {
           "code": "NOT_VERIFIED",
-          "text": "Not yet tested in a new app on 0.9. In isolation (empty preset): 0.7.7 in the age gate on 4 Dec."
+          "text": "Not yet tested in a new app on 0.9. In isolation (empty preset): in the age gate on 4 Dec."
         }
       ],
-      "consentText": "Install @freighttech/terminal-tracking@0.7.6"
+      "consentText": "Install @freighttech/terminal-tracking@0.7.7"
     },
     "next": {
       "decision": "ask",
@@ -157,10 +157,10 @@
         },
         {
           "code": "NOT_VERIFIED",
-          "text": "Not yet tested in a new app on next. In isolation (empty preset): 0.7.7 in the age gate on 7 Dec."
+          "text": "Not yet tested in a new app on next. In isolation (empty preset): in the age gate on 7 Dec."
         }
       ],
-      "consentText": "Install @freighttech/terminal-tracking@0.7.6"
+      "consentText": "Install @freighttech/terminal-tracking@0.7.7"
     }
   },
   "state": "active",
@@ -170,9 +170,9 @@
     "next": null
   },
   "evaluated": {
-    "0.10": "0.7.6",
-    "0.9": "0.7.6",
-    "next": "0.7.6"
+    "0.10": "0.7.7",
+    "0.9": "0.7.7",
+    "next": "0.7.7"
   },
   "verdictPreset": "classic"
 }
