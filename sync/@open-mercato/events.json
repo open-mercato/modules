@@ -1,13 +1,13 @@
 {
   "locator": "npm:@open-mercato/events",
-  "checkedAt": "2026-12-07T04:28:39Z",
+  "checkedAt": "2026-12-07T08:00:23Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@open-mercato/events",
     "distTags": {
       "canary": "0.6.8-canary.322.1.0b9d350501",
       "latest": "0.10.1",
-      "develop": "0.11.1-develop.9165.1.a01935490f"
+      "develop": "0.11.1-develop.9166.1.92a3424b33"
     },
     "latestStable": "0.10.1",
     "previousStable": "0.10.0",
@@ -41,7 +41,7 @@
     "repo": "open-mercato/open-mercato",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-07T04:27:26Z",
+    "pushedAt": "2026-12-07T08:00:21Z",
     "defaultBranch": "main",
     "stars": 1998,
     "license": "MIT",
@@ -239,6 +239,6 @@
   "advisories": [],
   "type": "official",
   "typeReason": "Scope @open-mercato.",
-  "downloads30d": 108525,
+  "downloads30d": 117140,
   "errors": []
 }
