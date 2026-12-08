@@ -1,13 +1,13 @@
 {
   "locator": "npm:@open-mercato/telemetry",
-  "checkedAt": "2026-12-08T06:28:45Z",
+  "checkedAt": "2026-12-08T12:28:44Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@open-mercato/telemetry",
     "distTags": {
       "canary": "0.6.8-canary.322.1.0b9d350501",
       "latest": "0.10.1",
-      "develop": "0.11.1-develop.9186.1.639c65c49a"
+      "develop": "0.11.1-develop.9187.1.f84bd985a5"
     },
     "latestStable": "0.10.1",
     "previousStable": "0.10.0",
@@ -41,7 +41,7 @@
     "repo": "open-mercato/open-mercato",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-08T06:27:49Z",
+    "pushedAt": "2026-12-08T12:28:45Z",
     "defaultBranch": "main",
     "stars": 2000,
     "license": "MIT",
@@ -239,6 +239,6 @@
   "advisories": [],
   "type": "official",
   "typeReason": "Scope @open-mercato.",
-  "downloads30d": 99705,
+  "downloads30d": 100524,
   "errors": []
 }

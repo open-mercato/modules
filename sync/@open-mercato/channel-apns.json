@@ -1,12 +1,12 @@
 {
   "locator": "npm:@open-mercato/channel-apns",
-  "checkedAt": "2026-12-08T01:56:30Z",
+  "checkedAt": "2026-12-08T12:28:44Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@open-mercato/channel-apns",
     "distTags": {
       "latest": "0.10.1",
-      "develop": "0.11.1-develop.9186.1.639c65c49a"
+      "develop": "0.11.1-develop.9187.1.f84bd985a5"
     },
     "latestStable": "0.10.1",
     "previousStable": "0.10.0",
@@ -47,7 +47,7 @@
     "repo": "open-mercato/open-mercato",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-08T01:48:40Z",
+    "pushedAt": "2026-12-08T12:28:45Z",
     "defaultBranch": "main",
     "stars": 2000,
     "license": "MIT",
@@ -245,6 +245,6 @@
   "advisories": [],
   "type": "official",
   "typeReason": "Scope @open-mercato.",
-  "downloads30d": 70041,
+  "downloads30d": 70839,
   "errors": []
 }
