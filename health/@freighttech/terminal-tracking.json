@@ -1,7 +1,7 @@
 {
   "locator": "npm:@freighttech/terminal-tracking",
   "version": "0.7.7",
-  "computedAt": "2026-12-07T18:30:35Z",
+  "computedAt": "2026-12-08T03:14:35Z",
   "identity": {
     "type": "community",
     "typeReason": "No repository; npm scope @freighttech is listed in policy/community.yml.",
@@ -27,7 +27,7 @@
   },
   "signals": {
     "receipt": {
-      "0.10": "quarantine",
+      "0.10": "broken",
       "0.9": "quarantine",
       "next": "quarantine"
     },
@@ -94,7 +94,7 @@
     {
       "id": "VER-1",
       "pass": false,
-      "detail": "Receipt on 0.10: new release in the install age gate on 4 Dec."
+      "detail": "Broken at typecheck on 0.10 since 8 Dec."
     },
     {
       "id": "VER-2",
@@ -121,18 +121,17 @@
   "quality": null,
   "agentPolicy": {
     "0.10": {
-      "decision": "ask",
+      "decision": "refuse",
       "reasons": [
+        {
+          "code": "BROKEN",
+          "text": "Broken at typecheck on 0.10 since 8 Dec."
+        },
         {
           "code": "THIRD_PARTY",
           "text": "Third-party code runs with access to all tenants' data."
-        },
-        {
-          "code": "NOT_VERIFIED",
-          "text": "Not yet tested in a new app on 0.10. In isolation (empty preset): in the age gate on 4 Dec."
         }
-      ],
-      "consentText": "Install @freighttech/terminal-tracking@0.7.7"
+      ]
     },
     "0.9": {
       "decision": "ask",

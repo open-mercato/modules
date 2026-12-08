@@ -1,7 +1,7 @@
 {
   "locator": "npm:@open-mercato/ai-assistant",
   "version": "0.10.1",
-  "computedAt": "2026-12-08T00:30:29Z",
+  "computedAt": "2026-12-08T03:14:35Z",
   "identity": {
     "type": "official",
     "typeReason": "Scope @open-mercato.",
@@ -151,7 +151,7 @@
       "reasons": [
         {
           "code": "NOT_VERIFIED",
-          "text": "Not yet tested in a new app on next. In isolation (empty preset): 0.10.1 broken at typecheck on 7 Dec."
+          "text": "Not yet tested in a new app on next. In isolation (empty preset): 0.10.1 broken at typecheck on 8 Dec."
         },
         {
           "code": "IN_PRESET",
