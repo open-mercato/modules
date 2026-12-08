@@ -1,13 +1,13 @@
 {
   "locator": "npm:@open-mercato/carrier-inpost",
-  "checkedAt": "2026-12-08T00:28:45Z",
+  "checkedAt": "2026-12-08T01:56:30Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@open-mercato/carrier-inpost",
     "distTags": {
       "canary": "1.0.0-canary.30085482738.1.198ca40",
       "latest": "0.10.1",
-      "develop": "0.11.1-develop.9185.1.e650abe817"
+      "develop": "0.11.1-develop.9186.1.639c65c49a"
     },
     "latestStable": "0.10.1",
     "previousStable": "0.10.0",
@@ -48,9 +48,9 @@
     "repo": "open-mercato/open-mercato",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-08T00:21:27Z",
+    "pushedAt": "2026-12-08T01:48:40Z",
     "defaultBranch": "main",
-    "stars": 1999,
+    "stars": 2000,
     "license": "MIT",
     "topics": [
       "crm",
