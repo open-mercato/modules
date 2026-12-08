@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T14:14:04.954Z",
-  "next": "0.11.1-develop.9187.1.f84bd985a5",
+  "generatedAt": "2026-12-08T18:16:47.984Z",
+  "next": "0.11.1-develop.9205.1.f0bc7d59e7",
   "base": "0.10.1",
-  "summary": "16 of 16 modules outside the @open-mercato scope use APIs that changed since 0.10.1. 0 break statically. Receipts on next: 6 verified, 1 broken.",
+  "summary": "16 of 16 modules outside the @open-mercato scope use APIs that changed since 0.10.1. 0 break statically. Receipts on next: 0 verified, 0 broken.",
   "changedApis": [
     {
       "symbol": "@open-mercato/shared/lib/di/container#createRequestContainer",
@@ -359,6 +359,13 @@
       ]
     },
     {
+      "symbol": "@open-mercato/shared/modules/search#SearchFieldPolicy",
+      "change": "signature",
+      "modules": [
+        "npm:@northbound-run/search-cloudflare"
+      ]
+    },
+    {
       "symbol": "@open-mercato/ui/backend/CrudForm#CrudForm",
       "change": "signature",
       "modules": [
@@ -389,8 +396,8 @@
   ],
   "staticBreaks": [],
   "receiptsOnNext": {
-    "verified": 6,
-    "broken": 1
+    "verified": 0,
+    "broken": 0
   },
   "sameFailure": [],
   "loadBearing": [
