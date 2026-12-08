@@ -1,7 +1,7 @@
 {
   "locator": "npm:@dainamite/cpq-billing-connector",
   "version": "5.4.0",
-  "computedAt": "2026-12-07T15:20:11Z",
+  "computedAt": "2026-12-08T14:14:05Z",
   "identity": {
     "type": "3rd-party",
     "typeReason": "Owner dainamite-technologies is not a public member of open-mercato and not in policy/community.yml.",
@@ -149,19 +149,19 @@
           "text": "Third-party code runs with access to all tenants' data."
         }
       ],
-      "consentText": "Install @dainamite/cpq-billing-connector@5.3.0"
+      "consentText": "Install @dainamite/cpq-billing-connector@5.4.0"
     }
   },
   "state": "active",
   "recommended": {
     "0.10": "5.3.0",
     "0.9": null,
-    "next": "5.3.0"
+    "next": "5.4.0"
   },
   "evaluated": {
     "0.10": "5.3.0",
     "0.9": "5.4.0",
-    "next": "5.3.0"
+    "next": "5.4.0"
   },
   "verdictPreset": "classic"
 }

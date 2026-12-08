@@ -1,7 +1,7 @@
 {
   "locator": "npm:@open-mercato/channel-expo",
   "version": "0.10.1",
-  "computedAt": "2026-12-08T12:30:35Z",
+  "computedAt": "2026-12-08T14:14:05Z",
   "identity": {
     "type": "official",
     "typeReason": "Scope @open-mercato.",
@@ -150,7 +150,7 @@
       "reasons": [
         {
           "code": "NOT_VERIFIED",
-          "text": "Not yet tested in a new app on next."
+          "text": "Not yet tested in a new app on next. In isolation (empty preset): 0.10.1 broken at typecheck on 8 Dec."
         },
         {
           "code": "IN_PRESET",
