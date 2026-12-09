@@ -1,6 +1,6 @@
 {
   "om": "0.10.1",
-  "computedAt": "2026-12-09T18:30:34.028Z",
+  "computedAt": "2026-12-09T20:51:30.838Z",
   "driftAgainst": "0.10.1",
   "cells": {
     "github:fullstackhouse/open-mercato-client-auth@0.4.0": {

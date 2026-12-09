@@ -1,7 +1,7 @@
 {
   "locator": "npm:@open-mercato/channel-apns",
   "version": "0.10.1",
-  "computedAt": "2026-12-09T18:30:35Z",
+  "computedAt": "2026-12-09T20:51:32Z",
   "identity": {
     "type": "official",
     "typeReason": "Scope @open-mercato.",
@@ -168,7 +168,7 @@
   "evaluated": {
     "0.10": "0.10.1",
     "0.9": "0.9.0",
-    "next": "0.11.1-develop.9226.1.2ed8e97afe"
+    "next": "0.11.1-develop.9231.1.f38acfbf86"
   },
   "verdictPreset": "classic"
 }
