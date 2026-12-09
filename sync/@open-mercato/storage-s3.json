@@ -1,13 +1,13 @@
 {
   "locator": "npm:@open-mercato/storage-s3",
-  "checkedAt": "2026-12-09T00:28:47Z",
+  "checkedAt": "2026-12-09T12:28:54Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@open-mercato/storage-s3",
     "distTags": {
       "canary": "0.6.8-canary.322.1.0b9d350501",
       "latest": "0.10.1",
-      "develop": "0.11.1-develop.9215.1.d8dd04606f"
+      "develop": "0.11.1-develop.9217.1.a36105f17c"
     },
     "latestStable": "0.10.1",
     "previousStable": "0.10.0",
@@ -49,9 +49,9 @@
     "repo": "open-mercato/open-mercato",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-09T00:26:06Z",
+    "pushedAt": "2026-12-09T12:23:57Z",
     "defaultBranch": "main",
-    "stars": 2005,
+    "stars": 2006,
     "license": "MIT",
     "topics": [
       "crm",
@@ -247,6 +247,6 @@
   "advisories": [],
   "type": "official",
   "typeReason": "Scope @open-mercato.",
-  "downloads30d": 66255,
+  "downloads30d": 66177,
   "errors": []
 }
