@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T15:56:33.032Z",
-  "next": "0.11.1-develop.9217.1.a36105f17c",
+  "generatedAt": "2026-12-09T18:30:35.031Z",
+  "next": "0.11.1-develop.9226.1.2ed8e97afe",
   "base": "0.10.1",
-  "summary": "16 of 16 modules outside the @open-mercato scope use APIs that changed since 0.10.1. 0 break statically. Receipts on next: 6 verified, 3 broken.",
+  "summary": "16 of 16 modules outside the @open-mercato scope use APIs that changed since 0.10.1. 0 break statically. Receipts on next: 0 verified, 0 broken.",
   "changedApis": [
     {
       "symbol": "@open-mercato/shared/lib/di/container#createRequestContainer",
@@ -111,6 +111,16 @@
       ]
     },
     {
+      "symbol": "@open-mercato/shared/lib/logger#createLogger",
+      "change": "signature",
+      "modules": [
+        "npm:@dainamite/billing",
+        "npm:@fullstackhouse/open-mercato-data-sync-durable",
+        "npm:@northbound-run/channel-cloudflare-email",
+        "npm:@piotrkarwatka/marketing-consents"
+      ]
+    },
+    {
       "symbol": "@open-mercato/ai-assistant/modules/ai_assistant/lib/ai-agent-definition#AiAgentDefinition",
       "change": "signature",
       "modules": [
@@ -134,15 +144,6 @@
       "modules": [
         "github:fullstackhouse/open-mercato-client-auth",
         "npm:@dainamite/cpq",
-        "npm:@piotrkarwatka/marketing-consents"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/logger#createLogger",
-      "change": "signature",
-      "modules": [
-        "npm:@fullstackhouse/open-mercato-data-sync-durable",
-        "npm:@northbound-run/channel-cloudflare-email",
         "npm:@piotrkarwatka/marketing-consents"
       ]
     },
@@ -374,6 +375,13 @@
       ]
     },
     {
+      "symbol": "@open-mercato/shared/lib/encryption/indexDoc#decryptIndexDocForSearch",
+      "change": "signature",
+      "modules": [
+        "npm:@dainamite/billing"
+      ]
+    },
+    {
       "symbol": "@open-mercato/shared/modules/registry#Module",
       "change": "signature",
       "modules": [
@@ -402,6 +410,13 @@
       ]
     },
     {
+      "symbol": "@open-mercato/ui/backend/inputs#TagsInput",
+      "change": "signature",
+      "modules": [
+        "npm:@dainamite/cpq"
+      ]
+    },
+    {
       "symbol": "@open-mercato/ui/backend/RowActions#RowActionItem",
       "change": "signature",
       "modules": [
@@ -418,8 +433,8 @@
   ],
   "staticBreaks": [],
   "receiptsOnNext": {
-    "verified": 6,
-    "broken": 3
+    "verified": 0,
+    "broken": 0
   },
   "sameFailure": [],
   "loadBearing": [

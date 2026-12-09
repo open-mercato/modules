@@ -1,6 +1,6 @@
 {
   "om": "0.10.1",
-  "computedAt": "2026-12-09T12:30:37.918Z",
+  "computedAt": "2026-12-09T18:30:34.028Z",
   "driftAgainst": "0.10.1",
   "cells": {
     "github:fullstackhouse/open-mercato-client-auth@0.4.0": {
@@ -135,6 +135,18 @@
       },
       "hostDuplicates": []
     },
+    "npm:@dainamite/billing@2.0.0": {
+      "status": "ok",
+      "checked": 130,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": "^0.9.0",
+        "kind": "caret-0x",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "npm:@dainamite/cpq-billing-connector@0.1.1": {
       "status": "ok",
       "checked": 6,
@@ -244,6 +256,18 @@
       "hostDuplicates": []
     },
     "npm:@dainamite/cpq-billing-connector@5.4.0": {
+      "status": "ok",
+      "checked": 49,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": "^0.9.0",
+        "kind": "caret-0x",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@dainamite/cpq-billing-connector@6.0.0": {
       "status": "ok",
       "checked": 49,
       "missing": [],
@@ -378,6 +402,18 @@
     "npm:@dainamite/cpq@1.4.0": {
       "status": "ok",
       "checked": 114,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": "^0.9.0",
+        "kind": "caret-0x",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@dainamite/cpq@1.5.0": {
+      "status": "ok",
+      "checked": 117,
       "missing": [],
       "drift": [],
       "declared": {

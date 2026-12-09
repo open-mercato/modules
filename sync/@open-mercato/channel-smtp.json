@@ -1,12 +1,12 @@
 {
   "locator": "npm:@open-mercato/channel-smtp",
-  "checkedAt": "2026-12-09T12:28:54Z",
+  "checkedAt": "2026-12-09T18:28:48Z",
   "firstSeenAt": "2026-11-04T22:13:11Z",
   "npm": {
     "name": "@open-mercato/channel-smtp",
     "distTags": {
       "latest": "0.10.1",
-      "develop": "0.11.1-develop.9217.1.a36105f17c"
+      "develop": "0.11.1-develop.9226.1.2ed8e97afe"
     },
     "latestStable": "0.10.1",
     "previousStable": "0.10.0",
@@ -47,9 +47,9 @@
     "repo": "open-mercato/open-mercato",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-09T12:23:57Z",
+    "pushedAt": "2026-12-09T18:24:13Z",
     "defaultBranch": "main",
-    "stars": 2006,
+    "stars": 2007,
     "license": "MIT",
     "topics": [
       "crm",

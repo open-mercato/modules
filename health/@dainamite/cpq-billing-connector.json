@@ -1,7 +1,7 @@
 {
   "locator": "npm:@dainamite/cpq-billing-connector",
-  "version": "5.4.0",
-  "computedAt": "2026-12-08T14:14:05Z",
+  "version": "6.0.0",
+  "computedAt": "2026-12-09T18:30:35Z",
   "identity": {
     "type": "3rd-party",
     "typeReason": "Owner dainamite-technologies is not a public member of open-mercato and not in policy/community.yml.",
@@ -47,7 +47,7 @@
     },
     "maintenance": {
       "status": "current",
-      "lastRelease": "2026-12-01",
+      "lastRelease": "2026-12-09",
       "catchUpDays": null
     },
     "declaredVsObserved": {
