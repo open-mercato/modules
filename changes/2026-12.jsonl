@@ -3,3 +3,4 @@
 {"at":"2026-12-04T03:14:18Z","type":"tier-change","locator":"npm:@fullstackhouse/open-mercato-data-sync-durable","from":"listed","to":"verified"}
 {"at":"2026-12-04T04:10:23Z","type":"tier-change","locator":"npm:@open-mercato/storage-s3","from":"listed","to":"verified"}
 {"at":"2026-12-07T03:14:00Z","type":"tier-change","locator":"npm:@dainamite/cpq-billing-connector","from":"verified","to":"listed"}
+{"at":"2026-12-10T18:28:53Z","type":"tier-change","locator":"npm:@dainamite/cpq-billing-connector","from":"listed","to":"verified"}

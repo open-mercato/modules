@@ -1,6 +1,6 @@
 {
   "om": "0.10.1",
-  "computedAt": "2026-12-10T12:30:29.146Z",
+  "computedAt": "2026-12-10T18:28:51.512Z",
   "driftAgainst": "0.10.1",
   "cells": {
     "github:TeamEnxoo/enxoo-om-docgen@0.1.2": {
@@ -159,6 +159,30 @@
       },
       "hostDuplicates": []
     },
+    "npm:@dainamite/billing@2.1.0": {
+      "status": "ok",
+      "checked": 132,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": "^0.9.0",
+        "kind": "caret-0x",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@dainamite/billing@2.1.1": {
+      "status": "ok",
+      "checked": 132,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": ">=0.9.0 <0.11.0",
+        "kind": "bounded",
+        "satisfied": true
+      },
+      "hostDuplicates": []
+    },
     "npm:@dainamite/cpq-billing-connector@0.1.1": {
       "status": "ok",
       "checked": 6,
@@ -288,6 +312,30 @@
         "range": "^0.9.0",
         "kind": "caret-0x",
         "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@dainamite/cpq-billing-connector@6.1.0": {
+      "status": "ok",
+      "checked": 49,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": "^0.9.0",
+        "kind": "caret-0x",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@dainamite/cpq-billing-connector@6.1.1": {
+      "status": "ok",
+      "checked": 49,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": ">=0.9.0 <0.11.0",
+        "kind": "bounded",
+        "satisfied": true
       },
       "hostDuplicates": []
     },
@@ -432,6 +480,30 @@
         "range": "^0.9.0",
         "kind": "caret-0x",
         "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@dainamite/cpq@1.6.0": {
+      "status": "ok",
+      "checked": 126,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": "^0.9.0",
+        "kind": "caret-0x",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@dainamite/cpq@1.6.1": {
+      "status": "ok",
+      "checked": 126,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": ">=0.9.0 <0.11.0",
+        "kind": "bounded",
+        "satisfied": true
       },
       "hostDuplicates": []
     },

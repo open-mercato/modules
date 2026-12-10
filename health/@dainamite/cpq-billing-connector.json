@@ -1,7 +1,7 @@
 {
   "locator": "npm:@dainamite/cpq-billing-connector",
-  "version": "6.0.0",
-  "computedAt": "2026-12-10T03:15:53Z",
+  "version": "6.1.1",
+  "computedAt": "2026-12-10T18:28:53Z",
   "identity": {
     "type": "3rd-party",
     "typeReason": "Owner dainamite-technologies is not a public member of open-mercato and not in policy/community.yml.",
@@ -28,7 +28,7 @@
   "signals": {
     "receipt": {
       "0.10": "verified",
-      "0.9": "quarantine",
+      "0.9": "untested",
       "next": "verified"
     },
     "fit": {
@@ -47,7 +47,7 @@
     },
     "maintenance": {
       "status": "current",
-      "lastRelease": "2026-12-09",
+      "lastRelease": "2026-12-10",
       "catchUpDays": null
     },
     "declaredVsObserved": {
@@ -90,8 +90,8 @@
     },
     {
       "id": "VER-1",
-      "pass": false,
-      "detail": "Broken at typecheck on 0.10 since 7 Dec."
+      "pass": true,
+      "detail": "Receipt on 0.10: verified (5.3.0)."
     },
     {
       "id": "VER-2",
@@ -114,7 +114,7 @@
       "detail": "Tarball repository.url matches the descriptor."
     }
   ],
-  "tier": "listed",
+  "tier": "verified",
   "quality": null,
   "agentPolicy": {
     "0.10": {
@@ -128,8 +128,12 @@
       "consentText": "Install @dainamite/cpq-billing-connector@5.3.0"
     },
     "0.9": {
-      "decision": "ask",
+      "decision": "refuse",
       "reasons": [
+        {
+          "code": "QUARANTINE",
+          "text": "Installs from 15 Dec (Yarn 5-day age gate)."
+        },
         {
           "code": "THIRD_PARTY",
           "text": "Third-party code runs with access to all tenants' data."
@@ -139,7 +143,7 @@
           "text": "Not yet tested in a new app on 0.9. In isolation (empty preset): 6.0.0 in the age gate on 10 Dec."
         }
       ],
-      "consentText": "Install @dainamite/cpq-billing-connector@5.4.0"
+      "until": "2026-12-15"
     },
     "next": {
       "decision": "ask",
@@ -160,7 +164,7 @@
   },
   "evaluated": {
     "0.10": "5.3.0",
-    "0.9": "5.4.0",
+    "0.9": "6.1.1",
     "next": "5.4.0"
   },
   "verdictPreset": "classic"

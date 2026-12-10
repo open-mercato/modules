@@ -1,13 +1,13 @@
 {
   "locator": "npm:@open-mercato/onboarding",
-  "checkedAt": "2026-12-10T12:28:47Z",
+  "checkedAt": "2026-12-10T18:26:48Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@open-mercato/onboarding",
     "distTags": {
       "canary": "0.6.8-canary.322.1.0b9d350501",
       "latest": "0.10.1",
-      "develop": "0.11.1-develop.9252.1.104821c3e9"
+      "develop": "0.11.1-develop.9334.1.1af2bd5cae"
     },
     "latestStable": "0.10.1",
     "previousStable": "0.10.0",
@@ -39,7 +39,7 @@
     "repo": "open-mercato/open-mercato",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-10T12:28:45Z",
+    "pushedAt": "2026-12-10T18:19:28Z",
     "defaultBranch": "main",
     "stars": 2008,
     "license": "MIT",
