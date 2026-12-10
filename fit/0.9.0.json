@@ -1,8 +1,37 @@
 {
   "om": "0.9.0",
-  "computedAt": "2026-12-09T20:51:30.838Z",
+  "computedAt": "2026-12-10T00:01:36.174Z",
   "driftAgainst": "0.10.1",
   "cells": {
+    "github:TeamEnxoo/enxoo-om-docgen@0.1.2": {
+      "status": "no-fit",
+      "checked": 118,
+      "missing": [
+        {
+          "pkg": "@open-mercato/ui",
+          "subpath": "theme/ContentSecurityPolicyProvider",
+          "symbol": null,
+          "kind": "subpath"
+        }
+      ],
+      "drift": [
+        "@open-mercato/ai-assistant/modules/ai_assistant/lib/ai-agent-definition#AiAgentDefinition",
+        "@open-mercato/ai-assistant/modules/ai_assistant/lib/types#AiToolDefinition",
+        "@open-mercato/shared/lib/commands#CommandBus",
+        "@open-mercato/shared/lib/commands#CommandHandler",
+        "@open-mercato/shared/lib/commands#CommandRuntimeContext",
+        "@open-mercato/shared/modules/registry#ModuleCli",
+        "@open-mercato/shared/modules/registry#ModuleInfo",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig",
+        "@open-mercato/ui/backend/CrudForm#CrudForm"
+      ],
+      "declared": {
+        "range": "^0.10.1",
+        "kind": "caret-0x",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "github:fullstackhouse/open-mercato-client-auth@0.4.0": {
       "status": "drift",
       "checked": 20,

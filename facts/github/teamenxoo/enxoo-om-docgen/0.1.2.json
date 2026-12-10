@@ -1,0 +1,803 @@
+{
+  "factsVersion": 1,
+  "extractor": {
+    "engine": "@open-mercato/cli@0.9.0 extractModuleFacts",
+    "factsContractVersion": 2,
+    "catalog": "om-modules rentgen 5",
+    "durationMs": 780
+  },
+  "package": {
+    "locator": "github:TeamEnxoo/enxoo-om-docgen",
+    "name": "@enxoo/docgen",
+    "version": "0.1.2",
+    "integrity": null,
+    "source": "github-archive",
+    "gitRef": "5a34a88286cabf32b83d1521ba09596f22cbcfd6"
+  },
+  "gate": {
+    "installable": true,
+    "needsModuleFlag": false,
+    "reason": null,
+    "modules": [
+      {
+        "id": "docgen",
+        "src": true,
+        "dist": true
+      }
+    ]
+  },
+  "kind": "module",
+  "license": {
+    "value": "MIT",
+    "kind": "osi",
+    "mismatch": false,
+    "sources": {
+      "packageJson": "MIT",
+      "licenseFile": "MIT",
+      "moduleInfo": "MIT",
+      "integrationTs": null
+    }
+  },
+  "omPeers": {
+    "@open-mercato/ai-assistant": "^0.10.1",
+    "@open-mercato/cache": "^0.10.1",
+    "@open-mercato/core": "^0.10.1",
+    "@open-mercato/shared": "^0.10.1",
+    "@open-mercato/ui": "^0.10.1"
+  },
+  "dependencies": {
+    "awilix": "13.0.5",
+    "liquidjs": "10.30.0",
+    "lucide-react": "1.66.0",
+    "puppeteer-core": "25.16.0"
+  },
+  "agentsMd": true,
+  "readmeExcerpt": "# DocGen for Open Mercato (`@enxoo/docgen`)\n\nDocGen generates documents (PDF) from record data with versioned HTML + Liquid templates.\nAn administrator builds and tests templates in Settings → Document templates; a developer\nadds **data providers** that describe which record data a template may use. DocGen ships\nno data provider: each app adds its own (see [Adding a data provider](#adding-a-data-provider)).\n\nWhat you get:\n\n- a template designer with versions (draft, active, inactive), validation, an HTML preview\n  on samples or real records, and DRAFT test PDFs;\n- a template assistant in the designer, when the app enables Open Mercato's `ai_assistant`\n  module;\n- document generation from a record (download, or save to the record's attachments);\n- `yarn mercato docgen create-provider` and `yarn mercato docgen check-providers` for\n  developers.\n\n## Requirements\n\n- Open Mercato 0.10.1 or a later 0.10 release (`@enxoo/docgen` 0.1.x declares `^0.10.1` peers).\n- The `auth`, `directory` and `attachments` modules enabled (`module add` refuses without them).\n- `ai_assistant` is optional. Without it the designer works and offers no assistant.\n- A Chromium executable for PDF output (see [PDF rendering and Chromium](#pdf-rendering-and-chromium)).\n  Without it the app runs, the designer previews in HTML, and PDF requests answer\n  `503 renderer_unavailable`.\n\n## Install\n\nDocGen is released as tagged versions of the GitHub repository\n[`TeamEnxoo/enxoo-om-docgen`](https://github.com/TeamEnxoo/enxoo-om-docgen). An Open Mercato\napp's Yarn installs Git dependencies only from approved repositories, so approve this one\nfirst. From the app root:\n\n```bash\nyarn config set approvedGitRepositories --json '[\"https://github.com/teamenxoo/enxoo-om-docgen.git\"]'\nyarn mercato module add github:TeamEnxoo/enxoo-om-docgen#v0.1.2 --allow-third-party\nyarn db:migrate\nyarn generate\n```\n\n- Write the URL in lower case: `module add` requests the repository that way, and the\n  approval must match it exactly.\n- `yarn config set` replaces the list. If the app's `.yarnrc.yml` already approves other\n  repositories, add this URL to its `approvedGitRepositories` list instead.\n\n`module add` installs the package, enables `{ id: 'docgen', from: '@enxoo/docgen' }` in\n`src/modules.ts` and runs the generators. Yarn's age gate for new npm releases does not apply\nto a Git tag. `yarn db:migrate` creates the `docgen_` tables.\nAdmins get every DocGen feature; see [Permissions](#permissions-and-default-grants).\n\n**Upgrade:** run the same `module add` command with the new tag, then `yarn db:migrate` and\n`yarn generate`. Read the release's upgrade notes in [`CHANGELOG.md`](./src/modules/docgen/CHANGELOG.md) first.\nUntil 1.0.0 a minor version (`v0.2.0`) may change a contract listed under\n[Stability](#stability); from 1.0.0 only a major version may.\n\n## Using it\n\n1. Add at least one data provider (developer work, below). Until then the template list is\n   empty and explains that providers come from developers.\n2. An administrator opens **Settings → Document templates**, creates a template for a\n   provider, edits the HTML, previews it on samples or records, prints a DRAFT test PDF and\n   activates the version.\n3. Users with `docgen.documents.generate` generate documents from the record page panel\n   that the provider declares.\n\n## Adding a data provider\n\nA data provider describes one record's data for documents: a versioned contract, invented\nsamples, a `load()` that reads the record inside the caller's tenant and organizations,\nand the features and modules it needs. Many templates share one provider, so name it after\nthe data (\"Order with lines\"), not after one document. Coding agents follow the same rules\nin [`AGENTS.md`](./src/modules/docgen/AGENTS.md).\n\n1. **Intake.** Answer the business questions: which documents, from which record, what\n   data, who generates them and what must stay hidden from whom, and whether the record\n   page needs the \"Generate document\" panel. If an existing p",
+  "modules": [
+    {
+      "id": "docgen",
+      "title": "Document Generator",
+      "description": "Generates documents (PDF) from record data through versioned data providers and templates.",
+      "requires": [
+        {
+          "raw": "auth",
+          "resolvesTo": "core:auth"
+        },
+        {
+          "raw": "directory",
+          "resolvesTo": "core:directory"
+        },
+        {
+          "raw": "attachments",
+          "resolvesTo": "core:attachments"
+        }
+      ],
+      "ejectable": null,
+      "data": {
+        "entities": [
+          {
+            "id": "docgen:docgen_template",
+            "table": "docgen_templates",
+            "src": {
+              "file": "src/modules/docgen/data/entities.ts",
+              "line": 25
+            }
+          },
+          {
+            "id": "docgen:docgen_template_version",
+            "table": "docgen_template_versions",
+            "src": {
+              "file": "src/modules/docgen/data/entities.ts",
+              "line": 71
+            }
+          }
+        ],
+        "migrations": {
+          "count": 4,
+          "first": "2026-11-06",
+          "last": "2026-11-13"
+        },
+        "customEntities": 0
+      },
+      "http": {
+        "routes": [
+          {
+            "method": "POST",
+            "path": "/api/docgen/generate",
+            "requireAuth": true,
+            "requireFeatures": [
+              "docgen.documents.generate"
+            ],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/docgen/api/generate/route.ts",
+              "line": 13
+            }
+          },
+          {
+            "method": "POST",
+            "path": "/api/docgen/generate/save",
+            "requireAuth": true,
+            "requireFeatures": [
+              "docgen.documents.generate"
+            ],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/docgen/api/generate/save/route.ts",
+              "line": 15
+            }
+          },
+          {
+            "method": "GET",
+            "path": "/api/docgen/providers",
+            "requireAuth": true,
+            "requireFeatures": [
+              "docgen.templates.view"
+            ],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/docgen/api/providers/route.ts",
+              "line": 12
+            }
+          },
+          {
+            "method": "GET",
+            "path": "/api/docgen/providers/[id]",
+            "requireAuth": true,
+            "requireFeatures": [
+              "docgen.templates.view"
+            ],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/docgen/api/providers/[id]/route.ts",
+              "line": 12
+            }
+          },
+          {
+            "method": "GET",
+            "path": "/api/docgen/records/templates",
+            "requireAuth": true,
+            "requireFeatures": [
+              "docgen.documents.generate"
+            ],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/docgen/api/records/templates/route.ts",
+              "line": 11
+            }
+          },
+          {
+            "method": "GET",
+            "path": "/api/docgen/template-versions/[id]",
+            "requireAuth": true,
+            "requireFeatures": [
+              "docgen.templates.view"
+            ],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/docgen/api/template-versions/[id]/route.ts",
+              "line": 26
+            }
+          },
+          {
+            "method": "PUT",
+            "path": "/api/docgen/template-versions/[id]",
+            "requireAuth": true,
+            "requireFeatures": [
+              "docgen.templates.manage"
+            ],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/docgen/api/template-versions/[id]/route.ts",
+              "line": 52
+            }
+          },
+          {
+            "method": "DELETE",
+            "path": "/api/docgen/template-versions/[id]",
+            "requireAuth": true,
+            "requireFeatures": [
+              "docgen.templates.manage"
+            ],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/docgen/api/template-versions/[id]/route.ts",
+              "line": 73
+            }
+          },
+          {
+            "method": "POST",
+            "path": "/api/docgen/template-versions/[id]/activate",
+            "requireAuth": true,
+            "requireFeatures": [
+              "docgen.templates.activate"
+            ],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/docgen/api/template-versions/[id]/activate/route.ts",
+              "line": 11
+            }
+          },
+          {
+            "method": "PUT",
+            "path": "/api/docgen/template-versions/[id]/assistant-snapshot",
+            "requireAuth": true,
+            "requireFeatures": [
+              "docgen.templates.manage"
+            ],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/docgen/api/template-versions/[id]/assistant-snapshot/route.ts",
+              "line": 82
+            }
+          },
+          {
+            "method": "DELETE",
+            "path": "/api/docgen/template-versions/[id]/assistant-snapshot",
+            "requireAuth": true,
+            "requireFeatures": [
+              "docgen.templates.manage"
+            ],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/docgen/api/template-versions/[id]/assistant-snapshot/route.ts",
+              "line": 115
+            }
+          },
+          {
+            "method": "POST",
+            "path": "/api/docgen/template-versions/[id]/preview",
+            "requireAuth": true,
+            "requireFeatures": [
+              "docgen.templates.view"
+            ],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/docgen/api/template-versions/[id]/preview/route.ts",
+              "line": 16
+            }
+          },
+          {
+            "method": "POST",
+            "path": "/api/docgen/template-versions/[id]/test-pdf",
+            "requireAuth": true,
+            "requireFeatures": [
+              "docgen.templates.manage"
+            ],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/docgen/api/template-versions/[id]/test-pdf/route.ts",
+              "line": 14
+            }
+          },
+          {
+            "method": "POST",
+            "path": "/api/docgen/template-versions/[id]/validate",
+            "requireAuth": true,
+            "requireFeatures": [
+              "docgen.templates.manage"
+            ],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/docgen/api/template-versions/[id]/validate/route.ts",
+              "line": 19
+            }
+          },
+          {
+            "method": "GET",
+            "path": "/api/docgen/templates",
+            "requireAuth": null,
+            "requireFeatures": [],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/docgen/api/templates/route.ts",
+              "line": 59
+            }
+          },
+          {
+            "method": "POST",
+            "path": "/api/docgen/templates",
+            "requireAuth": null,
+            "requireFeatures": [],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/docgen/api/templates/route.ts",
+              "line": 59
+            }
+          },
+          {
+            "method": "PUT",
+            "path": "/api/docgen/templates",
+            "requireAuth": null,
+            "requireFeatures": [],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/docgen/api/templates/route.ts",
+              "line": 59
+            }
+          },
+          {
+            "method": "GET",
+            "path": "/api/docgen/templates/[id]/versions",
+            "requireAuth": true,
+            "requireFeatures": [
+              "docgen.templates.view"
+            ],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/docgen/api/templates/[id]/versions/route.ts",
+              "line": 21
+            }
+          },
+          {
+            "method": "POST",
+            "path": "/api/docgen/templates/[id]/versions",
+            "requireAuth": true,
+            "requireFeatures": [
+              "docgen.templates.manage"
+            ],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/docgen/api/templates/[id]/versions/route.ts",
+              "line": 43
+            }
+          }
+        ],
+        "legacyRouteFiles": 0,
+        "authResolved": 0.8421
+      },
+      "security": {
+        "aclFeatures": [
+          "docgen.templates.view",
+          "docgen.templates.manage",
+          "docgen.templates.activate",
+          "docgen.documents.generate"
+        ],
+        "setupDefaultRoleFeatures": true
+      },
+      "events": {
+        "emits": [
+          {
+            "id": "docgen.template.created",
+            "src": {
+              "file": "src/modules/docgen/events.ts",
+              "line": 4
+            }
+          },
+          {
+            "id": "docgen.template.updated",
+            "src": {
+              "file": "src/modules/docgen/events.ts",
+              "line": 5
+            }
+          },
+          {
+            "id": "docgen.template_version.created",
+            "src": {
+              "file": "src/modules/docgen/events.ts",
+              "line": 6
+            }
+          },
+          {
+            "id": "docgen.template_version.saved",
+            "src": {
+              "file": "src/modules/docgen/events.ts",
+              "line": 7
+            }
+          },
+          {
+            "id": "docgen.template_version.deleted",
+            "src": {
+              "file": "src/modules/docgen/events.ts",
+              "line": 8
+            }
+          },
+          {
+            "id": "docgen.template_version.activated",
+            "src": {
+              "file": "src/modules/docgen/events.ts",
+              "line": 9
+            }
+          },
+          {
+            "id": "docgen.document.saved",
+            "src": {
+              "file": "src/modules/docgen/events.ts",
+              "line": 10
+            }
+          }
+        ],
+        "subscribes": []
+      },
+      "ui": {
+        "backendPages": [
+          {
+            "path": "/backend/config/document-templates",
+            "requireFeatures": [
+              "docgen.templates.view"
+            ]
+          },
+          {
+            "path": "/backend/config/document-templates/[id]",
+            "requireFeatures": [
+              "docgen.templates.view"
+            ]
+          }
+        ],
+        "frontendPages": [],
+        "widgets": 0,
+        "extensionHosts": 9
+      },
+      "background": {
+        "workers": [],
+        "cli": [
+          "check-providers",
+          "create-provider"
+        ]
+      },
+      "ai": {
+        "tools": [
+          "docgen.apply_template_change",
+          "docgen.get_sample_data",
+          "docgen.get_template_context"
+        ],
+        "agents": [
+          "docgen.template_assistant"
+        ]
+      },
+      "config": {
+        "credentials": [],
+        "env": [
+          {
+            "name": "DOCGEN_CHROMIUM_PATH",
+            "src": {
+              "file": "src/modules/docgen/lib/chromium.ts",
+              "line": 9
+            }
+          },
+          {
+            "name": "PUPPETEER_EXECUTABLE_PATH",
+            "src": {
+              "file": "src/modules/docgen/lib/chromium.ts",
+              "line": 9
+            }
+          }
+        ]
+      },
+      "network": {
+        "hosts": [],
+        "undeclared": []
+      },
+      "extends": [
+        {
+          "kind": "specialized-registry",
+          "target": "ai:docgen.apply_template_change"
+        },
+        {
+          "kind": "specialized-registry",
+          "target": "ai:docgen.get_sample_data"
+        },
+        {
+          "kind": "specialized-registry",
+          "target": "ai:docgen.get_template_context"
+        },
+        {
+          "kind": "specialized-registry",
+          "target": "ai:docgen.template_assistant"
+        }
+      ],
+      "omImports": {
+        "@open-mercato/ai-assistant": {
+          "modules/ai_assistant/lib/ai-agent-definition": [
+            "AiAgentDefinition"
+          ],
+          "modules/ai_assistant/lib/ai-tool-definition": [
+            "defineAiTool"
+          ],
+          "modules/ai_assistant/lib/types": [
+            "AiToolDefinition"
+          ]
+        },
+        "@open-mercato/cache": {
+          ".": [
+            "CacheStrategy",
+            "runWithCacheTenant"
+          ]
+        },
+        "@open-mercato/core": {
+          "modules/attachments/lib/scoped-upload-service": [
+            "ScopedAttachmentUploadInput"
+          ],
+          "modules/auth/data/entities": [
+            "User"
+          ],
+          "modules/directory/utils/organizationScope": [
+            "resolveOrganizationScopeForRequest"
+          ],
+          "modules/directory/utils/organizationScopeFilter": [
+            "resolveSingleOrganizationIdOrDeny"
+          ]
+        },
+        "@open-mercato/shared": {
+          "lib/auth/featureMatch": [
+            "hasAllFeatures"
+          ],
+          "lib/auth/server": [
+            "getAuthFromRequest"
+          ],
+          "lib/commands": [
+            "CommandBus",
+            "CommandHandler",
+            "CommandRuntimeContext",
+            "registerCommand"
+          ],
+          "lib/commands/errors": [
+            "getCommandInterceptorHttpRejection"
+          ],
+          "lib/crud/errors": [
+            "CrudHttpError",
+            "forbidden",
+            "isCrudHttpError",
+            "isUniqueViolation"
+          ],
+          "lib/crud/factory": [
+            "CrudCtx",
+            "makeCrudRoute"
+          ],
+          "lib/crud/mutation-guard-registry": [
+            "MutationGuard",
+            "MutationGuardInput",
+            "bridgeLegacyGuard",
+            "runMutationGuards"
+          ],
+          "lib/di/container": [
+            "AppContainer",
+            "createRequestContainer"
+          ],
+          "lib/encryption/find": [
+            "findWithDecryption"
+          ],
+          "lib/frontend/useOrganizationScope": [
+            "useOrganizationScopeVersion"
+          ],
+          "lib/i18n/context": [
+            "useLocale",
+            "useT"
+          ],
+          "lib/i18n/server": [
+            "resolveTranslations"
+          ],
+          "lib/logger": [
+            "createLogger"
+          ],
+          "lib/modules/registry": [
+            "(dynamic)",
+            "getModules"
+          ],
+          "lib/openapi": [
+            "OpenApiRouteDoc"
+          ],
+          "lib/openapi/crud": [
+            "createCrudOpenApiFactory",
+            "createPagedListResponseSchema"
+          ],
+          "lib/utils": [
+            "cn"
+          ],
+          "modules/events": [
+            "createModuleEvents"
+          ],
+          "modules/generators": [
+            "GeneratorPlugin"
+          ],
+          "modules/registry": [
+            "ModuleCli",
+            "ModuleInfo"
+          ],
+          "modules/setup": [
+            "ModuleSetupConfig"
+          ],
+          "modules/widgets/injection": [
+            "InjectionWidgetComponentProps",
+            "InjectionWidgetModule"
+          ],
+          "security/features": [
+            "hasFeature"
+          ]
+        },
+        "@open-mercato/ui": {
+          "ai": [
+            "AiIcon"
+          ],
+          "ai/AiChat": [
+            "AiChat"
+          ],
+          "ai/AiIcon": [
+            "AiIcon"
+          ],
+          "ai/ui-part-registry": [
+            "AiUiPartProps",
+            "createAiUiPartRegistry"
+          ],
+          "ai/useAiAssistantAvailable": [
+            "useAiAssistantAvailable"
+          ],
+          "backend/BackendChromeProvider": [
+            "useBackendChrome"
+          ],
+          "backend/CrudForm": [
+            "CrudField",
+            "CrudFieldOption",
+            "CrudForm"
+          ],
+          "backend/DataTable": [
+            "DataTable"
+          ],
+          "backend/FlashMessages": [
+            "flash"
+          ],
+          "backend/Page": [
+            "Page",
+            "PageBody"
+          ],
+          "backend/RowActions": [
+            "RowActions"
+          ],
+          "backend/SectionHeader": [
+            "SectionHeader"
+          ],
+          "backend/confirm-dialog": [
+            "useConfirmDialog"
+          ],
+          "backend/detail": [
+            "AttachmentsSection",
+            "ErrorMessage",
+            "LoadingMessage",
+            "RecordNotFoundState"
+          ],
+          "backend/forms": [
+            "FormHeader"
+          ],
+          "backend/forms/ActionsDropdown": [
+            "ActionsDropdown"
+          ],
+          "backend/injection/useGuardedMutation": [
+            "useGuardedMutation"
+          ],
+          "backend/utils/api": [
+            "apiFetch"
+          ],
+          "backend/utils/apiCall": [
+            "apiCall",
+            "readApiResultOrThrow"
+          ],
+          "backend/utils/crud": [
+            "ListResponse",
+            "createCrud",
+            "fetchCrudList",
+            "updateCrud"
+          ],
+          "backend/utils/serverErrors": [
+            "createCrudFormError"
+          ],
+          "hooks/useDialogKeyHandler": [
+            "useDialogKeyHandler"
+          ],
+          "primitives/alert": [
+            "Alert"
+          ],
+          "primitives/badge": [
+            "Badge"
+          ],
+          "primitives/button": [
+            "Button"
+          ],
+          "primitives/checkbox-field": [
+            "CheckboxField"
+          ],
+          "primitives/dialog": [
+            "Dialog",
+            "DialogContent",
+            "DialogDescription",
+            "DialogFooter",
+            "DialogHeader",
+            "DialogTitle",
+            "DialogTrigger"
+          ],
+          "primitives/empty-state": [
+            "EmptyState"
+          ],
+          "primitives/form-field": [
+            "FormField"
+          ],
+          "primitives/icon-button": [
+            "IconButton"
+          ],
+          "primitives/input": [
+            "Input"
+          ],
+          "primitives/label": [
+            "Label"
+          ],
+          "primitives/link-button": [
+            "LinkButton"
+          ],
+          "primitives/segmented-control": [
+            "SegmentedControl",
+            "SegmentedControlItem"
+          ],
+          "primitives/select": [
+            "Select",
+            "SelectContent",
+            "SelectGroup",
+            "SelectItem",
+            "SelectLabel",
+            "SelectSeparator",
+            "SelectTrigger",
+            "SelectTriggerLeading",
+            "SelectValue"
+          ],
+          "primitives/separator": [
+            "Separator"
+          ],
+          "primitives/skeleton": [
+            "Skeleton"
+          ],
+          "primitives/status-badge": [
+            "StatusBadge",
+            "StatusBadgeVariant"
+          ],
+          "primitives/tabs": [
+            "Tabs",
+            "TabsContent",
+            "TabsList",
+            "TabsTrigger"
+          ],
+          "primitives/textarea": [
+            "Textarea"
+          ],
+          "primitives/tooltip": [
+            "SimpleTooltip"
+          ],
+          "theme/ContentSecurityPolicyProvider": [
+            "useContentSecurityPolicyNonce"
+          ]
+        }
+      },
+      "collisionKeys": {
+        "moduleId": "docgen",
+        "tables": [
+          "docgen_templates",
+          "docgen_template_versions"
+        ],
+        "aclFeatures": [
+          "docgen.templates.view",
+          "docgen.templates.manage",
+          "docgen.templates.activate",
+          "docgen.documents.generate"
+        ],
+        "eventIds": [
+          "docgen.template.created",
+          "docgen.template.updated",
+          "docgen.template_version.created",
+          "docgen.template_version.saved",
+          "docgen.template_version.deleted",
+          "docgen.template_version.activated",
+          "docgen.document.saved"
+        ],
+        "backendRoutes": [
+          "/backend/config/document-templates",
+          "/backend/config/document-templates/[id]"
+        ]
+      },
+      "publicRoutes": 0,
+      "glyph": "2322222",
+      "lint": []
+    }
+  ],
+  "coverage": {
+    "routesAuthResolved": 0.8421,
+    "integrationTs": "absent"
+  },
+  "diagnostics": []
+}

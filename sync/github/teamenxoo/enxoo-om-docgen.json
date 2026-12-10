@@ -1,0 +1,42 @@
+{
+  "locator": "github:TeamEnxoo/enxoo-om-docgen",
+  "checkedAt": "2026-12-09T23:59:42Z",
+  "firstSeenAt": "2026-12-09T23:58:54Z",
+  "npm": null,
+  "github": {
+    "repo": "TeamEnxoo/enxoo-om-docgen",
+    "redirectedFrom": null,
+    "archived": false,
+    "pushedAt": "2026-12-02T20:42:22Z",
+    "defaultBranch": "main",
+    "stars": 0,
+    "license": "MIT",
+    "topics": [],
+    "ownerType": "Organization",
+    "tags": [
+      {
+        "name": "v0.1.2",
+        "sha": "5a34a88286cabf32b83d1521ba09596f22cbcfd6"
+      },
+      {
+        "name": "v0.1.1",
+        "sha": "efd65eaaf2ff5e594a935a855b271ab6fd93fc7a"
+      },
+      {
+        "name": "v0.1.0",
+        "sha": "09ea27d986097022a7d0b58fac617d7d90016a88"
+      }
+    ]
+  },
+  "provenance": {
+    "status": "none",
+    "sourceRepo": null,
+    "commit": null,
+    "workflow": null
+  },
+  "advisories": [],
+  "type": "3rd-party",
+  "typeReason": "Owner TeamEnxoo is not a public member of open-mercato and not in policy/community.yml.",
+  "downloads30d": null,
+  "errors": []
+}

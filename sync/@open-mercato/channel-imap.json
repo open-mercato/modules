@@ -1,13 +1,13 @@
 {
   "locator": "npm:@open-mercato/channel-imap",
-  "checkedAt": "2026-12-09T20:49:45Z",
+  "checkedAt": "2026-12-09T23:59:42Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@open-mercato/channel-imap",
     "distTags": {
       "canary": "0.6.8-canary.322.1.0b9d350501",
       "latest": "0.10.1",
-      "develop": "0.11.1-develop.9231.1.f38acfbf86"
+      "develop": "0.11.1-develop.9233.1.27027ca4e6"
     },
     "latestStable": "0.10.1",
     "previousStable": "0.10.0",
@@ -53,7 +53,7 @@
     "repo": "open-mercato/open-mercato",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-09T20:46:12Z",
+    "pushedAt": "2026-12-09T23:59:23Z",
     "defaultBranch": "main",
     "stars": 2007,
     "license": "MIT",
