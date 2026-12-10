@@ -1,13 +1,13 @@
 {
   "locator": "npm:@open-mercato/ai-assistant",
-  "checkedAt": "2026-12-10T06:28:41Z",
+  "checkedAt": "2026-12-10T12:28:47Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@open-mercato/ai-assistant",
     "distTags": {
       "canary": "0.6.8-canary.322.1.0b9d350501",
       "latest": "0.10.1",
-      "develop": "0.11.1-develop.9235.1.e40be3e07d"
+      "develop": "0.11.1-develop.9252.1.104821c3e9"
     },
     "latestStable": "0.10.1",
     "previousStable": "0.10.0",
@@ -56,9 +56,9 @@
     "repo": "open-mercato/open-mercato",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-10T06:26:50Z",
+    "pushedAt": "2026-12-10T12:28:45Z",
     "defaultBranch": "main",
-    "stars": 2007,
+    "stars": 2008,
     "license": "MIT",
     "topics": [
       "crm",
@@ -254,6 +254,6 @@
   "advisories": [],
   "type": "official",
   "typeReason": "Scope @open-mercato.",
-  "downloads30d": 128260,
+  "downloads30d": 130282,
   "errors": []
 }

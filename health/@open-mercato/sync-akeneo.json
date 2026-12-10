@@ -1,7 +1,7 @@
 {
   "locator": "npm:@open-mercato/sync-akeneo",
   "version": "0.10.1",
-  "computedAt": "2026-12-10T06:30:27Z",
+  "computedAt": "2026-12-10T12:30:30Z",
   "identity": {
     "type": "official",
     "typeReason": "Scope @open-mercato.",
@@ -168,7 +168,7 @@
   "evaluated": {
     "0.10": "0.10.1",
     "0.9": "0.9.0",
-    "next": "0.11.1-develop.9235.1.e40be3e07d"
+    "next": "0.11.1-develop.9252.1.104821c3e9"
   },
   "verdictPreset": "classic"
 }
