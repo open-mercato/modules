@@ -1,6 +1,6 @@
 {
   "locator": "npm:@open-mercato/gateway-stripe",
-  "checkedAt": "2026-12-09T23:59:42Z",
+  "checkedAt": "2026-12-10T06:28:41Z",
   "firstSeenAt": "2026-10-23T02:10:17Z",
   "npm": {
     "name": "@open-mercato/gateway-stripe",
@@ -8,7 +8,7 @@
       "legacy": "1.0.1",
       "canary": "0.6.8-canary.322.1.0b9d350501",
       "latest": "0.10.1",
-      "develop": "0.11.1-develop.9233.1.27027ca4e6"
+      "develop": "0.11.1-develop.9235.1.e40be3e07d"
     },
     "latestStable": "0.10.1",
     "previousStable": "0.10.0",
@@ -52,7 +52,7 @@
     "repo": "open-mercato/open-mercato",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-09T23:59:23Z",
+    "pushedAt": "2026-12-10T06:26:50Z",
     "defaultBranch": "main",
     "stars": 2007,
     "license": "MIT",

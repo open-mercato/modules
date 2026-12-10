@@ -1,7 +1,7 @@
 {
   "locator": "npm:@open-mercato/scheduler",
   "version": "0.10.1",
-  "computedAt": "2026-12-10T00:01:38Z",
+  "computedAt": "2026-12-10T06:30:27Z",
   "identity": {
     "type": "official",
     "typeReason": "Scope @open-mercato.",
@@ -168,7 +168,7 @@
   "evaluated": {
     "0.10": "0.10.1",
     "0.9": "0.9.0",
-    "next": "0.11.1-develop.9233.1.27027ca4e6"
+    "next": "0.11.1-develop.9235.1.e40be3e07d"
   },
   "verdictPreset": "classic"
 }

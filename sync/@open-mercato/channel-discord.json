@@ -1,12 +1,12 @@
 {
   "locator": "npm:@open-mercato/channel-discord",
-  "checkedAt": "2026-12-09T23:59:42Z",
+  "checkedAt": "2026-12-10T06:28:41Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@open-mercato/channel-discord",
     "distTags": {
       "latest": "0.10.1",
-      "develop": "0.11.1-develop.9233.1.27027ca4e6"
+      "develop": "0.11.1-develop.9235.1.e40be3e07d"
     },
     "latestStable": "0.10.1",
     "previousStable": "0.10.0",
@@ -47,7 +47,7 @@
     "repo": "open-mercato/open-mercato",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-09T23:59:23Z",
+    "pushedAt": "2026-12-10T06:26:50Z",
     "defaultBranch": "main",
     "stars": 2007,
     "license": "MIT",
