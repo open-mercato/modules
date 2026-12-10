@@ -20,7 +20,7 @@
     "@emdash-cms/cloudflare": "1.5.0",
     "@modelcontextprotocol/sdk": "1.32.1",
     "@open-mercato/cli": "0.9.0",
-    "astro": "7.3.8",
+    "astro": "7.4.7",
     "emdash": "1.5.0",
     "fastest-levenshtein": "1.0.16",
     "geist": "1.7.2",
