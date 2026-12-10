@@ -1,7 +1,7 @@
 {
   "locator": "github:TeamEnxoo/enxoo-om-docgen",
   "version": "0.1.2",
-  "computedAt": "2026-12-10T03:15:53Z",
+  "computedAt": "2026-12-10T03:29:27Z",
   "identity": {
     "type": "3rd-party",
     "typeReason": "Owner TeamEnxoo is not a public member of open-mercato and not in policy/community.yml.",
@@ -29,7 +29,7 @@
     "receipt": {
       "0.10": "broken",
       "0.9": "untested",
-      "next": "untested"
+      "next": "broken"
     },
     "fit": {
       "0.10": "ok",
@@ -145,18 +145,17 @@
       "consentText": "Install TeamEnxoo/enxoo-om-docgen@0.1.2"
     },
     "next": {
-      "decision": "ask",
+      "decision": "refuse",
       "reasons": [
+        {
+          "code": "BROKEN",
+          "text": "Broken at add on next since 10 Dec."
+        },
         {
           "code": "THIRD_PARTY",
           "text": "Third-party code runs with access to all tenants' data."
-        },
-        {
-          "code": "NOT_VERIFIED",
-          "text": "Not yet tested in a new app on next."
         }
-      ],
-      "consentText": "Install TeamEnxoo/enxoo-om-docgen@0.1.2"
+      ]
     }
   },
   "state": "active",
