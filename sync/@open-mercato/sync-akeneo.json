@@ -1,13 +1,13 @@
 {
   "locator": "npm:@open-mercato/sync-akeneo",
-  "checkedAt": "2026-12-11T00:28:45Z",
+  "checkedAt": "2026-12-11T06:28:40Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@open-mercato/sync-akeneo",
     "distTags": {
       "canary": "0.6.8-canary.322.1.0b9d350501",
       "latest": "0.10.1",
-      "develop": "0.11.1-develop.9342.1.f94d9e762c"
+      "develop": "0.11.1-develop.9355.1.0d92eae2ce"
     },
     "latestStable": "0.10.1",
     "previousStable": "0.10.0",
@@ -48,7 +48,7 @@
     "repo": "open-mercato/open-mercato",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-11T00:28:32Z",
+    "pushedAt": "2026-12-11T06:26:35Z",
     "defaultBranch": "main",
     "stars": 2009,
     "license": "MIT",
