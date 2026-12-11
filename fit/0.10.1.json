@@ -1,6 +1,6 @@
 {
   "om": "0.10.1",
-  "computedAt": "2026-12-11T06:30:05.841Z",
+  "computedAt": "2026-12-11T12:30:17.147Z",
   "driftAgainst": "0.10.1",
   "cells": {
     "github:TeamEnxoo/enxoo-om-docgen@0.1.2": {
@@ -183,6 +183,18 @@
       },
       "hostDuplicates": []
     },
+    "npm:@dainamite/billing@2.2.0": {
+      "status": "ok",
+      "checked": 133,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": ">=0.9.0 <0.11.0",
+        "kind": "bounded",
+        "satisfied": true
+      },
+      "hostDuplicates": []
+    },
     "npm:@dainamite/cpq-billing-connector@0.1.1": {
       "status": "ok",
       "checked": 6,
@@ -330,6 +342,18 @@
     "npm:@dainamite/cpq-billing-connector@6.1.1": {
       "status": "ok",
       "checked": 49,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": ">=0.9.0 <0.11.0",
+        "kind": "bounded",
+        "satisfied": true
+      },
+      "hostDuplicates": []
+    },
+    "npm:@dainamite/cpq-billing-connector@6.2.0": {
+      "status": "ok",
+      "checked": 50,
       "missing": [],
       "drift": [],
       "declared": {
@@ -498,6 +522,18 @@
     "npm:@dainamite/cpq@1.6.1": {
       "status": "ok",
       "checked": 126,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": ">=0.9.0 <0.11.0",
+        "kind": "bounded",
+        "satisfied": true
+      },
+      "hostDuplicates": []
+    },
+    "npm:@dainamite/cpq@1.7.0": {
+      "status": "ok",
+      "checked": 128,
       "missing": [],
       "drift": [],
       "declared": {
@@ -2678,7 +2714,7 @@
         {
           "name": "@tanstack/react-query",
           "moduleRange": "5.104.1",
-          "appVersion": "5.108.5"
+          "appVersion": "5.108.6"
         },
         {
           "name": "@tanstack/react-table",
@@ -2706,7 +2742,7 @@
         {
           "name": "@tanstack/react-query",
           "moduleRange": "5.104.1",
-          "appVersion": "5.108.5"
+          "appVersion": "5.108.6"
         },
         {
           "name": "@tanstack/react-table",

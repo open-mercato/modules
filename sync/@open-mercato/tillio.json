@@ -1,12 +1,12 @@
 {
   "locator": "npm:@open-mercato/tillio",
-  "checkedAt": "2026-12-11T06:28:40Z",
+  "checkedAt": "2026-12-11T12:28:46Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@open-mercato/tillio",
     "distTags": {
       "latest": "0.10.1",
-      "develop": "0.11.1-develop.9355.1.0d92eae2ce"
+      "develop": "0.11.1-develop.9378.1.8f8592a6f1"
     },
     "latestStable": "0.10.1",
     "previousStable": "0.10.0",
@@ -47,9 +47,9 @@
     "repo": "open-mercato/open-mercato",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-11T06:26:35Z",
+    "pushedAt": "2026-12-11T12:28:35Z",
     "defaultBranch": "main",
-    "stars": 2009,
+    "stars": 2010,
     "license": "MIT",
     "topics": [
       "crm",
@@ -245,6 +245,6 @@
   "advisories": [],
   "type": "official",
   "typeReason": "Scope @open-mercato.",
-  "downloads30d": 71065,
+  "downloads30d": 71966,
   "errors": []
 }

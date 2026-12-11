@@ -1,7 +1,7 @@
 {
   "locator": "npm:@dainamite/cpq",
-  "version": "1.6.1",
-  "computedAt": "2026-12-11T03:20:11Z",
+  "version": "1.7.0",
+  "computedAt": "2026-12-11T12:30:19Z",
   "identity": {
     "type": "3rd-party",
     "typeReason": "Owner dainamite-technologies is not a public member of open-mercato and not in policy/community.yml.",
@@ -28,13 +28,13 @@
   "signals": {
     "receipt": {
       "0.10": "verified",
-      "0.9": "quarantine",
+      "0.9": "untested",
       "next": "verified"
     },
     "fit": {
       "0.10": "ok",
       "0.9": "drift",
-      "next": "drift"
+      "next": "no-fit"
     },
     "anatomy": "full",
     "supplyChain": {
@@ -49,7 +49,7 @@
     },
     "maintenance": {
       "status": "current",
-      "lastRelease": "2026-12-10",
+      "lastRelease": "2026-12-11",
       "catchUpDays": null
     },
     "declaredVsObserved": {
@@ -134,7 +134,7 @@
       "reasons": [
         {
           "code": "QUARANTINE",
-          "text": "Installs from 15 Dec (Yarn 5-day age gate)."
+          "text": "Installs from 16 Dec (Yarn 5-day age gate)."
         },
         {
           "code": "THIRD_PARTY",
@@ -142,10 +142,10 @@
         },
         {
           "code": "NOT_VERIFIED",
-          "text": "Not yet tested in a new app on 0.9. In isolation (empty preset): in the age gate on 11 Dec."
+          "text": "Not yet tested in a new app on 0.9. In isolation (empty preset): 1.6.1 in the age gate on 11 Dec."
         }
       ],
-      "until": "2026-12-15"
+      "until": "2026-12-16"
     },
     "next": {
       "decision": "ask",
@@ -166,7 +166,7 @@
   },
   "evaluated": {
     "0.10": "1.4.0",
-    "0.9": "1.6.1",
+    "0.9": "1.7.0",
     "next": "1.4.0"
   },
   "verdictPreset": "classic"
