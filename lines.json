@@ -1,5 +1,5 @@
 {
-  "resolvedAt": "2026-12-11T12:30:58Z",
+  "resolvedAt": "2026-12-11T18:26:33Z",
   "coreLatest": "0.10.1",
   "keepaliveAt": "2026-11-24T22:30:49Z",
   "lines": [
@@ -527,9 +527,9 @@
     },
     {
       "key": "next",
-      "version": "0.11.1-develop.9378.1.8f8592a6f1",
+      "version": "0.11.1-develop.9415.1.85ef0fec35",
       "source": "develop",
-      "createApp": "create-mercato-app@0.11.1-develop.9378.1.8f8592a6f1",
+      "createApp": "create-mercato-app@0.11.1-develop.9415.1.85ef0fec35",
       "cadence": "nightly",
       "preapproved": [
         "@open-mercato/*"
@@ -591,6 +591,14 @@
           },
           {
             "id": "wms",
+            "from": "@open-mercato/core"
+          },
+          {
+            "id": "wms_sales",
+            "from": "@open-mercato/core"
+          },
+          {
+            "id": "wms_customers",
             "from": "@open-mercato/core"
           },
           {

@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T12:31:01.954Z",
-  "next": "0.11.1-develop.9378.1.8f8592a6f1",
+  "generatedAt": "2026-12-11T18:28:19.054Z",
+  "next": "0.11.1-develop.9415.1.85ef0fec35",
   "base": "0.10.1",
-  "summary": "17 of 17 modules outside the @open-mercato scope use APIs that changed since 0.10.1. 17 break statically. Receipts on next: 0 verified, 0 broken.",
+  "summary": "17 of 17 modules outside the @open-mercato scope use APIs that changed since 0.10.1. 13 break statically. Receipts on next: 0 verified, 0 broken.",
   "changedApis": [
     {
-      "symbol": "@open-mercato/shared/lib/di/container",
-      "change": "removed",
+      "symbol": "@open-mercato/shared/lib/di/container#createRequestContainer",
+      "change": "signature",
       "modules": [
         "github:TeamEnxoo/enxoo-om-docgen",
         "github:fullstackhouse/open-mercato-client-auth",
@@ -28,8 +28,8 @@
       ]
     },
     {
-      "symbol": "@open-mercato/shared/modules/registry",
-      "change": "removed",
+      "symbol": "@open-mercato/shared/modules/registry#ModuleInfo",
+      "change": "signature",
       "modules": [
         "github:TeamEnxoo/enxoo-om-docgen",
         "github:fullstackhouse/open-mercato-client-auth",
@@ -47,26 +47,8 @@
       ]
     },
     {
-      "symbol": "@open-mercato/shared/lib/auth/server",
-      "change": "removed",
-      "modules": [
-        "github:TeamEnxoo/enxoo-om-docgen",
-        "github:fullstackhouse/open-mercato-client-auth",
-        "npm:@dainamite/billing",
-        "npm:@dainamite/cpq",
-        "npm:@dainamite/cpq-billing-connector",
-        "npm:@fastwhitecat/integration-ksef-direct",
-        "npm:@freighttech/shipment-tracking",
-        "npm:@freighttech/terminal-tracking",
-        "npm:@fullstackhouse/open-mercato-data-sync-durable",
-        "npm:@fullstackhouse/open-mercato-durable-work",
-        "npm:@northbound-run/sync-google-sheets",
-        "npm:@piotrkarwatka/marketing-consents"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/modules/setup",
-      "change": "removed",
+      "symbol": "@open-mercato/shared/modules/setup#ModuleSetupConfig",
+      "change": "signature",
       "modules": [
         "github:TeamEnxoo/enxoo-om-docgen",
         "npm:@dainamite/billing",
@@ -83,24 +65,8 @@
       ]
     },
     {
-      "symbol": "@open-mercato/shared/lib/i18n/context",
-      "change": "removed",
-      "modules": [
-        "github:TeamEnxoo/enxoo-om-docgen",
-        "npm:@dainamite/billing",
-        "npm:@dainamite/cpq",
-        "npm:@dainamite/cpq-billing-connector",
-        "npm:@fastwhitecat/integration-ksef-direct",
-        "npm:@freighttech/shipment-tracking",
-        "npm:@freighttech/terminal-tracking",
-        "npm:@northbound-run/channel-cloudflare-email",
-        "npm:@piotrkarwatka/marketing-consents",
-        "npm:@piotrkarwatka/visits"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/commands",
-      "change": "removed",
+      "symbol": "@open-mercato/shared/lib/commands#CommandBus",
+      "change": "signature",
       "modules": [
         "github:TeamEnxoo/enxoo-om-docgen",
         "npm:@dainamite/billing",
@@ -114,60 +80,42 @@
       ]
     },
     {
-      "symbol": "@open-mercato/shared/lib/encryption/find",
-      "change": "removed",
+      "symbol": "@open-mercato/shared/lib/commands#CommandRuntimeContext",
+      "change": "signature",
       "modules": [
         "github:TeamEnxoo/enxoo-om-docgen",
-        "github:fullstackhouse/open-mercato-client-auth",
+        "npm:@dainamite/billing",
         "npm:@dainamite/cpq",
+        "npm:@dainamite/cpq-billing-connector",
         "npm:@freighttech/shipment-tracking",
         "npm:@freighttech/terminal-tracking",
-        "npm:@northbound-run/channel-cloudflare-email",
         "npm:@northbound-run/sync-google-sheets",
-        "npm:@northbound-run/sync-shopify",
         "npm:@piotrkarwatka/marketing-consents"
       ]
     },
     {
-      "symbol": "@open-mercato/shared/modules/events",
-      "change": "removed",
+      "symbol": "@open-mercato/shared/modules/registry#ModuleCli",
+      "change": "signature",
       "modules": [
         "github:TeamEnxoo/enxoo-om-docgen",
-        "github:fullstackhouse/open-mercato-client-auth",
         "npm:@dainamite/billing",
         "npm:@dainamite/cpq",
-        "npm:@fastwhitecat/integration-ksef-direct",
+        "npm:@dainamite/cpq-billing-connector",
         "npm:@freighttech/shipment-tracking",
-        "npm:@freighttech/terminal-tracking",
         "npm:@fullstackhouse/open-mercato-durable-work",
-        "npm:@northbound-run/sync-google-sheets"
+        "npm:@northbound-run/search-cloudflare"
       ]
     },
     {
-      "symbol": "@open-mercato/shared/lib/openapi",
+      "symbol": "@open-mercato/core/modules/directory/utils/organizationScope",
       "change": "removed",
       "modules": [
         "github:TeamEnxoo/enxoo-om-docgen",
         "npm:@dainamite/cpq",
         "npm:@dainamite/cpq-billing-connector",
-        "npm:@fastwhitecat/integration-ksef-direct",
         "npm:@freighttech/shipment-tracking",
         "npm:@freighttech/terminal-tracking",
-        "npm:@fullstackhouse/open-mercato-health",
         "npm:@piotrkarwatka/marketing-consents"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/i18n/server",
-      "change": "removed",
-      "modules": [
-        "github:TeamEnxoo/enxoo-om-docgen",
-        "github:fullstackhouse/open-mercato-client-auth",
-        "npm:@dainamite/billing",
-        "npm:@dainamite/cpq",
-        "npm:@dainamite/cpq-billing-connector",
-        "npm:@freighttech/shipment-tracking",
-        "npm:@freighttech/terminal-tracking"
       ]
     },
     {
@@ -183,19 +131,8 @@
       ]
     },
     {
-      "symbol": "@open-mercato/shared/lib/crud/factory",
-      "change": "removed",
-      "modules": [
-        "github:TeamEnxoo/enxoo-om-docgen",
-        "npm:@dainamite/billing",
-        "npm:@freighttech/shipment-tracking",
-        "npm:@freighttech/terminal-tracking",
-        "npm:@piotrkarwatka/marketing-consents"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/logger",
-      "change": "removed",
+      "symbol": "@open-mercato/shared/lib/logger#createLogger",
+      "change": "signature",
       "modules": [
         "github:TeamEnxoo/enxoo-om-docgen",
         "npm:@dainamite/billing",
@@ -205,19 +142,8 @@
       ]
     },
     {
-      "symbol": "@open-mercato/shared/modules/entities",
-      "change": "removed",
-      "modules": [
-        "npm:@dainamite/billing",
-        "npm:@dainamite/cpq",
-        "npm:@dainamite/cpq-billing-connector",
-        "npm:@northbound-run/search-cloudflare",
-        "npm:@northbound-run/sync-shopify"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/ai-assistant/modules/ai_assistant/lib/ai-agent-definition",
-      "change": "removed",
+      "symbol": "@open-mercato/ai-assistant/modules/ai_assistant/lib/ai-agent-definition#AiAgentDefinition",
+      "change": "signature",
       "modules": [
         "github:TeamEnxoo/enxoo-om-docgen",
         "npm:@dainamite/billing",
@@ -226,131 +152,45 @@
       ]
     },
     {
-      "symbol": "@open-mercato/ai-assistant/modules/ai_assistant/lib/types",
+      "symbol": "@open-mercato/core/modules/auth/data/entities",
       "change": "removed",
       "modules": [
         "github:TeamEnxoo/enxoo-om-docgen",
-        "npm:@dainamite/billing",
+        "github:fullstackhouse/open-mercato-client-auth",
         "npm:@dainamite/cpq",
-        "npm:@dainamite/cpq-billing-connector"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/crud/errors",
-      "change": "removed",
-      "modules": [
-        "github:TeamEnxoo/enxoo-om-docgen",
-        "npm:@dainamite/billing",
-        "npm:@dainamite/cpq",
-        "npm:@piotrkarwatka/marketing-consents"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/frontend/useOrganizationScope",
-      "change": "removed",
-      "modules": [
-        "github:TeamEnxoo/enxoo-om-docgen",
-        "npm:@fastwhitecat/integration-ksef-direct",
-        "npm:@piotrkarwatka/marketing-consents",
-        "npm:@piotrkarwatka/visits"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/openapi/crud",
-      "change": "removed",
-      "modules": [
-        "github:TeamEnxoo/enxoo-om-docgen",
-        "npm:@dainamite/billing",
-        "npm:@freighttech/shipment-tracking",
-        "npm:@freighttech/terminal-tracking"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/modules/encryption",
-      "change": "removed",
-      "modules": [
-        "npm:@freighttech/shipment-tracking",
-        "npm:@freighttech/terminal-tracking",
-        "npm:@northbound-run/sync-google-sheets",
-        "npm:@piotrkarwatka/marketing-consents"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/modules/integrations/types",
-      "change": "removed",
-      "modules": [
-        "npm:@fastwhitecat/integration-ksef-direct",
-        "npm:@northbound-run/channel-cloudflare-email",
-        "npm:@northbound-run/sync-google-sheets",
-        "npm:@northbound-run/sync-shopify"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/modules/widgets/injection",
-      "change": "removed",
-      "modules": [
-        "github:TeamEnxoo/enxoo-om-docgen",
-        "npm:@dainamite/cpq",
-        "npm:@dainamite/cpq-billing-connector",
         "npm:@northbound-run/channel-cloudflare-email"
       ]
     },
     {
-      "symbol": "@open-mercato/ai-assistant/modules/ai_assistant/lib/ai-api-operation-runner",
-      "change": "removed",
-      "modules": [
-        "npm:@dainamite/billing",
-        "npm:@dainamite/cpq",
-        "npm:@dainamite/cpq-billing-connector"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/api/scoped",
-      "change": "removed",
-      "modules": [
-        "npm:@dainamite/billing",
-        "npm:@freighttech/shipment-tracking",
-        "npm:@freighttech/terminal-tracking"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/commands/undo",
-      "change": "removed",
-      "modules": [
-        "npm:@dainamite/billing",
-        "npm:@dainamite/cpq",
-        "npm:@dainamite/cpq-billing-connector"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/crud/mutation-guard-registry",
-      "change": "removed",
-      "modules": [
-        "github:TeamEnxoo/enxoo-om-docgen",
-        "npm:@dainamite/billing",
-        "npm:@dainamite/cpq-billing-connector"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/crud/route-mutation-guard",
-      "change": "removed",
-      "modules": [
-        "npm:@dainamite/cpq",
-        "npm:@dainamite/cpq-billing-connector",
-        "npm:@piotrkarwatka/marketing-consents"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/encryption/tenantDataEncryptionService",
+      "symbol": "@open-mercato/core/modules/directory/data/entities",
       "change": "removed",
       "modules": [
         "github:fullstackhouse/open-mercato-client-auth",
+        "npm:@dainamite/billing",
         "npm:@dainamite/cpq",
-        "npm:@piotrkarwatka/marketing-consents"
+        "npm:@fastwhitecat/integration-ksef-direct"
       ]
     },
     {
-      "symbol": "@open-mercato/shared/modules/notifications/types",
+      "symbol": "@open-mercato/core/modules/data_sync/lib/adapter",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable",
+        "npm:@northbound-run/sync-google-sheets",
+        "npm:@northbound-run/sync-shopify"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/lib/adapter-registry",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable",
+        "npm:@northbound-run/sync-google-sheets",
+        "npm:@northbound-run/sync-shopify"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/notifications/lib/notificationService",
       "change": "removed",
       "modules": [
         "npm:@dainamite/billing",
@@ -359,51 +199,145 @@
       ]
     },
     {
-      "symbol": "@open-mercato/ai-assistant/modules/ai_assistant/lib/ai-tool-definition",
-      "change": "removed",
+      "symbol": "@open-mercato/shared/lib/crud/errors#CrudHttpError",
+      "change": "signature",
       "modules": [
         "github:TeamEnxoo/enxoo-om-docgen",
-        "npm:@dainamite/billing"
+        "npm:@dainamite/billing",
+        "npm:@piotrkarwatka/marketing-consents"
       ]
     },
     {
-      "symbol": "@open-mercato/ai-assistant/modules/ai_assistant/lib/api-backed-tool",
-      "change": "removed",
+      "symbol": "@open-mercato/shared/lib/crud/factory#CrudCtx",
+      "change": "signature",
+      "modules": [
+        "github:TeamEnxoo/enxoo-om-docgen",
+        "npm:@freighttech/shipment-tracking",
+        "npm:@piotrkarwatka/marketing-consents"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/shared/lib/crud/route-mutation-guard#runRouteMutationGuards",
+      "change": "signature",
+      "modules": [
+        "npm:@dainamite/cpq",
+        "npm:@dainamite/cpq-billing-connector",
+        "npm:@piotrkarwatka/marketing-consents"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/shared/lib/encryption/tenantDataEncryptionService#TenantDataEncryptionService",
+      "change": "signature",
+      "modules": [
+        "github:fullstackhouse/open-mercato-client-auth",
+        "npm:@dainamite/cpq",
+        "npm:@piotrkarwatka/marketing-consents"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/shared/lib/openapi/crud#defaultCreateResponseSchema",
+      "change": "signature",
+      "modules": [
+        "npm:@dainamite/billing",
+        "npm:@freighttech/shipment-tracking",
+        "npm:@freighttech/terminal-tracking"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/shared/lib/openapi/crud#defaultOkResponseSchema",
+      "change": "signature",
+      "modules": [
+        "npm:@dainamite/billing",
+        "npm:@freighttech/shipment-tracking",
+        "npm:@freighttech/terminal-tracking"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/ai-assistant/modules/ai_assistant/lib/types#McpToolContext",
+      "change": "signature",
       "modules": [
         "npm:@dainamite/billing",
         "npm:@dainamite/cpq"
       ]
     },
     {
-      "symbol": "@open-mercato/core/modules/customers/data/entities#CustomerEntity",
-      "change": "signature",
+      "symbol": "@open-mercato/core/modules/attachments/data/entities",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/billing",
+        "npm:@northbound-run/channel-cloudflare-email"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/attachments/lib/drivers",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/billing",
+        "npm:@northbound-run/channel-cloudflare-email"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/auth/lib/emailHash",
+      "change": "removed",
+      "modules": [
+        "github:fullstackhouse/open-mercato-client-auth",
+        "npm:@dainamite/cpq"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/catalog/data/entities",
+      "change": "removed",
       "modules": [
         "npm:@dainamite/cpq",
         "npm:@northbound-run/sync-shopify"
       ]
     },
     {
-      "symbol": "@open-mercato/core/modules/data_sync/lib/adapter#DataSyncAdapter",
-      "change": "signature",
-      "modules": [
-        "npm:@northbound-run/sync-google-sheets",
-        "npm:@northbound-run/sync-shopify"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/core/modules/data_sync/lib/adapter#StreamImportInput",
-      "change": "signature",
-      "modules": [
-        "npm:@northbound-run/sync-google-sheets",
-        "npm:@northbound-run/sync-shopify"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/core/modules/directory/utils/organizationScope#resolveFeatureCheckContext",
-      "change": "signature",
+      "symbol": "@open-mercato/core/modules/customers/data/entities",
+      "change": "removed",
       "modules": [
         "npm:@dainamite/cpq",
-        "npm:@dainamite/cpq-billing-connector"
+        "npm:@northbound-run/sync-shopify"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/data/entities",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable",
+        "npm:@northbound-run/sync-google-sheets"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/lib/id-mapping",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable",
+        "npm:@northbound-run/sync-shopify"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/lib/start-run",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable",
+        "npm:@northbound-run/sync-google-sheets"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/lib/sync-run-service",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable",
+        "npm:@northbound-run/sync-google-sheets"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/integrations/data/entities",
+      "change": "removed",
+      "modules": [
+        "npm:@northbound-run/sync-google-sheets",
+        "npm:@northbound-run/sync-shopify"
       ]
     },
     {
@@ -415,115 +349,35 @@
       ]
     },
     {
-      "symbol": "@open-mercato/shared/lib/boolean",
-      "change": "removed",
-      "modules": [
-        "npm:@freighttech/shipment-tracking",
-        "npm:@freighttech/terminal-tracking"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/commands/errors",
-      "change": "removed",
+      "symbol": "@open-mercato/shared/lib/crud/mutation-guard-registry#bridgeLegacyGuard",
+      "change": "signature",
       "modules": [
         "github:TeamEnxoo/enxoo-om-docgen",
-        "npm:@dainamite/cpq"
+        "npm:@dainamite/billing"
       ]
     },
     {
-      "symbol": "@open-mercato/shared/lib/commands/flush",
-      "change": "removed",
+      "symbol": "@open-mercato/shared/lib/crud/mutation-guard-registry#MutationGuard",
+      "change": "signature",
       "modules": [
-        "npm:@dainamite/billing",
-        "npm:@dainamite/cpq"
+        "github:TeamEnxoo/enxoo-om-docgen",
+        "npm:@dainamite/cpq-billing-connector"
       ]
     },
     {
-      "symbol": "@open-mercato/shared/lib/commands/helpers",
-      "change": "removed",
+      "symbol": "@open-mercato/shared/lib/data/engine#DataEngine",
+      "change": "signature",
       "modules": [
         "npm:@dainamite/billing",
         "npm:@northbound-run/sync-shopify"
       ]
     },
     {
-      "symbol": "@open-mercato/shared/lib/commands/operationMetadata",
-      "change": "removed",
+      "symbol": "@open-mercato/shared/modules/registry#PageMetadata",
+      "change": "signature",
       "modules": [
-        "npm:@dainamite/cpq",
-        "npm:@dainamite/cpq-billing-connector"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/commands/scope",
-      "change": "removed",
-      "modules": [
-        "npm:@dainamite/billing",
-        "npm:@dainamite/cpq-billing-connector"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/crud/cache",
-      "change": "removed",
-      "modules": [
-        "npm:@dainamite/billing",
-        "npm:@dainamite/cpq"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/data/engine",
-      "change": "removed",
-      "modules": [
-        "npm:@dainamite/billing",
-        "npm:@northbound-run/sync-shopify"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/encryption/kms",
-      "change": "removed",
-      "modules": [
-        "github:fullstackhouse/open-mercato-client-auth",
-        "npm:@dainamite/cpq"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/encryption/toggles",
-      "change": "removed",
-      "modules": [
-        "github:fullstackhouse/open-mercato-client-auth",
-        "npm:@dainamite/cpq"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/http/readJsonSafe",
-      "change": "removed",
-      "modules": [
-        "npm:@fastwhitecat/integration-ksef-direct",
-        "npm:@northbound-run/sync-google-sheets"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/modules/registry",
-      "change": "removed",
-      "modules": [
-        "github:TeamEnxoo/enxoo-om-docgen",
+        "npm:@piotrkarwatka/marketing-consents",
         "npm:@piotrkarwatka/visits"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/url",
-      "change": "removed",
-      "modules": [
-        "github:fullstackhouse/open-mercato-client-auth",
-        "npm:@northbound-run/sync-google-sheets"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/security/features",
-      "change": "removed",
-      "modules": [
-        "github:TeamEnxoo/enxoo-om-docgen",
-        "npm:@dainamite/cpq"
       ]
     },
     {
@@ -535,6 +389,14 @@
       ]
     },
     {
+      "symbol": "@open-mercato/ui/backend/injection/InjectionSpot#useInjectionWidgets",
+      "change": "signature",
+      "modules": [
+        "npm:@dainamite/billing",
+        "npm:@dainamite/cpq"
+      ]
+    },
+    {
       "symbol": "@open-mercato/ui/backend/SectionHeader#SectionHeader",
       "change": "signature",
       "modules": [
@@ -543,395 +405,570 @@
       ]
     },
     {
-      "symbol": "@open-mercato/core/modules/attachments/data/entities#AttachmentPartition",
-      "change": "signature",
+      "symbol": "@open-mercato/core/modules/attachments/lib/access",
+      "change": "removed",
       "modules": [
         "npm:@northbound-run/channel-cloudflare-email"
       ]
     },
     {
-      "symbol": "@open-mercato/core/modules/attachments/lib/drivers#StorageDriver",
-      "change": "signature",
+      "symbol": "@open-mercato/core/modules/attachments/lib/createFromBuffer",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/billing"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/attachments/lib/imageUrls",
+      "change": "removed",
       "modules": [
         "npm:@northbound-run/channel-cloudflare-email"
       ]
     },
     {
-      "symbol": "@open-mercato/core/modules/attachments/lib/scoped-upload-service#ScopedAttachmentUploadInput",
-      "change": "signature",
+      "symbol": "@open-mercato/core/modules/attachments/lib/ocrService",
+      "change": "removed",
+      "modules": [
+        "npm:@northbound-run/channel-cloudflare-email"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/attachments/lib/partitions",
+      "change": "removed",
+      "modules": [
+        "npm:@northbound-run/channel-cloudflare-email"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/attachments/lib/scoped-upload-service",
+      "change": "removed",
       "modules": [
         "github:TeamEnxoo/enxoo-om-docgen"
       ]
     },
     {
-      "symbol": "@open-mercato/core/modules/auth/services/authService#AuthService",
-      "change": "signature",
+      "symbol": "@open-mercato/core/modules/attachments/lib/security",
+      "change": "removed",
+      "modules": [
+        "npm:@northbound-run/channel-cloudflare-email"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/attachments/lib/textExtraction",
+      "change": "removed",
+      "modules": [
+        "npm:@northbound-run/channel-cloudflare-email"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/audit_logs/data/entities",
+      "change": "removed",
+      "modules": [
+        "npm:@freighttech/shipment-tracking"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/auth/lib/safeRedirect",
+      "change": "removed",
       "modules": [
         "github:fullstackhouse/open-mercato-client-auth"
       ]
     },
     {
-      "symbol": "@open-mercato/core/modules/auth/services/rbacService#RbacService",
-      "change": "signature",
+      "symbol": "@open-mercato/core/modules/auth/lib/setup-app",
+      "change": "removed",
       "modules": [
         "npm:@dainamite/cpq"
       ]
     },
     {
-      "symbol": "@open-mercato/core/modules/communication_channels/data/entities#CommunicationChannel",
-      "change": "signature",
+      "symbol": "@open-mercato/core/modules/auth/services/authService",
+      "change": "removed",
+      "modules": [
+        "github:fullstackhouse/open-mercato-client-auth"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/auth/services/rbacService",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/cpq"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/communication_channels/data/entities",
+      "change": "removed",
       "modules": [
         "npm:@northbound-run/channel-cloudflare-email"
       ]
     },
     {
-      "symbol": "@open-mercato/core/modules/communication_channels/lib/adapter#ChannelCapabilities",
-      "change": "signature",
+      "symbol": "@open-mercato/core/modules/communication_channels/lib/adapter",
+      "change": "removed",
       "modules": [
         "npm:@northbound-run/channel-cloudflare-email"
       ]
     },
     {
-      "symbol": "@open-mercato/core/modules/communication_channels/lib/adapter#ValidateCredentialsResult",
-      "change": "signature",
+      "symbol": "@open-mercato/core/modules/communication_channels/lib/adapter-registry-singleton",
+      "change": "removed",
       "modules": [
         "npm:@northbound-run/channel-cloudflare-email"
       ]
     },
     {
-      "symbol": "@open-mercato/core/modules/communication_channels/lib/pg-errors#isUniqueViolation",
-      "change": "signature",
+      "symbol": "@open-mercato/core/modules/communication_channels/lib/email-capabilities",
+      "change": "removed",
       "modules": [
         "npm:@northbound-run/channel-cloudflare-email"
       ]
     },
     {
-      "symbol": "@open-mercato/core/modules/customers/data/entities#CustomerAddress",
-      "change": "signature",
+      "symbol": "@open-mercato/core/modules/communication_channels/lib/email-contact",
+      "change": "removed",
       "modules": [
-        "npm:@northbound-run/sync-shopify"
+        "npm:@northbound-run/channel-cloudflare-email"
       ]
     },
     {
-      "symbol": "@open-mercato/core/modules/data_sync/data/validators#runSyncSchema",
-      "change": "signature",
+      "symbol": "@open-mercato/core/modules/communication_channels/lib/pg-errors",
+      "change": "removed",
+      "modules": [
+        "npm:@northbound-run/channel-cloudflare-email"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/currencies/data/entities",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/cpq"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/acl",
+      "change": "removed",
       "modules": [
         "npm:@fullstackhouse/open-mercato-data-sync-durable"
       ]
     },
     {
-      "symbol": "@open-mercato/core/modules/data_sync/lib/start-run#startDataSyncRun",
-      "change": "signature",
+      "symbol": "@open-mercato/core/modules/data_sync/api/mappings/[id]/route",
+      "change": "removed",
       "modules": [
-        "npm:@northbound-run/sync-google-sheets"
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
       ]
     },
     {
-      "symbol": "@open-mercato/core/modules/directory/utils/organizationScope#OrganizationScope",
-      "change": "signature",
+      "symbol": "@open-mercato/core/modules/data_sync/api/mappings/route",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/api/options",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/api/run",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/api/runs",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/api/runs/[id]/cancel",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/api/runs/[id]/retry",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/api/runs/[id]/route",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/api/schedules/[id]/route",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/api/schedules/route",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/api/schedules/serialize",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/api/validate",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/backend/data-sync/page",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/backend/data-sync/page.meta",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/backend/data-sync/runs/[id]/page",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/backend/data-sync/runs/[id]/page.meta",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/components/IntegrationScheduleTab",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/components/RunParameterFields",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/data/validators",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/di",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/events",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/extension-points",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/index",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/lib/batch-stream",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/lib/queue",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/lib/queue-policy",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/lib/run-parameters",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/lib/start-cursor",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/lib/sync-engine",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/lib/sync-schedule-service",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/lib/syncRunStatus",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/migrations/Migration20260304113737",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/migrations/Migration20260810120000",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/setup",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/workers/sync-scheduled",
+      "change": "removed",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/dictionaries/data/entities",
+      "change": "removed",
       "modules": [
         "npm:@dainamite/cpq"
       ]
     },
     {
-      "symbol": "@open-mercato/core/modules/directory/utils/organizationScopeFilter#resolveSingleOrganizationIdOrDeny",
-      "change": "signature",
+      "symbol": "@open-mercato/core/modules/directory/utils/organizationScopeFilter",
+      "change": "removed",
       "modules": [
         "github:TeamEnxoo/enxoo-om-docgen"
       ]
     },
     {
-      "symbol": "@open-mercato/core/modules/inbox_ops/lib/htmlToPlainText#htmlToPlainText",
-      "change": "signature",
+      "symbol": "@open-mercato/core/modules/feature_toggles/data/entities",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/cpq"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/feature_toggles/lib/feature-flag-check",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/cpq"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/inbox_ops/data/entities",
+      "change": "removed",
       "modules": [
         "npm:@northbound-run/channel-cloudflare-email"
       ]
     },
     {
-      "symbol": "@open-mercato/core/modules/sales/data/entities#SalesOrder",
-      "change": "signature",
-      "modules": [
-        "npm:@dainamite/cpq"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/core/modules/sales/data/entities#SalesOrderLine",
-      "change": "signature",
-      "modules": [
-        "npm:@dainamite/cpq"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/core/modules/sales/data/entities#SalesQuote",
-      "change": "signature",
-      "modules": [
-        "npm:@dainamite/cpq"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/core/modules/sales/data/entities#SalesQuoteLine",
-      "change": "signature",
-      "modules": [
-        "npm:@dainamite/cpq"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/core/modules/sales/services/salesDocumentNumberGenerator#SalesDocumentNumberGenerator",
-      "change": "signature",
-      "modules": [
-        "npm:@dainamite/cpq"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/search/di",
+      "symbol": "@open-mercato/core/modules/inbox_ops/events",
       "change": "removed",
       "modules": [
-        "npm:@northbound-run/search-cloudflare"
+        "npm:@northbound-run/channel-cloudflare-email"
       ]
     },
     {
-      "symbol": "@open-mercato/search/fulltext",
+      "symbol": "@open-mercato/core/modules/inbox_ops/lib/htmlToPlainText",
       "change": "removed",
       "modules": [
-        "npm:@northbound-run/search-cloudflare"
+        "npm:@northbound-run/channel-cloudflare-email"
       ]
     },
     {
-      "symbol": "@open-mercato/search/lib/field-policy",
+      "symbol": "@open-mercato/core/modules/integrations/lib/credentials-service",
       "change": "removed",
       "modules": [
-        "npm:@northbound-run/search-cloudflare"
+        "npm:@northbound-run/channel-cloudflare-email"
       ]
     },
     {
-      "symbol": "@open-mercato/search/strategies/fulltext.strategy",
-      "change": "removed",
-      "modules": [
-        "npm:@northbound-run/search-cloudflare"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/api/crud",
-      "change": "removed",
-      "modules": [
-        "npm:@freighttech/shipment-tracking"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/auth/featureMatch",
-      "change": "removed",
-      "modules": [
-        "github:TeamEnxoo/enxoo-om-docgen"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/auth/jwt",
-      "change": "removed",
-      "modules": [
-        "github:fullstackhouse/open-mercato-client-auth"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/auth/organizationScope",
-      "change": "removed",
-      "modules": [
-        "npm:@dainamite/billing"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/commands/command-bus",
-      "change": "removed",
-      "modules": [
-        "npm:@dainamite/cpq-billing-connector"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/commands/command-interceptor",
-      "change": "removed",
-      "modules": [
-        "npm:@dainamite/cpq"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/commands/command-interceptor-runner",
-      "change": "removed",
-      "modules": [
-        "npm:@dainamite/billing"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/commands/command-interceptor-store",
-      "change": "removed",
-      "modules": [
-        "npm:@dainamite/billing"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/commands/types",
-      "change": "removed",
-      "modules": [
-        "npm:@dainamite/billing"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/crud/advanced-filter-integration",
-      "change": "removed",
-      "modules": [
-        "npm:@freighttech/shipment-tracking"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/crud/mutation-guard",
-      "change": "removed",
-      "modules": [
-        "npm:@fastwhitecat/integration-ksef-direct"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/crud/optimistic-lock-command",
-      "change": "removed",
-      "modules": [
-        "npm:@piotrkarwatka/marketing-consents"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/crud/query-params",
-      "change": "removed",
-      "modules": [
-        "npm:@dainamite/billing"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/crud/types",
-      "change": "removed",
-      "modules": [
-        "npm:@dainamite/billing"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/db/buildIlikeTerm",
-      "change": "removed",
-      "modules": [
-        "npm:@dainamite/cpq"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/db/escapeLikePattern",
-      "change": "removed",
-      "modules": [
-        "npm:@freighttech/shipment-tracking"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/email/send",
-      "change": "removed",
-      "modules": [
-        "npm:@dainamite/billing"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/encryption/customFieldValues",
-      "change": "removed",
-      "modules": [
-        "npm:@dainamite/billing"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/encryption/indexDoc",
-      "change": "removed",
-      "modules": [
-        "npm:@dainamite/billing"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/encryption/migration-backfill",
-      "change": "removed",
-      "modules": [
-        "npm:@piotrkarwatka/marketing-consents"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/http/fetchWithTimeout",
-      "change": "removed",
-      "modules": [
-        "npm:@northbound-run/search-cloudflare"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/i18n/config",
-      "change": "removed",
-      "modules": [
-        "npm:@dainamite/billing"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/i18n/translate",
-      "change": "removed",
-      "modules": [
-        "npm:@dainamite/billing"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/openapi/types",
-      "change": "removed",
-      "modules": [
-        "npm:@dainamite/billing"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/lib/query/types",
+      "symbol": "@open-mercato/core/modules/integrations/lib/state-service",
       "change": "removed",
       "modules": [
         "npm:@northbound-run/sync-google-sheets"
       ]
     },
     {
-      "symbol": "@open-mercato/shared/lib/utils",
-      "change": "removed",
-      "modules": [
-        "github:TeamEnxoo/enxoo-om-docgen"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/shared/modules/dashboard/widgets",
+      "symbol": "@open-mercato/core/modules/notifications/lib/notificationBuilder",
       "change": "removed",
       "modules": [
         "npm:@freighttech/shipment-tracking"
       ]
     },
     {
-      "symbol": "@open-mercato/shared/modules/dsl",
+      "symbol": "@open-mercato/core/modules/progress/lib/progressService",
       "change": "removed",
       "modules": [
-        "github:fullstackhouse/open-mercato-client-auth"
+        "npm:@northbound-run/sync-google-sheets"
       ]
     },
     {
-      "symbol": "@open-mercato/shared/modules/events/factory",
+      "symbol": "@open-mercato/core/modules/query_index/lib/batch",
       "change": "removed",
       "modules": [
-        "npm:@northbound-run/sync-shopify"
+        "npm:@dainamite/billing"
       ]
     },
     {
-      "symbol": "@open-mercato/shared/modules/generators",
+      "symbol": "@open-mercato/core/modules/query_index/lib/coverage",
       "change": "removed",
       "modules": [
-        "github:TeamEnxoo/enxoo-om-docgen"
+        "npm:@dainamite/billing"
       ]
     },
     {
-      "symbol": "@open-mercato/shared/modules/search",
+      "symbol": "@open-mercato/core/modules/sales/data/entities",
       "change": "removed",
+      "modules": [
+        "npm:@dainamite/cpq"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/sales/services/salesDocumentNumberGenerator",
+      "change": "removed",
+      "modules": [
+        "npm:@dainamite/cpq"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/search/fulltext#FullTextSearchDriver",
+      "change": "signature",
       "modules": [
         "npm:@northbound-run/search-cloudflare"
       ]
     },
     {
-      "symbol": "@open-mercato/shared/modules/widgets/component-registry",
-      "change": "removed",
+      "symbol": "@open-mercato/search/strategies/fulltext.strategy#FullTextSearchStrategy",
+      "change": "signature",
+      "modules": [
+        "npm:@northbound-run/search-cloudflare"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/shared/lib/commands/command-bus#CommandBus",
+      "change": "signature",
+      "modules": [
+        "npm:@dainamite/cpq-billing-connector"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/shared/lib/commands/command-interceptor#CommandInterceptor",
+      "change": "signature",
       "modules": [
         "npm:@dainamite/cpq"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/shared/lib/commands/helpers#setCustomFieldsIfAny",
+      "change": "signature",
+      "modules": [
+        "npm:@northbound-run/sync-shopify"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/shared/lib/commands/types#CommandRuntimeContext",
+      "change": "signature",
+      "modules": [
+        "npm:@dainamite/billing"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/shared/lib/email/send#SendEmailOptions",
+      "change": "signature",
+      "modules": [
+        "npm:@dainamite/billing"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/shared/lib/encryption/indexDoc#decryptIndexDocForSearch",
+      "change": "signature",
+      "modules": [
+        "npm:@dainamite/billing"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/shared/modules/registry#Module",
+      "change": "signature",
+      "modules": [
+        "npm:@dainamite/cpq"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/shared/modules/search#SearchFieldPolicy",
+      "change": "signature",
+      "modules": [
+        "npm:@northbound-run/search-cloudflare"
       ]
     },
     {
@@ -974,327 +1011,180 @@
     {
       "locator": "github:fullstackhouse/open-mercato-client-auth",
       "missing": [
-        "@open-mercato/shared/lib/auth/jwt",
-        "@open-mercato/shared/lib/auth/server",
-        "@open-mercato/shared/lib/di/container",
-        "@open-mercato/shared/lib/encryption/find",
-        "@open-mercato/shared/lib/encryption/kms",
-        "@open-mercato/shared/lib/encryption/tenantDataEncryptionService",
-        "@open-mercato/shared/lib/encryption/toggles",
-        "@open-mercato/shared/lib/i18n/server",
-        "@open-mercato/shared/lib/url",
-        "@open-mercato/shared/modules/dsl",
-        "@open-mercato/shared/modules/events",
-        "@open-mercato/shared/modules/registry"
+        "@open-mercato/core/modules/auth/data/entities",
+        "@open-mercato/core/modules/auth/lib/emailHash",
+        "@open-mercato/core/modules/auth/lib/safeRedirect",
+        "@open-mercato/core/modules/auth/services/authService",
+        "@open-mercato/core/modules/directory/data/entities"
       ]
     },
     {
       "locator": "github:TeamEnxoo/enxoo-om-docgen",
       "missing": [
-        "@open-mercato/ai-assistant/modules/ai_assistant/lib/ai-agent-definition",
-        "@open-mercato/ai-assistant/modules/ai_assistant/lib/ai-tool-definition",
-        "@open-mercato/ai-assistant/modules/ai_assistant/lib/types",
-        "@open-mercato/shared/lib/auth/featureMatch",
-        "@open-mercato/shared/lib/auth/server",
-        "@open-mercato/shared/lib/commands",
-        "@open-mercato/shared/lib/commands/errors",
-        "@open-mercato/shared/lib/crud/errors",
-        "@open-mercato/shared/lib/crud/factory",
-        "@open-mercato/shared/lib/crud/mutation-guard-registry",
-        "@open-mercato/shared/lib/di/container",
-        "@open-mercato/shared/lib/encryption/find",
-        "@open-mercato/shared/lib/frontend/useOrganizationScope",
-        "@open-mercato/shared/lib/i18n/context",
-        "@open-mercato/shared/lib/i18n/server",
-        "@open-mercato/shared/lib/logger",
-        "@open-mercato/shared/lib/modules/registry",
-        "@open-mercato/shared/lib/openapi",
-        "@open-mercato/shared/lib/openapi/crud",
-        "@open-mercato/shared/lib/utils",
-        "@open-mercato/shared/modules/events",
-        "@open-mercato/shared/modules/generators",
-        "@open-mercato/shared/modules/registry",
-        "@open-mercato/shared/modules/setup",
-        "@open-mercato/shared/modules/widgets/injection",
-        "@open-mercato/shared/security/features"
+        "@open-mercato/core/modules/attachments/lib/scoped-upload-service",
+        "@open-mercato/core/modules/auth/data/entities",
+        "@open-mercato/core/modules/directory/utils/organizationScope",
+        "@open-mercato/core/modules/directory/utils/organizationScopeFilter"
       ]
     },
     {
       "locator": "npm:@dainamite/billing",
       "missing": [
-        "@open-mercato/ai-assistant/modules/ai_assistant/lib/ai-agent-definition",
-        "@open-mercato/ai-assistant/modules/ai_assistant/lib/ai-api-operation-runner",
-        "@open-mercato/ai-assistant/modules/ai_assistant/lib/ai-tool-definition",
-        "@open-mercato/ai-assistant/modules/ai_assistant/lib/api-backed-tool",
-        "@open-mercato/ai-assistant/modules/ai_assistant/lib/types",
-        "@open-mercato/shared/lib/api/scoped",
-        "@open-mercato/shared/lib/auth/organizationScope",
-        "@open-mercato/shared/lib/auth/server",
-        "@open-mercato/shared/lib/commands",
-        "@open-mercato/shared/lib/commands/command-interceptor-runner",
-        "@open-mercato/shared/lib/commands/command-interceptor-store",
-        "@open-mercato/shared/lib/commands/flush",
-        "@open-mercato/shared/lib/commands/helpers",
-        "@open-mercato/shared/lib/commands/scope",
-        "@open-mercato/shared/lib/commands/types",
-        "@open-mercato/shared/lib/commands/undo",
-        "@open-mercato/shared/lib/crud/cache",
-        "@open-mercato/shared/lib/crud/errors",
-        "@open-mercato/shared/lib/crud/factory",
-        "@open-mercato/shared/lib/crud/mutation-guard-registry",
-        "@open-mercato/shared/lib/crud/query-params",
-        "@open-mercato/shared/lib/crud/types",
-        "@open-mercato/shared/lib/data/engine",
-        "@open-mercato/shared/lib/di/container",
-        "@open-mercato/shared/lib/email/send",
-        "@open-mercato/shared/lib/encryption/customFieldValues",
-        "@open-mercato/shared/lib/encryption/indexDoc",
-        "@open-mercato/shared/lib/i18n/config",
-        "@open-mercato/shared/lib/i18n/context",
-        "@open-mercato/shared/lib/i18n/server",
-        "@open-mercato/shared/lib/i18n/translate",
-        "@open-mercato/shared/lib/logger",
-        "@open-mercato/shared/lib/openapi/crud",
-        "@open-mercato/shared/lib/openapi/types",
-        "@open-mercato/shared/modules/entities",
-        "@open-mercato/shared/modules/events",
-        "@open-mercato/shared/modules/notifications/types",
-        "@open-mercato/shared/modules/registry",
-        "@open-mercato/shared/modules/setup"
+        "@open-mercato/core/modules/attachments/data/entities",
+        "@open-mercato/core/modules/attachments/lib/createFromBuffer",
+        "@open-mercato/core/modules/attachments/lib/drivers",
+        "@open-mercato/core/modules/directory/data/entities",
+        "@open-mercato/core/modules/notifications/lib/notificationService",
+        "@open-mercato/core/modules/query_index/lib/batch",
+        "@open-mercato/core/modules/query_index/lib/coverage"
       ]
     },
     {
       "locator": "npm:@dainamite/cpq",
       "missing": [
-        "@open-mercato/ai-assistant/modules/ai_assistant/lib/ai-agent-definition",
-        "@open-mercato/ai-assistant/modules/ai_assistant/lib/ai-api-operation-runner",
-        "@open-mercato/ai-assistant/modules/ai_assistant/lib/api-backed-tool",
-        "@open-mercato/ai-assistant/modules/ai_assistant/lib/types",
-        "@open-mercato/shared/lib/auth/server",
-        "@open-mercato/shared/lib/commands",
-        "@open-mercato/shared/lib/commands/command-interceptor",
-        "@open-mercato/shared/lib/commands/errors",
-        "@open-mercato/shared/lib/commands/flush",
-        "@open-mercato/shared/lib/commands/operationMetadata",
-        "@open-mercato/shared/lib/commands/undo",
-        "@open-mercato/shared/lib/crud/cache",
-        "@open-mercato/shared/lib/crud/errors",
-        "@open-mercato/shared/lib/crud/route-mutation-guard",
-        "@open-mercato/shared/lib/db/buildIlikeTerm",
-        "@open-mercato/shared/lib/di/container",
-        "@open-mercato/shared/lib/encryption/find",
-        "@open-mercato/shared/lib/encryption/kms",
-        "@open-mercato/shared/lib/encryption/tenantDataEncryptionService",
-        "@open-mercato/shared/lib/encryption/toggles",
-        "@open-mercato/shared/lib/i18n/context",
-        "@open-mercato/shared/lib/i18n/server",
-        "@open-mercato/shared/lib/openapi",
-        "@open-mercato/shared/modules/entities",
-        "@open-mercato/shared/modules/events",
-        "@open-mercato/shared/modules/registry",
-        "@open-mercato/shared/modules/setup",
-        "@open-mercato/shared/modules/widgets/component-registry",
-        "@open-mercato/shared/modules/widgets/injection",
-        "@open-mercato/shared/security/features"
+        "@open-mercato/core/modules/auth/data/entities",
+        "@open-mercato/core/modules/auth/lib/emailHash",
+        "@open-mercato/core/modules/auth/lib/setup-app",
+        "@open-mercato/core/modules/auth/services/rbacService",
+        "@open-mercato/core/modules/catalog/data/entities",
+        "@open-mercato/core/modules/currencies/data/entities",
+        "@open-mercato/core/modules/customers/data/entities",
+        "@open-mercato/core/modules/dictionaries/data/entities",
+        "@open-mercato/core/modules/directory/data/entities",
+        "@open-mercato/core/modules/directory/utils/organizationScope",
+        "@open-mercato/core/modules/feature_toggles/data/entities",
+        "@open-mercato/core/modules/feature_toggles/lib/feature-flag-check",
+        "@open-mercato/core/modules/sales/data/entities",
+        "@open-mercato/core/modules/sales/services/salesDocumentNumberGenerator"
       ]
     },
     {
       "locator": "npm:@dainamite/cpq-billing-connector",
       "missing": [
-        "@open-mercato/ai-assistant/modules/ai_assistant/lib/ai-agent-definition",
-        "@open-mercato/ai-assistant/modules/ai_assistant/lib/ai-api-operation-runner",
-        "@open-mercato/ai-assistant/modules/ai_assistant/lib/types",
-        "@open-mercato/shared/lib/auth/server",
-        "@open-mercato/shared/lib/commands",
-        "@open-mercato/shared/lib/commands/command-bus",
-        "@open-mercato/shared/lib/commands/operationMetadata",
-        "@open-mercato/shared/lib/commands/scope",
-        "@open-mercato/shared/lib/commands/undo",
-        "@open-mercato/shared/lib/crud/mutation-guard-registry",
-        "@open-mercato/shared/lib/crud/route-mutation-guard",
-        "@open-mercato/shared/lib/di/container",
-        "@open-mercato/shared/lib/i18n/context",
-        "@open-mercato/shared/lib/i18n/server",
-        "@open-mercato/shared/lib/openapi",
-        "@open-mercato/shared/modules/entities",
-        "@open-mercato/shared/modules/notifications/types",
-        "@open-mercato/shared/modules/registry",
-        "@open-mercato/shared/modules/setup",
-        "@open-mercato/shared/modules/widgets/injection"
+        "@open-mercato/core/modules/directory/utils/organizationScope",
+        "@open-mercato/core/modules/notifications/lib/notificationService"
       ]
     },
     {
       "locator": "npm:@fastwhitecat/integration-ksef-direct",
       "missing": [
-        "@open-mercato/shared/lib/auth/server",
-        "@open-mercato/shared/lib/crud/mutation-guard",
-        "@open-mercato/shared/lib/di/container",
-        "@open-mercato/shared/lib/frontend/useOrganizationScope",
-        "@open-mercato/shared/lib/http/readJsonSafe",
-        "@open-mercato/shared/lib/i18n/context",
-        "@open-mercato/shared/lib/openapi",
-        "@open-mercato/shared/modules/events",
-        "@open-mercato/shared/modules/integrations/types",
-        "@open-mercato/shared/modules/setup"
+        "@open-mercato/core/modules/directory/data/entities"
       ]
     },
     {
       "locator": "npm:@freighttech/shipment-tracking",
       "missing": [
-        "@open-mercato/shared/lib/api/crud",
-        "@open-mercato/shared/lib/api/scoped",
-        "@open-mercato/shared/lib/auth/server",
-        "@open-mercato/shared/lib/boolean",
-        "@open-mercato/shared/lib/commands",
-        "@open-mercato/shared/lib/crud/advanced-filter-integration",
-        "@open-mercato/shared/lib/crud/factory",
-        "@open-mercato/shared/lib/db/escapeLikePattern",
-        "@open-mercato/shared/lib/di/container",
-        "@open-mercato/shared/lib/encryption/find",
-        "@open-mercato/shared/lib/i18n/context",
-        "@open-mercato/shared/lib/i18n/server",
-        "@open-mercato/shared/lib/openapi",
-        "@open-mercato/shared/lib/openapi/crud",
-        "@open-mercato/shared/modules/dashboard/widgets",
-        "@open-mercato/shared/modules/encryption",
-        "@open-mercato/shared/modules/events",
-        "@open-mercato/shared/modules/notifications/types",
-        "@open-mercato/shared/modules/registry",
-        "@open-mercato/shared/modules/setup"
+        "@open-mercato/core/modules/audit_logs/data/entities",
+        "@open-mercato/core/modules/directory/utils/organizationScope",
+        "@open-mercato/core/modules/notifications/lib/notificationBuilder",
+        "@open-mercato/core/modules/notifications/lib/notificationService"
       ]
     },
     {
       "locator": "npm:@freighttech/terminal-tracking",
       "missing": [
-        "@open-mercato/shared/lib/api/scoped",
-        "@open-mercato/shared/lib/auth/server",
-        "@open-mercato/shared/lib/boolean",
-        "@open-mercato/shared/lib/commands",
-        "@open-mercato/shared/lib/crud/factory",
-        "@open-mercato/shared/lib/di/container",
-        "@open-mercato/shared/lib/encryption/find",
-        "@open-mercato/shared/lib/i18n/context",
-        "@open-mercato/shared/lib/i18n/server",
-        "@open-mercato/shared/lib/openapi",
-        "@open-mercato/shared/lib/openapi/crud",
-        "@open-mercato/shared/modules/encryption",
-        "@open-mercato/shared/modules/events",
-        "@open-mercato/shared/modules/registry",
-        "@open-mercato/shared/modules/setup"
+        "@open-mercato/core/modules/directory/utils/organizationScope"
       ]
     },
     {
       "locator": "npm:@fullstackhouse/open-mercato-data-sync-durable",
       "missing": [
-        "@open-mercato/shared/lib/auth/server",
-        "@open-mercato/shared/lib/di/container",
-        "@open-mercato/shared/lib/logger"
-      ]
-    },
-    {
-      "locator": "npm:@fullstackhouse/open-mercato-durable-work",
-      "missing": [
-        "@open-mercato/shared/lib/auth/server",
-        "@open-mercato/shared/lib/di/container",
-        "@open-mercato/shared/modules/events",
-        "@open-mercato/shared/modules/registry",
-        "@open-mercato/shared/modules/setup"
-      ]
-    },
-    {
-      "locator": "npm:@fullstackhouse/open-mercato-health",
-      "missing": [
-        "@open-mercato/shared/lib/di/container",
-        "@open-mercato/shared/lib/openapi",
-        "@open-mercato/shared/modules/registry"
+        "@open-mercato/core/modules/data_sync/acl",
+        "@open-mercato/core/modules/data_sync/api/mappings/[id]/route",
+        "@open-mercato/core/modules/data_sync/api/mappings/route",
+        "@open-mercato/core/modules/data_sync/api/options",
+        "@open-mercato/core/modules/data_sync/api/run",
+        "@open-mercato/core/modules/data_sync/api/runs",
+        "@open-mercato/core/modules/data_sync/api/runs/[id]/cancel",
+        "@open-mercato/core/modules/data_sync/api/runs/[id]/retry",
+        "@open-mercato/core/modules/data_sync/api/runs/[id]/route",
+        "@open-mercato/core/modules/data_sync/api/schedules/[id]/route",
+        "@open-mercato/core/modules/data_sync/api/schedules/route",
+        "@open-mercato/core/modules/data_sync/api/schedules/serialize",
+        "@open-mercato/core/modules/data_sync/api/validate",
+        "@open-mercato/core/modules/data_sync/backend/data-sync/page",
+        "@open-mercato/core/modules/data_sync/backend/data-sync/page.meta",
+        "@open-mercato/core/modules/data_sync/backend/data-sync/runs/[id]/page",
+        "@open-mercato/core/modules/data_sync/backend/data-sync/runs/[id]/page.meta",
+        "@open-mercato/core/modules/data_sync/components/IntegrationScheduleTab",
+        "@open-mercato/core/modules/data_sync/components/RunParameterFields",
+        "@open-mercato/core/modules/data_sync/data/entities",
+        "@open-mercato/core/modules/data_sync/data/validators",
+        "@open-mercato/core/modules/data_sync/di",
+        "@open-mercato/core/modules/data_sync/events",
+        "@open-mercato/core/modules/data_sync/extension-points",
+        "@open-mercato/core/modules/data_sync/index",
+        "@open-mercato/core/modules/data_sync/lib/adapter",
+        "@open-mercato/core/modules/data_sync/lib/adapter-registry",
+        "@open-mercato/core/modules/data_sync/lib/batch-stream",
+        "@open-mercato/core/modules/data_sync/lib/id-mapping",
+        "@open-mercato/core/modules/data_sync/lib/queue",
+        "@open-mercato/core/modules/data_sync/lib/queue-policy",
+        "@open-mercato/core/modules/data_sync/lib/run-parameters",
+        "@open-mercato/core/modules/data_sync/lib/start-cursor",
+        "@open-mercato/core/modules/data_sync/lib/start-run",
+        "@open-mercato/core/modules/data_sync/lib/sync-engine",
+        "@open-mercato/core/modules/data_sync/lib/sync-run-service",
+        "@open-mercato/core/modules/data_sync/lib/sync-schedule-service",
+        "@open-mercato/core/modules/data_sync/lib/syncRunStatus",
+        "@open-mercato/core/modules/data_sync/migrations/Migration20260304113737",
+        "@open-mercato/core/modules/data_sync/migrations/Migration20260810120000",
+        "@open-mercato/core/modules/data_sync/setup",
+        "@open-mercato/core/modules/data_sync/workers/sync-scheduled"
       ]
     },
     {
       "locator": "npm:@northbound-run/channel-cloudflare-email",
       "missing": [
-        "@open-mercato/shared/lib/di/container",
-        "@open-mercato/shared/lib/encryption/find",
-        "@open-mercato/shared/lib/i18n/context",
-        "@open-mercato/shared/lib/logger",
-        "@open-mercato/shared/modules/integrations/types",
-        "@open-mercato/shared/modules/registry",
-        "@open-mercato/shared/modules/setup",
-        "@open-mercato/shared/modules/widgets/injection"
-      ]
-    },
-    {
-      "locator": "npm:@northbound-run/search-cloudflare",
-      "missing": [
-        "@open-mercato/search/di",
-        "@open-mercato/search/fulltext",
-        "@open-mercato/search/lib/field-policy",
-        "@open-mercato/search/strategies/fulltext.strategy",
-        "@open-mercato/shared/lib/di/container",
-        "@open-mercato/shared/lib/http/fetchWithTimeout",
-        "@open-mercato/shared/modules/entities",
-        "@open-mercato/shared/modules/registry",
-        "@open-mercato/shared/modules/search"
+        "@open-mercato/core/modules/attachments/data/entities",
+        "@open-mercato/core/modules/attachments/lib/access",
+        "@open-mercato/core/modules/attachments/lib/drivers",
+        "@open-mercato/core/modules/attachments/lib/imageUrls",
+        "@open-mercato/core/modules/attachments/lib/ocrService",
+        "@open-mercato/core/modules/attachments/lib/partitions",
+        "@open-mercato/core/modules/attachments/lib/security",
+        "@open-mercato/core/modules/attachments/lib/textExtraction",
+        "@open-mercato/core/modules/auth/data/entities",
+        "@open-mercato/core/modules/communication_channels/data/entities",
+        "@open-mercato/core/modules/communication_channels/lib/adapter",
+        "@open-mercato/core/modules/communication_channels/lib/adapter-registry-singleton",
+        "@open-mercato/core/modules/communication_channels/lib/email-capabilities",
+        "@open-mercato/core/modules/communication_channels/lib/email-contact",
+        "@open-mercato/core/modules/communication_channels/lib/pg-errors",
+        "@open-mercato/core/modules/inbox_ops/data/entities",
+        "@open-mercato/core/modules/inbox_ops/events",
+        "@open-mercato/core/modules/inbox_ops/lib/htmlToPlainText",
+        "@open-mercato/core/modules/integrations/lib/credentials-service"
       ]
     },
     {
       "locator": "npm:@northbound-run/sync-google-sheets",
       "missing": [
-        "@open-mercato/shared/lib/auth/server",
-        "@open-mercato/shared/lib/commands",
-        "@open-mercato/shared/lib/di/container",
-        "@open-mercato/shared/lib/encryption/find",
-        "@open-mercato/shared/lib/http/readJsonSafe",
-        "@open-mercato/shared/lib/query/types",
-        "@open-mercato/shared/lib/url",
-        "@open-mercato/shared/modules/encryption",
-        "@open-mercato/shared/modules/events",
-        "@open-mercato/shared/modules/integrations/types",
-        "@open-mercato/shared/modules/setup"
+        "@open-mercato/core/modules/data_sync/data/entities",
+        "@open-mercato/core/modules/data_sync/lib/adapter",
+        "@open-mercato/core/modules/data_sync/lib/adapter-registry",
+        "@open-mercato/core/modules/data_sync/lib/start-run",
+        "@open-mercato/core/modules/data_sync/lib/sync-run-service",
+        "@open-mercato/core/modules/integrations/data/entities",
+        "@open-mercato/core/modules/integrations/lib/state-service",
+        "@open-mercato/core/modules/progress/lib/progressService"
       ]
     },
     {
       "locator": "npm:@northbound-run/sync-shopify",
       "missing": [
-        "@open-mercato/shared/lib/commands",
-        "@open-mercato/shared/lib/commands/helpers",
-        "@open-mercato/shared/lib/data/engine",
-        "@open-mercato/shared/lib/di/container",
-        "@open-mercato/shared/lib/encryption/find",
-        "@open-mercato/shared/modules/entities",
-        "@open-mercato/shared/modules/events/factory",
-        "@open-mercato/shared/modules/integrations/types",
-        "@open-mercato/shared/modules/setup"
+        "@open-mercato/core/modules/catalog/data/entities",
+        "@open-mercato/core/modules/customers/data/entities",
+        "@open-mercato/core/modules/data_sync/lib/adapter",
+        "@open-mercato/core/modules/data_sync/lib/adapter-registry",
+        "@open-mercato/core/modules/data_sync/lib/id-mapping",
+        "@open-mercato/core/modules/integrations/data/entities"
       ]
     },
     {
       "locator": "npm:@piotrkarwatka/marketing-consents",
       "missing": [
-        "@open-mercato/shared/lib/auth/server",
-        "@open-mercato/shared/lib/commands",
-        "@open-mercato/shared/lib/crud/errors",
-        "@open-mercato/shared/lib/crud/factory",
-        "@open-mercato/shared/lib/crud/optimistic-lock-command",
-        "@open-mercato/shared/lib/crud/route-mutation-guard",
-        "@open-mercato/shared/lib/di/container",
-        "@open-mercato/shared/lib/encryption/find",
-        "@open-mercato/shared/lib/encryption/migration-backfill",
-        "@open-mercato/shared/lib/encryption/tenantDataEncryptionService",
-        "@open-mercato/shared/lib/frontend/useOrganizationScope",
-        "@open-mercato/shared/lib/i18n/context",
-        "@open-mercato/shared/lib/logger",
-        "@open-mercato/shared/lib/openapi",
-        "@open-mercato/shared/modules/encryption",
-        "@open-mercato/shared/modules/registry",
-        "@open-mercato/shared/modules/setup"
-      ]
-    },
-    {
-      "locator": "npm:@piotrkarwatka/visits",
-      "missing": [
-        "@open-mercato/shared/lib/frontend/useOrganizationScope",
-        "@open-mercato/shared/lib/i18n/context",
-        "@open-mercato/shared/lib/modules/registry",
-        "@open-mercato/shared/modules/registry"
+        "@open-mercato/core/modules/directory/utils/organizationScope"
       ]
     }
   ],

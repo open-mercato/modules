@@ -1,7 +1,7 @@
 {
   "locator": "npm:@fullstackhouse/open-mercato-health",
   "version": "0.3.0",
-  "computedAt": "2026-12-11T12:30:19Z",
+  "computedAt": "2026-12-11T18:28:19Z",
   "identity": {
     "type": "community",
     "typeReason": "Repository owner fullstackhouse is the GitHub org of certified partner Full Stack House (policy/community.yml).",
@@ -34,7 +34,7 @@
     "fit": {
       "0.10": "ok",
       "0.9": "drift",
-      "next": "no-fit"
+      "next": "drift"
     },
     "anatomy": "partial",
     "supplyChain": {

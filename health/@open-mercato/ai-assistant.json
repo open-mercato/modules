@@ -1,7 +1,7 @@
 {
   "locator": "npm:@open-mercato/ai-assistant",
   "version": "0.10.1",
-  "computedAt": "2026-12-11T12:30:19Z",
+  "computedAt": "2026-12-11T18:28:19Z",
   "identity": {
     "type": "official",
     "typeReason": "Scope @open-mercato.",
@@ -169,7 +169,7 @@
   "evaluated": {
     "0.10": "0.10.1",
     "0.9": "0.9.0",
-    "next": "0.11.1-develop.9378.1.8f8592a6f1"
+    "next": "0.11.1-develop.9415.1.85ef0fec35"
   },
   "verdictPreset": "classic"
 }
