@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-12T12:27:43Z",
+  "at": "2026-12-12T18:25:20Z",
   "listed": 39,
   "missing": [
     "@open-mercato/assisted-selling",
@@ -29,6 +29,9 @@
     "@open-mercato/queue-provider-bullmq",
     "@open-mercato/queue-provider-kit",
     "@open-mercato/queue-provider-local",
+    "@open-mercato/scheduler-provider-bullmq",
+    "@open-mercato/scheduler-provider-local",
+    "@open-mercato/scheduler-provider-postgres",
     "@open-mercato/scheduler-trigger-bullmq",
     "@open-mercato/scheduler-trigger-postgres",
     "@open-mercato/search-token-provider-postgres",
@@ -88,6 +91,9 @@
     "@open-mercato/queue-provider-kit",
     "@open-mercato/queue-provider-local",
     "@open-mercato/scheduler",
+    "@open-mercato/scheduler-provider-bullmq",
+    "@open-mercato/scheduler-provider-local",
+    "@open-mercato/scheduler-provider-postgres",
     "@open-mercato/scheduler-trigger-bullmq",
     "@open-mercato/scheduler-trigger-postgres",
     "@open-mercato/search",
