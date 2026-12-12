@@ -1,7 +1,7 @@
 {
   "locator": "npm:@freighttech/shipment-tracking",
   "version": "0.10.4",
-  "computedAt": "2026-12-11T12:30:19Z",
+  "computedAt": "2026-12-12T00:30:21Z",
   "identity": {
     "type": "community",
     "typeReason": "No repository; npm scope @freighttech is listed in policy/community.yml.",
@@ -34,7 +34,7 @@
     "fit": {
       "0.10": "ok",
       "0.9": "drift",
-      "next": "no-fit"
+      "next": "drift"
     },
     "anatomy": "full",
     "supplyChain": {
