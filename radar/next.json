@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T06:31:50.887Z",
-  "next": "0.11.1-develop.9428.1.e7af4fbd46",
+  "generatedAt": "2026-12-12T12:29:39.722Z",
+  "next": "0.11.1-develop.9440.1.8c25781e46",
   "base": "0.10.1",
   "summary": "17 of 17 modules outside the @open-mercato scope use APIs that changed since 0.10.1. 0 break statically. Receipts on next: 0 verified, 0 broken.",
   "changedApis": [
@@ -368,10 +368,24 @@
       ]
     },
     {
+      "symbol": "@open-mercato/core/modules/data_sync/lib/adapter#StreamExportInput",
+      "change": "signature",
+      "modules": [
+        "npm:@northbound-run/sync-google-sheets"
+      ]
+    },
+    {
       "symbol": "@open-mercato/core/modules/data_sync/lib/start-run#startDataSyncRun",
       "change": "signature",
       "modules": [
         "npm:@northbound-run/sync-google-sheets"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/data_sync/lib/start-run#StartDataSyncRunInput",
+      "change": "signature",
+      "modules": [
+        "npm:@fullstackhouse/open-mercato-data-sync-durable"
       ]
     },
     {
@@ -438,6 +452,13 @@
       ]
     },
     {
+      "symbol": "@open-mercato/shared/lib/commands/command-interceptor#CommandInterceptorBeforeResult",
+      "change": "signature",
+      "modules": [
+        "npm:@dainamite/cpq"
+      ]
+    },
+    {
       "symbol": "@open-mercato/shared/lib/commands/helpers#setCustomFieldsIfAny",
       "change": "signature",
       "modules": [
@@ -463,6 +484,13 @@
       "change": "signature",
       "modules": [
         "npm:@dainamite/billing"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/shared/modules/generators#GeneratorPlugin",
+      "change": "signature",
+      "modules": [
+        "github:TeamEnxoo/enxoo-om-docgen"
       ]
     },
     {

@@ -1,6 +1,6 @@
 {
   "locator": "npm:@fullstackhouse/open-mercato-health",
-  "checkedAt": "2026-12-08T18:15:17Z",
+  "checkedAt": "2026-12-12T12:27:43Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@fullstackhouse/open-mercato-health",
@@ -8,7 +8,7 @@
       "pr-2": "0.2.2-pr.2.3b88a24",
       "pr-3": "0.2.2-pr.3.fd52af9",
       "pr-4": "0.2.3-pr.4.22aaea1",
-      "latest": "0.3.0",
+      "latest": "0.3.1",
       "pr-6": "0.3.0-pr.6.13d7d41",
       "pr-7": "0.3.0-pr.7.71a4a55",
       "pr-8": "0.3.0-pr.8.6049822",
@@ -32,19 +32,20 @@
       "pr-28": "0.3.0-pr.28.0dac47c",
       "pr-29": "0.3.0-pr.29.9a9b0c1",
       "pr-30": "0.3.0-pr.30.5cfc03e",
-      "pr-31": "0.3.0-pr.31.128f83f"
+      "pr-31": "0.3.0-pr.31.128f83f",
+      "pr-32": "0.3.0-pr.32.ccaf3c1"
     },
-    "latestStable": "0.3.0",
-    "previousStable": "0.2.3",
+    "latestStable": "0.3.1",
+    "previousStable": "0.3.0",
     "preview": null,
     "publishedAt": {
-      "0.3.0": "2026-05-19T12:19:37Z",
-      "0.2.3": "2026-04-20T18:23:56Z"
+      "0.3.1": "2026-12-12T10:31:21Z",
+      "0.3.0": "2026-05-19T12:19:37Z"
     },
     "deprecated": null,
     "license": "MIT",
     "repositoryUrl": "git+https://github.com/fullstackhouse/open-mercato-health.git",
-    "gitHead": "9e37b05f23dba3882d814a1a3df7cc9ec0c42a91",
+    "gitHead": "f9e10b7a22a708f464917ca10fa4a571ef7f5d4d",
     "keywords": [
       "health-check",
       "kubernetes",
@@ -63,20 +64,24 @@
     },
     "dependencies": {},
     "installScripts": [],
-    "integrity": "sha512-ShX1+ajgxf4huku+RkCclf6ieI5fMrliABr6C4bXs46GoHRqZylTvaE/9Bovu74PhINl9GlxHwWVX1VCZx2gxQ==",
-    "tarball": "https://registry.npmjs.org/@fullstackhouse/open-mercato-health/-/open-mercato-health-0.3.0.tgz"
+    "integrity": "sha512-BtqzTzTorpfxHTh7B+t/HnbwsHa+t78d6j7COp2cOmTxweVppWfceqOWddol+LDN0kpfDYjfVQJd8vRBVsfEWQ==",
+    "tarball": "https://registry.npmjs.org/@fullstackhouse/open-mercato-health/-/open-mercato-health-0.3.1.tgz"
   },
   "github": {
     "repo": "fullstackhouse/open-mercato-health",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-08T14:34:19Z",
+    "pushedAt": "2026-12-12T10:29:32Z",
     "defaultBranch": "main",
     "stars": 0,
     "license": null,
     "topics": [],
     "ownerType": "Organization",
     "tags": [
+      {
+        "name": "v0.3.1",
+        "sha": "f9e10b7a22a708f464917ca10fa4a571ef7f5d4d"
+      },
       {
         "name": "v0.3.0",
         "sha": "9e37b05f23dba3882d814a1a3df7cc9ec0c42a91"
@@ -86,12 +91,12 @@
   "provenance": {
     "status": "verified",
     "sourceRepo": "fullstackhouse/open-mercato-health",
-    "commit": "9e37b05f23dba3882d814a1a3df7cc9ec0c42a91",
+    "commit": "f9e10b7a22a708f464917ca10fa4a571ef7f5d4d",
     "workflow": null
   },
   "advisories": [],
   "type": "community",
   "typeReason": "Repository owner fullstackhouse is the GitHub org of certified partner Full Stack House (policy/community.yml).",
-  "downloads30d": 3591,
+  "downloads30d": 4328,
   "errors": []
 }

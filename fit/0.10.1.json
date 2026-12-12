@@ -1,6 +1,6 @@
 {
   "om": "0.10.1",
-  "computedAt": "2026-12-12T06:30:31.609Z",
+  "computedAt": "2026-12-12T12:29:38.526Z",
   "driftAgainst": "0.10.1",
   "cells": {
     "github:TeamEnxoo/enxoo-om-docgen@0.1.2": {
@@ -820,6 +820,18 @@
       "hostDuplicates": []
     },
     "npm:@fullstackhouse/open-mercato-health@0.3.0": {
+      "status": "ok",
+      "checked": 4,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": "*",
+        "kind": "star",
+        "satisfied": true
+      },
+      "hostDuplicates": []
+    },
+    "npm:@fullstackhouse/open-mercato-health@0.3.1": {
       "status": "ok",
       "checked": 4,
       "missing": [],
