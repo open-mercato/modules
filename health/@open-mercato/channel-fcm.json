@@ -1,7 +1,7 @@
 {
   "locator": "npm:@open-mercato/channel-fcm",
   "version": "0.10.1",
-  "computedAt": "2026-12-12T03:15:12Z",
+  "computedAt": "2026-12-12T06:30:33Z",
   "identity": {
     "type": "official",
     "typeReason": "Scope @open-mercato.",
@@ -168,7 +168,7 @@
   "evaluated": {
     "0.10": "0.10.1",
     "0.9": "0.9.0",
-    "next": "0.11.1-develop.9419.1.9cf87d00ae"
+    "next": "0.11.1-develop.9428.1.e7af4fbd46"
   },
   "verdictPreset": "classic"
 }

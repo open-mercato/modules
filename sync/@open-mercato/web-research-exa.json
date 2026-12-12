@@ -1,12 +1,12 @@
 {
   "locator": "npm:@open-mercato/web-research-exa",
-  "checkedAt": "2026-12-12T00:28:45Z",
+  "checkedAt": "2026-12-12T06:28:44Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@open-mercato/web-research-exa",
     "distTags": {
       "latest": "0.10.1",
-      "develop": "0.11.1-develop.9419.1.9cf87d00ae"
+      "develop": "0.11.1-develop.9428.1.e7af4fbd46"
     },
     "latestStable": "0.10.1",
     "previousStable": "0.10.0",
@@ -40,7 +40,7 @@
     "repo": "open-mercato/open-mercato",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-12T00:26:39Z",
+    "pushedAt": "2026-12-12T06:28:39Z",
     "defaultBranch": "main",
     "stars": 2013,
     "license": "MIT",
