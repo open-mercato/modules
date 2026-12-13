@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T18:26:43.781Z",
-  "next": "0.11.1-develop.9448.1.61e1ffec3b",
+  "generatedAt": "2026-12-13T00:30:18.990Z",
+  "next": "0.11.1-develop.9457.1.7c6230e651",
   "base": "0.10.1",
   "summary": "17 of 17 modules outside the @open-mercato scope use APIs that changed since 0.10.1. 0 break statically. Receipts on next: 0 verified, 0 broken.",
   "changedApis": [
@@ -137,6 +137,16 @@
         "npm:@dainamite/billing",
         "npm:@dainamite/cpq",
         "npm:@dainamite/cpq-billing-connector"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/auth/data/entities#User",
+      "change": "signature",
+      "modules": [
+        "github:TeamEnxoo/enxoo-om-docgen",
+        "github:fullstackhouse/open-mercato-client-auth",
+        "npm:@dainamite/cpq",
+        "npm:@northbound-run/channel-cloudflare-email"
       ]
     },
     {
@@ -316,6 +326,13 @@
       "change": "signature",
       "modules": [
         "github:TeamEnxoo/enxoo-om-docgen"
+      ]
+    },
+    {
+      "symbol": "@open-mercato/core/modules/audit_logs/data/entities#ActionLog",
+      "change": "signature",
+      "modules": [
+        "npm:@freighttech/shipment-tracking"
       ]
     },
     {

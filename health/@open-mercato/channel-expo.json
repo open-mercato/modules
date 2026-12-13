@@ -1,7 +1,7 @@
 {
   "locator": "npm:@open-mercato/channel-expo",
   "version": "0.10.1",
-  "computedAt": "2026-12-12T18:26:44Z",
+  "computedAt": "2026-12-13T00:30:19Z",
   "identity": {
     "type": "official",
     "typeReason": "Scope @open-mercato.",
@@ -168,7 +168,7 @@
   "evaluated": {
     "0.10": "0.10.1",
     "0.9": "0.9.0",
-    "next": "0.11.1-develop.9448.1.61e1ffec3b"
+    "next": "0.11.1-develop.9457.1.7c6230e651"
   },
   "verdictPreset": "classic"
 }
