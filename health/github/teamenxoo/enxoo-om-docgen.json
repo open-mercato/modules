@@ -1,7 +1,7 @@
 {
   "locator": "github:TeamEnxoo/enxoo-om-docgen",
   "version": "0.1.2",
-  "computedAt": "2026-12-12T00:30:21Z",
+  "computedAt": "2026-12-13T03:49:44Z",
   "identity": {
     "type": "3rd-party",
     "typeReason": "Owner TeamEnxoo is not a public member of open-mercato and not in policy/community.yml.",
@@ -28,7 +28,7 @@
   "signals": {
     "receipt": {
       "0.10": "broken",
-      "0.9": "untested",
+      "0.9": "harness-red",
       "next": "broken"
     },
     "fit": {
@@ -139,7 +139,7 @@
         },
         {
           "code": "NOT_VERIFIED",
-          "text": "Not yet tested in a new app on 0.9."
+          "text": "Not judged on 0.9: our test app failed on 13 Dec."
         }
       ],
       "consentText": "Install TeamEnxoo/enxoo-om-docgen@0.1.2"

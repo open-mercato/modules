@@ -1,7 +1,7 @@
 {
   "locator": "npm:@fullstackhouse/open-mercato-data-sync-durable",
   "version": "0.6.0",
-  "computedAt": "2026-12-12T00:30:21Z",
+  "computedAt": "2026-12-13T03:49:44Z",
   "identity": {
     "type": "community",
     "typeReason": "Repository fullstackhouse/open-mercato-durable returns 404; npm scope @fullstackhouse is listed in policy/community.yml.",
@@ -142,7 +142,7 @@
         },
         {
           "code": "NOT_VERIFIED",
-          "text": "Not judged on 0.9: our test app failed on 6 Dec."
+          "text": "Not judged on 0.9: our test app failed on 13 Dec."
         },
         {
           "code": "REPLACES",
