@@ -4,3 +4,16 @@
 {"at":"2026-12-04T04:10:23Z","type":"tier-change","locator":"npm:@open-mercato/storage-s3","from":"listed","to":"verified"}
 {"at":"2026-12-07T03:14:00Z","type":"tier-change","locator":"npm:@dainamite/cpq-billing-connector","from":"verified","to":"listed"}
 {"at":"2026-12-10T18:28:53Z","type":"tier-change","locator":"npm:@dainamite/cpq-billing-connector","from":"listed","to":"verified"}
+{"at":"2026-12-14T03:22:43Z","type":"tier-change","locator":"npm:@open-mercato/ai-assistant","from":"listed","to":"verified"}
+{"at":"2026-12-14T03:22:43Z","type":"tier-change","locator":"npm:@open-mercato/channel-apns","from":"listed","to":"verified"}
+{"at":"2026-12-14T03:22:43Z","type":"tier-change","locator":"npm:@open-mercato/channel-expo","from":"listed","to":"verified"}
+{"at":"2026-12-14T03:22:43Z","type":"tier-change","locator":"npm:@open-mercato/channel-fcm","from":"listed","to":"verified"}
+{"at":"2026-12-14T03:22:43Z","type":"tier-change","locator":"npm:@open-mercato/channel-gmail","from":"listed","to":"verified"}
+{"at":"2026-12-14T03:22:43Z","type":"tier-change","locator":"npm:@open-mercato/channel-imap","from":"listed","to":"verified"}
+{"at":"2026-12-14T03:22:43Z","type":"tier-change","locator":"npm:@open-mercato/channel-resend","from":"listed","to":"verified"}
+{"at":"2026-12-14T03:22:43Z","type":"tier-change","locator":"npm:@open-mercato/channel-ses","from":"listed","to":"verified"}
+{"at":"2026-12-14T03:22:43Z","type":"tier-change","locator":"npm:@open-mercato/channel-smtp","from":"listed","to":"verified"}
+{"at":"2026-12-14T03:22:43Z","type":"tier-change","locator":"npm:@open-mercato/content","from":"listed","to":"verified"}
+{"at":"2026-12-14T03:22:43Z","type":"tier-change","locator":"npm:@open-mercato/documents","from":"listed","to":"verified"}
+{"at":"2026-12-14T03:22:43Z","type":"tier-change","locator":"npm:@open-mercato/events","from":"listed","to":"verified"}
+{"at":"2026-12-14T03:22:43Z","type":"tier-change","locator":"npm:@open-mercato/gateway-stripe","from":"listed","to":"verified"}
