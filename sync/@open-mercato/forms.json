@@ -1,6 +1,6 @@
 {
   "locator": "npm:@open-mercato/forms",
-  "checkedAt": "2026-12-07T15:17:52Z",
+  "checkedAt": "2026-12-14T04:28:36Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@open-mercato/forms",
@@ -56,6 +56,6 @@
   "advisories": [],
   "type": "official",
   "typeReason": "Scope @open-mercato.",
-  "downloads30d": 297,
+  "downloads30d": 303,
   "errors": []
 }

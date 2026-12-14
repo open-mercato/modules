@@ -1,7 +1,7 @@
 {
   "locator": "npm:@open-mercato/gateway-payu",
   "version": "0.4.6-canary-5eb138494e",
-  "computedAt": "2026-12-11T18:28:19Z",
+  "computedAt": "2026-12-14T04:30:29Z",
   "identity": {
     "type": "official",
     "typeReason": "Scope @open-mercato.",

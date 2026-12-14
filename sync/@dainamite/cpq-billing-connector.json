@@ -1,6 +1,6 @@
 {
   "locator": "npm:@dainamite/cpq-billing-connector",
-  "checkedAt": "2026-12-11T12:28:46Z",
+  "checkedAt": "2026-12-14T04:28:36Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@dainamite/cpq-billing-connector",
@@ -49,9 +49,9 @@
     "repo": "dainamite-technologies/dainamite-core",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-11T08:43:01Z",
+    "pushedAt": "2026-12-11T17:01:55Z",
     "defaultBranch": "main",
-    "stars": 1,
+    "stars": 2,
     "license": "MIT",
     "topics": [],
     "ownerType": "Organization",
@@ -263,6 +263,6 @@
   "advisories": [],
   "type": "3rd-party",
   "typeReason": "Owner dainamite-technologies is not a public member of open-mercato and not in policy/community.yml.",
-  "downloads30d": 2373,
+  "downloads30d": 2402,
   "errors": []
 }

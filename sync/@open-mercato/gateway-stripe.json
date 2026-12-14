@@ -1,6 +1,6 @@
 {
   "locator": "npm:@open-mercato/gateway-stripe",
-  "checkedAt": "2026-12-13T00:28:46Z",
+  "checkedAt": "2026-12-14T04:28:36Z",
   "firstSeenAt": "2026-10-23T02:10:17Z",
   "npm": {
     "name": "@open-mercato/gateway-stripe",
@@ -52,9 +52,9 @@
     "repo": "open-mercato/open-mercato",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-13T00:09:56Z",
+    "pushedAt": "2026-12-14T04:13:49Z",
     "defaultBranch": "main",
-    "stars": 2016,
+    "stars": 2017,
     "license": "MIT",
     "topics": [
       "crm",
@@ -250,7 +250,7 @@
   "advisories": [],
   "type": "official",
   "typeReason": "Scope @open-mercato.",
-  "downloads30d": 104920,
+  "downloads30d": 104702,
   "errors": [
     "npm: highest stable 1.0.1 is deprecated (\"published by mistake, use 0.4.x\"); latestStable skips deprecated versions"
   ]

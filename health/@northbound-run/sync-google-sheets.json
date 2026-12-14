@@ -1,7 +1,7 @@
 {
   "locator": "npm:@northbound-run/sync-google-sheets",
   "version": "0.2.0",
-  "computedAt": "2026-12-14T02:59:40Z",
+  "computedAt": "2026-12-14T04:30:29Z",
   "identity": {
     "type": "3rd-party",
     "typeReason": "Owner Northbound-Run is not a public member of open-mercato and not in policy/community.yml.",
