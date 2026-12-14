@@ -1,7 +1,7 @@
 {
   "locator": "npm:@dainamite/cpq",
-  "version": "1.8.0",
-  "computedAt": "2026-12-14T12:29:40Z",
+  "version": "1.9.0",
+  "computedAt": "2026-12-14T20:52:26Z",
   "identity": {
     "type": "3rd-party",
     "typeReason": "Owner dainamite-technologies is not a public member of open-mercato and not in policy/community.yml.",
@@ -33,7 +33,7 @@
     },
     "fit": {
       "0.10": "ok",
-      "0.9": "drift",
+      "0.9": "unknown",
       "next": "drift"
     },
     "anatomy": "full",
@@ -55,7 +55,7 @@
     "declaredVsObserved": {
       "status": "mismatch",
       "notes": [
-        "Built for 0.9; verified on 0.10, next."
+        "Built for no tested line; verified on 0.10, next."
       ]
     }
   },
@@ -166,7 +166,7 @@
   },
   "evaluated": {
     "0.10": "1.4.0",
-    "0.9": "1.8.0",
+    "0.9": "1.9.0",
     "next": "1.4.0"
   },
   "verdictPreset": "classic"

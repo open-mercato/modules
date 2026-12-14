@@ -1,6 +1,6 @@
 {
   "locator": "npm:@fullstackhouse/open-mercato-demo-auth",
-  "checkedAt": "2026-12-14T04:28:36Z",
+  "checkedAt": "2026-12-14T20:50:37Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@fullstackhouse/open-mercato-demo-auth",
@@ -58,6 +58,6 @@
   "advisories": [],
   "type": "community",
   "typeReason": "Repository owner fullstackhouse is the GitHub org of certified partner Full Stack House (policy/community.yml).",
-  "downloads30d": 315,
+  "downloads30d": 334,
   "errors": []
 }

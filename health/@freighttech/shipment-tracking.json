@@ -1,7 +1,7 @@
 {
   "locator": "npm:@freighttech/shipment-tracking",
   "version": "0.10.4",
-  "computedAt": "2026-12-14T04:30:29Z",
+  "computedAt": "2026-12-14T20:52:26Z",
   "identity": {
     "type": "community",
     "typeReason": "No repository; npm scope @freighttech is listed in policy/community.yml.",

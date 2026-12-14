@@ -1,7 +1,7 @@
 {
   "locator": "npm:@open-mercato/pay-by-links",
   "version": "0.4.9-canary-fcabd45887",
-  "computedAt": "2026-12-14T04:30:29Z",
+  "computedAt": "2026-12-14T20:52:26Z",
   "identity": {
     "type": "official",
     "typeReason": "Scope @open-mercato.",

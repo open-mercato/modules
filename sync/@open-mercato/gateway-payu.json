@@ -1,6 +1,6 @@
 {
   "locator": "npm:@open-mercato/gateway-payu",
-  "checkedAt": "2026-12-14T04:28:36Z",
+  "checkedAt": "2026-12-14T20:50:37Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@open-mercato/gateway-payu",
@@ -42,6 +42,6 @@
   "advisories": [],
   "type": "official",
   "typeReason": "Scope @open-mercato.",
-  "downloads30d": 226,
+  "downloads30d": 227,
   "errors": []
 }

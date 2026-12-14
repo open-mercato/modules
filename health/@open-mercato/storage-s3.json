@@ -1,7 +1,7 @@
 {
   "locator": "npm:@open-mercato/storage-s3",
   "version": "0.10.1",
-  "computedAt": "2026-12-14T04:30:29Z",
+  "computedAt": "2026-12-14T20:52:26Z",
   "identity": {
     "type": "official",
     "typeReason": "Scope @open-mercato.",

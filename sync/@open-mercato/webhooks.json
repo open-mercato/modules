@@ -1,6 +1,6 @@
 {
   "locator": "npm:@open-mercato/webhooks",
-  "checkedAt": "2026-12-14T04:28:36Z",
+  "checkedAt": "2026-12-14T20:50:37Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@open-mercato/webhooks",
@@ -50,9 +50,9 @@
     "repo": "open-mercato/open-mercato",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-14T04:13:49Z",
+    "pushedAt": "2026-12-14T20:49:51Z",
     "defaultBranch": "main",
-    "stars": 2017,
+    "stars": 2023,
     "license": "MIT",
     "topics": [
       "crm",
@@ -248,6 +248,6 @@
   "advisories": [],
   "type": "official",
   "typeReason": "Scope @open-mercato.",
-  "downloads30d": 98125,
+  "downloads30d": 97260,
   "errors": []
 }
