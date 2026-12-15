@@ -1,7 +1,7 @@
 {
   "locator": "npm:@dainamite/billing",
-  "version": "2.3.0",
-  "computedAt": "2026-12-15T03:00:01Z",
+  "version": "2.4.0",
+  "computedAt": "2026-12-15T12:29:37Z",
   "identity": {
     "type": "3rd-party",
     "typeReason": "Owner dainamite-technologies is not a public member of open-mercato and not in policy/community.yml.",
@@ -28,7 +28,7 @@
   "signals": {
     "receipt": {
       "0.10": "verified",
-      "0.9": "quarantine",
+      "0.9": "untested",
       "next": "verified"
     },
     "fit": {
@@ -47,7 +47,7 @@
     },
     "maintenance": {
       "status": "current",
-      "lastRelease": "2026-12-14",
+      "lastRelease": "2026-12-15",
       "catchUpDays": null
     },
     "declaredVsObserved": {
@@ -132,7 +132,7 @@
       "reasons": [
         {
           "code": "QUARANTINE",
-          "text": "Installs from 19 Dec (Yarn 5-day age gate)."
+          "text": "Installs from 20 Dec (Yarn 5-day age gate)."
         },
         {
           "code": "THIRD_PARTY",
@@ -140,10 +140,10 @@
         },
         {
           "code": "NOT_VERIFIED",
-          "text": "Not yet tested in a new app on 0.9. In isolation (empty preset): in the age gate on 15 Dec."
+          "text": "Not yet tested in a new app on 0.9. In isolation (empty preset): 2.3.0 in the age gate on 15 Dec."
         }
       ],
-      "until": "2026-12-19"
+      "until": "2026-12-20"
     },
     "next": {
       "decision": "ask",
@@ -164,7 +164,7 @@
   },
   "evaluated": {
     "0.10": "1.2.0",
-    "0.9": "2.3.0",
+    "0.9": "2.4.0",
     "next": "1.2.0"
   },
   "verdictPreset": "classic"
