@@ -1,23 +1,23 @@
 {
   "locator": "npm:@dainamite/billing",
-  "checkedAt": "2026-12-15T12:28:42Z",
+  "checkedAt": "2026-12-15T18:27:06Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@dainamite/billing",
     "distTags": {
-      "latest": "2.4.0"
+      "latest": "2.4.2"
     },
-    "latestStable": "2.4.0",
-    "previousStable": "2.3.0",
+    "latestStable": "2.4.2",
+    "previousStable": "2.4.1",
     "preview": null,
     "publishedAt": {
-      "2.4.0": "2026-12-15T08:52:32Z",
-      "2.3.0": "2026-12-14T12:41:07Z"
+      "2.4.2": "2026-12-15T13:49:22Z",
+      "2.4.1": "2026-12-15T12:44:18Z"
     },
     "deprecated": null,
     "license": "MIT",
     "repositoryUrl": "git+https://github.com/dainamite-technologies/dainamite-core.git",
-    "gitHead": "db77560860464b39157281f9a8e8999cee1b550a",
+    "gitHead": "314e9b24cd0e7986663e9810b0a2de9434befa0f",
     "keywords": [],
     "maintainers": [
       "dainamite-acc",
@@ -46,14 +46,14 @@
       "@pdf-lib/fontkit": "^1.1.1"
     },
     "installScripts": [],
-    "integrity": "sha512-Emq+St+Cn4uxHTDakYqRm4UM1+mqZZKhWLQ/l6pURg3g3CZ2HWGv9M9Pnu5e13riw41tsuStVp8UkP7oGnId9g==",
-    "tarball": "https://registry.npmjs.org/@dainamite/billing/-/billing-2.4.0.tgz"
+    "integrity": "sha512-c9yq5JYZVxDDQXbYVgwMYIzydX8YzIhPP/qG4qrOA6ENtO4sOB+jbMHrGG5WUjwiFrDjrRTG6dq2yO56BJ9GLg==",
+    "tarball": "https://registry.npmjs.org/@dainamite/billing/-/billing-2.4.2.tgz"
   },
   "github": {
     "repo": "dainamite-technologies/dainamite-core",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-15T12:17:54Z",
+    "pushedAt": "2026-12-15T13:44:15Z",
     "defaultBranch": "main",
     "stars": 2,
     "license": "MIT",
@@ -61,12 +61,32 @@
     "ownerType": "Organization",
     "tags": [
       {
+        "name": "@dainamite/cpq-billing-connector@6.4.1",
+        "sha": "f226065a2e70ca0ae0573c70b1a27fd7862baa8b"
+      },
+      {
         "name": "@dainamite/cpq-billing-connector@6.4.0",
         "sha": "db77560860464b39157281f9a8e8999cee1b550a"
       },
       {
+        "name": "@dainamite/cpq@1.10.2",
+        "sha": "314e9b24cd0e7986663e9810b0a2de9434befa0f"
+      },
+      {
+        "name": "@dainamite/cpq@1.10.1",
+        "sha": "f226065a2e70ca0ae0573c70b1a27fd7862baa8b"
+      },
+      {
         "name": "@dainamite/cpq@1.10.0",
         "sha": "db77560860464b39157281f9a8e8999cee1b550a"
+      },
+      {
+        "name": "@dainamite/billing@2.4.2",
+        "sha": "314e9b24cd0e7986663e9810b0a2de9434befa0f"
+      },
+      {
+        "name": "@dainamite/billing@2.4.1",
+        "sha": "f226065a2e70ca0ae0573c70b1a27fd7862baa8b"
       },
       {
         "name": "@dainamite/billing@2.4.0",
@@ -239,26 +259,6 @@
       {
         "name": "@dainamite/cpq-billing-connector@3.0.0",
         "sha": "b4c7efa99684380c08d5e8ec913d751a08b1639d"
-      },
-      {
-        "name": "@dainamite/cpq@0.6.0",
-        "sha": "b4c7efa99684380c08d5e8ec913d751a08b1639d"
-      },
-      {
-        "name": "@dainamite/cpq-billing-connector@2.0.0",
-        "sha": "a3e2c6171dc3e88342c2f90be7dc2ba4019817e7"
-      },
-      {
-        "name": "@dainamite/cpq@0.5.0",
-        "sha": "a3e2c6171dc3e88342c2f90be7dc2ba4019817e7"
-      },
-      {
-        "name": "@dainamite/billing@0.20.0",
-        "sha": "a3e2c6171dc3e88342c2f90be7dc2ba4019817e7"
-      },
-      {
-        "name": "@dainamite/cpq-billing-connector@1.0.0",
-        "sha": "bf641f89e1493ae88a88234140f0cf43daaa0849"
       }
     ]
   },

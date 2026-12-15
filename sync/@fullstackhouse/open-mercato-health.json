@@ -1,6 +1,6 @@
 {
   "locator": "npm:@fullstackhouse/open-mercato-health",
-  "checkedAt": "2026-12-14T20:50:37Z",
+  "checkedAt": "2026-12-15T18:27:06Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@fullstackhouse/open-mercato-health",
@@ -34,7 +34,8 @@
       "pr-31": "0.3.0-pr.31.128f83f",
       "pr-32": "0.3.0-pr.32.ccaf3c1",
       "latest": "0.3.1",
-      "pr-35": "0.3.1-pr.35.814d59c"
+      "pr-35": "0.3.1-pr.35.814d59c",
+      "pr-36": "0.3.1-pr.36.18876ae"
     },
     "latestStable": "0.3.1",
     "previousStable": "0.3.0",
@@ -72,7 +73,7 @@
     "repo": "fullstackhouse/open-mercato-health",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-14T08:06:04Z",
+    "pushedAt": "2026-12-15T16:29:56Z",
     "defaultBranch": "main",
     "stars": 0,
     "license": null,
@@ -98,6 +99,6 @@
   "advisories": [],
   "type": "community",
   "typeReason": "Repository owner fullstackhouse is the GitHub org of certified partner Full Stack House (policy/community.yml).",
-  "downloads30d": 4878,
+  "downloads30d": 5014,
   "errors": []
 }
