@@ -17,3 +17,10 @@
 {"at":"2026-12-14T03:22:43Z","type":"tier-change","locator":"npm:@open-mercato/documents","from":"listed","to":"verified"}
 {"at":"2026-12-14T03:22:43Z","type":"tier-change","locator":"npm:@open-mercato/events","from":"listed","to":"verified"}
 {"at":"2026-12-14T03:22:43Z","type":"tier-change","locator":"npm:@open-mercato/gateway-stripe","from":"listed","to":"verified"}
+{"at":"2026-12-15T03:26:10Z","type":"tier-change","locator":"npm:@open-mercato/onboarding","from":"listed","to":"verified"}
+{"at":"2026-12-15T03:26:10Z","type":"tier-change","locator":"npm:@open-mercato/scheduler","from":"listed","to":"verified"}
+{"at":"2026-12-15T03:26:10Z","type":"tier-change","locator":"npm:@open-mercato/search","from":"listed","to":"verified"}
+{"at":"2026-12-15T03:26:10Z","type":"tier-change","locator":"npm:@open-mercato/sync-akeneo","from":"listed","to":"verified"}
+{"at":"2026-12-15T03:26:10Z","type":"tier-change","locator":"npm:@open-mercato/telemetry","from":"listed","to":"verified"}
+{"at":"2026-12-15T03:26:10Z","type":"tier-change","locator":"npm:@open-mercato/tillio","from":"listed","to":"verified"}
+{"at":"2026-12-15T03:26:10Z","type":"tier-change","locator":"npm:@open-mercato/webhooks","from":"listed","to":"verified"}
