@@ -1,0 +1,9 @@
+github: pkarw/marketing-automation
+category: marketing-loyalty
+summary: Marketing automation product for creating marketing campaigns
+whenToUse: Use when you need to manage the marketing automation campaigns
+screenshots:
+  - src: https://raw.githubusercontent.com/pkarw/marketing-automation/qa-evidence-pr-1/pr-1-full/02-journey-canvas.png
+    alt: Marketing automation canvas designer
+  - src: https://raw.githubusercontent.com/pkarw/marketing-automation/qa-evidence-pr-1/pr-1-full/05-customer-profile.png
+    alt: Customer Marketing Profile (lead score, loyalty tier, consent, explainability & GDPR)
