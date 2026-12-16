@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T18:27:54.988Z",
+  "generatedAt": "2026-12-16T00:29:35.000Z",
   "next": "0.11.1-develop.9457.1.7c6230e651",
   "base": "0.10.1",
   "summary": "17 of 17 modules outside the @open-mercato scope use APIs that changed since 0.10.1. 0 break statically. Receipts on next: 7 verified, 5 broken.",
@@ -212,6 +212,14 @@
       ]
     },
     {
+      "symbol": "@open-mercato/core/modules/auth/services/rbacService#RbacService",
+      "change": "signature",
+      "modules": [
+        "npm:@dainamite/billing",
+        "npm:@dainamite/cpq"
+      ]
+    },
+    {
       "symbol": "@open-mercato/core/modules/customers/data/entities#CustomerEntity",
       "change": "signature",
       "modules": [
@@ -348,13 +356,6 @@
       "change": "signature",
       "modules": [
         "github:fullstackhouse/open-mercato-client-auth"
-      ]
-    },
-    {
-      "symbol": "@open-mercato/core/modules/auth/services/rbacService#RbacService",
-      "change": "signature",
-      "modules": [
-        "npm:@dainamite/cpq"
       ]
     },
     {

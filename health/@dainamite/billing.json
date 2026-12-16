@@ -1,7 +1,7 @@
 {
   "locator": "npm:@dainamite/billing",
-  "version": "2.4.2",
-  "computedAt": "2026-12-15T18:27:55Z",
+  "version": "2.5.0",
+  "computedAt": "2026-12-16T00:29:35Z",
   "identity": {
     "type": "3rd-party",
     "typeReason": "Owner dainamite-technologies is not a public member of open-mercato and not in policy/community.yml.",
@@ -164,7 +164,7 @@
   },
   "evaluated": {
     "0.10": "1.2.0",
-    "0.9": "2.4.2",
+    "0.9": "2.5.0",
     "next": "1.2.0"
   },
   "verdictPreset": "classic"

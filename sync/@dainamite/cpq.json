@@ -1,23 +1,23 @@
 {
   "locator": "npm:@dainamite/cpq",
-  "checkedAt": "2026-12-15T18:27:06Z",
+  "checkedAt": "2026-12-16T00:28:42Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@dainamite/cpq",
     "distTags": {
-      "latest": "1.10.2"
+      "latest": "1.11.0"
     },
-    "latestStable": "1.10.2",
-    "previousStable": "1.10.1",
+    "latestStable": "1.11.0",
+    "previousStable": "1.10.2",
     "preview": null,
     "publishedAt": {
-      "1.10.2": "2026-12-15T13:47:23Z",
-      "1.10.1": "2026-12-15T12:38:17Z"
+      "1.11.0": "2026-12-15T20:56:56Z",
+      "1.10.2": "2026-12-15T13:47:23Z"
     },
     "deprecated": null,
     "license": "MIT",
     "repositoryUrl": "git+https://github.com/dainamite-technologies/dainamite-core.git",
-    "gitHead": "314e9b24cd0e7986663e9810b0a2de9434befa0f",
+    "gitHead": "8f902c34c9ad76e8ab6b541188499078b01e27f4",
     "keywords": [],
     "maintainers": [
       "dainamite-acc",
@@ -45,14 +45,14 @@
       "xlsx": "^0.18.0"
     },
     "installScripts": [],
-    "integrity": "sha512-ZAR0LvEnKEUVt5EybxHvbkSK5qIKLcHMsXy+oer58tpgRrWIQCsGiOUZpuy/MHJkhbj6N2HU+M81JddWOh7ClQ==",
-    "tarball": "https://registry.npmjs.org/@dainamite/cpq/-/cpq-1.10.2.tgz"
+    "integrity": "sha512-LP+UTUJMxJxoeMaZvAhu0TkipD5E1nPEtJeGPcv+JHLth1RVgS4wI/ZPNgKkgnnr4d/F8TBXv/qp/4VIeORiJw==",
+    "tarball": "https://registry.npmjs.org/@dainamite/cpq/-/cpq-1.11.0.tgz"
   },
   "github": {
     "repo": "dainamite-technologies/dainamite-core",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-15T13:44:15Z",
+    "pushedAt": "2026-12-15T20:52:50Z",
     "defaultBranch": "main",
     "stars": 2,
     "license": "MIT",
@@ -68,6 +68,10 @@
         "sha": "db77560860464b39157281f9a8e8999cee1b550a"
       },
       {
+        "name": "@dainamite/cpq@1.11.0",
+        "sha": "8f902c34c9ad76e8ab6b541188499078b01e27f4"
+      },
+      {
         "name": "@dainamite/cpq@1.10.2",
         "sha": "314e9b24cd0e7986663e9810b0a2de9434befa0f"
       },
@@ -78,6 +82,10 @@
       {
         "name": "@dainamite/cpq@1.10.0",
         "sha": "db77560860464b39157281f9a8e8999cee1b550a"
+      },
+      {
+        "name": "@dainamite/billing@2.5.0",
+        "sha": "8f902c34c9ad76e8ab6b541188499078b01e27f4"
       },
       {
         "name": "@dainamite/billing@2.4.2",
@@ -250,14 +258,6 @@
       {
         "name": "@dainamite/billing@0.22.0",
         "sha": "6f853a2ba2856c927bb033f6543937c969ead53d"
-      },
-      {
-        "name": "@dainamite/billing@0.21.0",
-        "sha": "cb88335321e434b7c2ad46a71bfa7a0d9411c365"
-      },
-      {
-        "name": "@dainamite/cpq-billing-connector@3.0.0",
-        "sha": "b4c7efa99684380c08d5e8ec913d751a08b1639d"
       }
     ]
   },
