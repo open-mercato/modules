@@ -1,7 +1,7 @@
 {
   "locator": "npm:@dainamite/cpq-billing-connector",
   "version": "6.4.1",
-  "computedAt": "2026-12-18T02:51:31Z",
+  "computedAt": "2026-12-19T02:51:50Z",
   "identity": {
     "type": "3rd-party",
     "typeReason": "Owner dainamite-technologies is not a public member of open-mercato and not in policy/community.yml.",
@@ -91,7 +91,7 @@
     {
       "id": "VER-1",
       "pass": false,
-      "detail": "Receipt on 0.10: verified 14 days ago (max 14)."
+      "detail": "Receipt on 0.10: verified 15 days ago (max 14)."
     },
     {
       "id": "VER-2",
