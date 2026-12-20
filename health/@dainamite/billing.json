@@ -1,7 +1,7 @@
 {
   "locator": "npm:@dainamite/billing",
   "version": "2.5.0",
-  "computedAt": "2026-12-16T00:29:35Z",
+  "computedAt": "2026-12-20T00:28:55Z",
   "identity": {
     "type": "3rd-party",
     "typeReason": "Owner dainamite-technologies is not a public member of open-mercato and not in policy/community.yml.",
@@ -128,12 +128,8 @@
       "consentText": "Install @dainamite/billing@1.2.0"
     },
     "0.9": {
-      "decision": "refuse",
+      "decision": "ask",
       "reasons": [
-        {
-          "code": "QUARANTINE",
-          "text": "Installs from 20 Dec (Yarn 5-day age gate)."
-        },
         {
           "code": "THIRD_PARTY",
           "text": "Third-party code runs with access to all tenants' data."
@@ -143,7 +139,7 @@
           "text": "Not yet tested in a new app on 0.9. In isolation (empty preset): 2.3.0 in the age gate on 15 Dec."
         }
       ],
-      "until": "2026-12-20"
+      "consentText": "Install @dainamite/billing@2.5.0"
     },
     "next": {
       "decision": "ask",
