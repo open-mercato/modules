@@ -1,7 +1,7 @@
 {
   "locator": "npm:@fullstackhouse/open-mercato-health",
   "version": "0.3.1",
-  "computedAt": "2026-12-18T02:51:31Z",
+  "computedAt": "2026-12-20T03:45:02Z",
   "identity": {
     "type": "community",
     "typeReason": "Repository owner fullstackhouse is the GitHub org of certified partner Full Stack House (policy/community.yml).",
@@ -28,7 +28,7 @@
   "signals": {
     "receipt": {
       "0.10": "broken",
-      "0.9": "quarantine",
+      "0.9": "harness-red",
       "next": "broken"
     },
     "fit": {
@@ -139,7 +139,7 @@
         },
         {
           "code": "NOT_VERIFIED",
-          "text": "Not yet tested in a new app on 0.9. In isolation (empty preset): in the age gate on 13 Dec."
+          "text": "Not judged on 0.9: our test app failed on 20 Dec."
         }
       ],
       "consentText": "Install @fullstackhouse/open-mercato-health@0.3.1"

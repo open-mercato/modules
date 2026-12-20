@@ -1,7 +1,7 @@
 {
   "locator": "npm:@open-mercato/channel-gmail",
   "version": "0.10.1",
-  "computedAt": "2026-12-16T03:32:07Z",
+  "computedAt": "2026-12-20T03:45:02Z",
   "identity": {
     "type": "official",
     "typeReason": "Scope @open-mercato.",
@@ -29,7 +29,7 @@
     "receipt": {
       "0.10": "verified",
       "0.9": "harness-red",
-      "next": "untested"
+      "next": "verified"
     },
     "fit": {
       "0.10": "ok",
@@ -55,7 +55,7 @@
     "declaredVsObserved": {
       "status": "mismatch",
       "notes": [
-        "Built for 0.9, 0.10; verified on 0.10."
+        "Built for 0.9, 0.10; verified on 0.10, next."
       ]
     }
   },
@@ -137,7 +137,7 @@
       "reasons": [
         {
           "code": "NOT_VERIFIED",
-          "text": "Not judged on 0.9: our test app failed on 12 Dec."
+          "text": "Not judged on 0.9: our test app failed on 20 Dec."
         },
         {
           "code": "IN_PRESET",
@@ -146,11 +146,11 @@
       ]
     },
     "next": {
-      "decision": "ask",
+      "decision": "allow",
       "reasons": [
         {
-          "code": "NOT_VERIFIED",
-          "text": "Not yet tested in a new app on next. In isolation (empty preset): 0.10.1 broken at typecheck on 16 Dec."
+          "code": "OFFICIAL_VERIFIED",
+          "text": "Official, verified on next."
         },
         {
           "code": "IN_PRESET",

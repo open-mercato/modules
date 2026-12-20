@@ -1,7 +1,7 @@
 {
   "locator": "npm:@northbound-run/sync-shopify",
   "version": "0.5.0",
-  "computedAt": "2026-12-14T20:52:26Z",
+  "computedAt": "2026-12-20T03:45:02Z",
   "identity": {
     "type": "3rd-party",
     "typeReason": "Owner Northbound-Run is not a public member of open-mercato and not in policy/community.yml.",
@@ -136,7 +136,7 @@
         },
         {
           "code": "NOT_VERIFIED",
-          "text": "Not judged on 0.9: our test app failed on 6 Dec."
+          "text": "Not judged on 0.9: our test app failed on 20 Dec."
         }
       ],
       "consentText": "Install @northbound-run/sync-shopify@0.5.0"
