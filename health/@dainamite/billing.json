@@ -1,7 +1,7 @@
 {
   "locator": "npm:@dainamite/billing",
   "version": "2.5.0",
-  "computedAt": "2026-12-20T18:20:56Z",
+  "computedAt": "2026-12-21T00:28:48Z",
   "identity": {
     "type": "3rd-party",
     "typeReason": "Owner dainamite-technologies is not a public member of open-mercato and not in policy/community.yml.",
@@ -28,7 +28,7 @@
   "signals": {
     "receipt": {
       "0.10": "verified",
-      "0.9": "untested",
+      "0.9": "quarantine",
       "next": "verified"
     },
     "fit": {
@@ -136,10 +136,10 @@
         },
         {
           "code": "NOT_VERIFIED",
-          "text": "Not yet tested in a new app on 0.9. In isolation (empty preset): 2.5.0 in the age gate on 20 Dec."
+          "text": "Not yet tested in a new app on 0.9. In isolation (empty preset): in the age gate on 20 Dec."
         }
       ],
-      "consentText": "Install @dainamite/billing@2.4.2"
+      "consentText": "Install @dainamite/billing@2.5.0"
     },
     "next": {
       "decision": "ask",
@@ -160,7 +160,7 @@
   },
   "evaluated": {
     "0.10": "1.2.0",
-    "0.9": "2.4.2",
+    "0.9": "2.5.0",
     "next": "1.2.0"
   },
   "verdictPreset": "classic"
