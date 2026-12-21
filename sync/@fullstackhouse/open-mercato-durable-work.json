@@ -1,6 +1,6 @@
 {
   "locator": "npm:@fullstackhouse/open-mercato-durable-work",
-  "checkedAt": "2026-12-14T20:50:37Z",
+  "checkedAt": "2026-12-21T04:22:11Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@fullstackhouse/open-mercato-durable-work",
@@ -59,8 +59,8 @@
   "advisories": [],
   "type": "community",
   "typeReason": "Repository fullstackhouse/open-mercato-durable returns 404; npm scope @fullstackhouse is listed in policy/community.yml.",
-  "downloads30d": 525,
+  "downloads30d": 635,
   "errors": [
-    "github: fullstackhouse/open-mercato-durable returns 404 (2026-12-14)"
+    "github: fullstackhouse/open-mercato-durable returns 404 (2026-12-21)"
   ]
 }

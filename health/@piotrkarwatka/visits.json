@@ -1,7 +1,7 @@
 {
   "locator": "npm:@piotrkarwatka/visits",
   "version": "0.1.0",
-  "computedAt": "2026-12-14T20:52:26Z",
+  "computedAt": "2026-12-21T04:23:59Z",
   "identity": {
     "type": "community",
     "typeReason": "Repository pkarw/visits-example returns 404; npm scope @piotrkarwatka is listed in policy/community.yml.",

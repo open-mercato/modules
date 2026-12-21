@@ -1,6 +1,6 @@
 {
   "locator": "npm:@piotrkarwatka/visits",
-  "checkedAt": "2026-12-14T20:50:37Z",
+  "checkedAt": "2026-12-21T04:22:11Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@piotrkarwatka/visits",
@@ -48,8 +48,8 @@
   "advisories": [],
   "type": "community",
   "typeReason": "Repository pkarw/visits-example returns 404; npm scope @piotrkarwatka is listed in policy/community.yml.",
-  "downloads30d": 477,
+  "downloads30d": 506,
   "errors": [
-    "github: pkarw/visits-example returns 404 (2026-12-14)"
+    "github: pkarw/visits-example returns 404 (2026-12-21)"
   ]
 }

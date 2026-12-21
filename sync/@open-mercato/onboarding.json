@@ -1,6 +1,6 @@
 {
   "locator": "npm:@open-mercato/onboarding",
-  "checkedAt": "2026-12-14T20:50:37Z",
+  "checkedAt": "2026-12-21T04:22:11Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@open-mercato/onboarding",
@@ -39,9 +39,9 @@
     "repo": "open-mercato/open-mercato",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-14T20:49:51Z",
+    "pushedAt": "2026-12-21T04:18:22Z",
     "defaultBranch": "main",
-    "stars": 2023,
+    "stars": 2044,
     "license": "MIT",
     "topics": [
       "crm",
@@ -58,6 +58,10 @@
     ],
     "ownerType": "Organization",
     "tags": [
+      {
+        "name": "green/2026-12-14",
+        "sha": "1ef0f616f4865974681e6e283ac1a73af2fb8e1a"
+      },
       {
         "name": "v0.10.1",
         "sha": "cafc9dec247e197830224e4ee8fd025a2c9171c7"
@@ -237,6 +241,6 @@
   "advisories": [],
   "type": "official",
   "typeReason": "Scope @open-mercato.",
-  "downloads30d": 104638,
+  "downloads30d": 124284,
   "errors": []
 }

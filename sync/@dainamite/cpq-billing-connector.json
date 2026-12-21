@@ -1,6 +1,6 @@
 {
   "locator": "npm:@dainamite/cpq-billing-connector",
-  "checkedAt": "2026-12-15T18:27:06Z",
+  "checkedAt": "2026-12-21T04:22:11Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@dainamite/cpq-billing-connector",
@@ -49,7 +49,7 @@
     "repo": "dainamite-technologies/dainamite-core",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-15T13:44:15Z",
+    "pushedAt": "2026-12-18T08:27:36Z",
     "defaultBranch": "main",
     "stars": 2,
     "license": "MIT",
@@ -65,6 +65,10 @@
         "sha": "db77560860464b39157281f9a8e8999cee1b550a"
       },
       {
+        "name": "@dainamite/cpq@1.11.0",
+        "sha": "8f902c34c9ad76e8ab6b541188499078b01e27f4"
+      },
+      {
         "name": "@dainamite/cpq@1.10.2",
         "sha": "314e9b24cd0e7986663e9810b0a2de9434befa0f"
       },
@@ -75,6 +79,10 @@
       {
         "name": "@dainamite/cpq@1.10.0",
         "sha": "db77560860464b39157281f9a8e8999cee1b550a"
+      },
+      {
+        "name": "@dainamite/billing@2.5.0",
+        "sha": "8f902c34c9ad76e8ab6b541188499078b01e27f4"
       },
       {
         "name": "@dainamite/billing@2.4.2",
@@ -247,14 +255,6 @@
       {
         "name": "@dainamite/billing@0.22.0",
         "sha": "6f853a2ba2856c927bb033f6543937c969ead53d"
-      },
-      {
-        "name": "@dainamite/billing@0.21.0",
-        "sha": "cb88335321e434b7c2ad46a71bfa7a0d9411c365"
-      },
-      {
-        "name": "@dainamite/cpq-billing-connector@3.0.0",
-        "sha": "b4c7efa99684380c08d5e8ec913d751a08b1639d"
       }
     ]
   },
@@ -267,6 +267,6 @@
   "advisories": [],
   "type": "3rd-party",
   "typeReason": "Owner dainamite-technologies is not a public member of open-mercato and not in policy/community.yml.",
-  "downloads30d": 2756,
+  "downloads30d": 2540,
   "errors": []
 }

@@ -1,6 +1,6 @@
 {
   "locator": "npm:@open-mercato/gateway-przelewy24",
-  "checkedAt": "2026-12-14T20:50:37Z",
+  "checkedAt": "2026-12-21T04:22:11Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@open-mercato/gateway-przelewy24",
@@ -42,6 +42,6 @@
   "advisories": [],
   "type": "official",
   "typeReason": "Scope @open-mercato.",
-  "downloads30d": 226,
+  "downloads30d": 274,
   "errors": []
 }
