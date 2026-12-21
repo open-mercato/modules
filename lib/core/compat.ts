@@ -30,6 +30,7 @@ import {
 import { resolveRef, type BuiltInRef } from './refs.ts'
 import { isStable, isVersion, satisfiesRange } from './semver.ts'
 import { PREVIEW_LINE, type ReceiptSource } from './source.ts'
+import { runPageUrl } from './run-paths.ts'
 import { clipText } from './text.ts'
 
 /** A note of `check_compat` within its 200 characters, cut at a word with an ellipsis (review of 24 Oct). */
@@ -64,6 +65,8 @@ export interface CompatContext {
   lines: readonly LineInfo[]
   /** Site root without a trailing slash, for receipt URLs (e.g. https://open-mercato.github.io/modules). */
   site: string
+  /** Origin of the catalog's pages when they are not under `site` (`pageSite` of modules.json): receipt URLs name it. */
+  pageSite?: string
   /** Core line of the built-in data; default: the latest line. */
   coreLine?: string
   now?: string
@@ -230,7 +233,7 @@ export function checkCompat(input: CheckCompatInput, ctx: CompatContext): CheckC
       recommendedVersion: recommended,
       installableFrom: e.version.installableFrom,
       agentPolicy: agentPolicy(e, lineKey, undefined, { now: ctx.now }),
-      receiptUrl: cell?.receipt ? `${ctx.site}/r/${cell.receipt}` : null,
+      receiptUrl: cell?.receipt ? runPageUrl(ctx.site, ctx.pageSite, `/r/${cell.receipt}`) : null,
       notes: packNotes(notes.map(note)),
     }
   })

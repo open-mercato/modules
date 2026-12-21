@@ -34,6 +34,7 @@ import type { IndexEntry } from '../schema/published/modules.ts'
 import type { Facts } from '../schema/data/index.ts'
 import type { EntryContext } from './types.ts'
 import { byteLength, licenseLabel, listMore } from './util.ts'
+import { runPageUrl } from '../core/run-paths.ts'
 
 export const CARD_MAX_BYTES = 20 * 1024
 const README_NOTICE =
@@ -152,7 +153,14 @@ function isolationWord(c: { status: string; step: string | null; at: string | nu
   return c.at ? `${word}, ${shortDate(c.at)}` : word
 }
 
-function compatSection(e: IndexEntry, lines: readonly LineInfo[], site: string, preview = false): string[] {
+function compatSection(
+  e: IndexEntry,
+  lines: readonly LineInfo[],
+  site: string,
+  preview = false,
+  pageSite?: string,
+): string[] {
+  const receiptUrl = (id: string): string => runPageUrl(site, pageSite, `/r/${id}`)
   // the main verdict is a new app (the classic preset), of the version it has on the line (`Module`, review of 24 Oct:
   // one version per line in every channel); the last column is the signal `in isolation`, with its version when it
   // tested another one (checkout 0.9.0 in an app from the empty preset of 0.8, where a new app has 0.8.0)
@@ -181,13 +189,14 @@ function compatSection(e: IndexEntry, lines: readonly LineInfo[], site: string, 
     const v = lineVersion(e, l.key)
     const isoV = iso?.moduleVersion && iso.moduleVersion !== v ? `${iso.moduleVersion} ` : ''
     out.push(
-      `| ${l.key} (${l.version}) | ${v ?? '-'} | ${word} | ${c?.since ?? '-'} | ${c?.receipt ? `${site}/r/${c.receipt}` : '-'} | ${iso ? `${isoV}${isolationWord(iso)}${iso.receipt ? ` ${site}/r/${iso.receipt}` : ''}` : '-'} |`,
+      `| ${l.key} (${l.version}) | ${v ?? '-'} | ${word} | ${c?.since ?? '-'} | ${c?.receipt ? receiptUrl(c.receipt) : '-'} | ${iso ? `${isoV}${isolationWord(iso)}${iso.receipt ? ` ${receiptUrl(iso.receipt)}` : ''}` : '-'} |`,
     )
     // the page's sentences: no receipt from a new app yet, or the signal in isolation where it says something else
     const t = !j.other && (c || status === 'untested') ? isolationLineText(e, l.key) : null
     if (t) isolation.push(c ? `${l.key}: ${t}` : t)
     const nb = e.compat.newerBreaks?.[l.key]
-    if (nb && c?.moduleVersion) pins.push(`${pinnedText(l.key, c.moduleVersion, nb)} Receipt: ${site}/r/${nb.receipt}.`)
+    if (nb && c?.moduleVersion)
+      pins.push(`${pinnedText(l.key, c.moduleVersion, nb)} Receipt: ${receiptUrl(nb.receipt)}.`)
     if (j.other && j.installs) {
       const k = `${j.installs}|${j.other.moduleVersion}|${j.other.status}|${j.other.step}|${j.other.at?.slice(0, 10)}`
       const g = others.get(k) ?? { keys: [], installs: j.installs, other: j.other }
@@ -200,7 +209,7 @@ function compatSection(e: IndexEntry, lines: readonly LineInfo[], site: string, 
       .filter((l) => g.keys.includes(l.key))
       .map((l) => e.compat.lines[l.key]?.receipt)
       .filter((r): r is string => !!r)
-      .map((r) => `${site}/r/${r}`)
+      .map((r) => receiptUrl(r))
     out.push(
       `${otherVersionText(g.keys, g.installs, g.other)}${urls.length ? ` Receipt${urls.length > 1 ? 's' : ''}: ${listAnd(urls)}.` : ''}`,
     )
@@ -309,6 +318,8 @@ export interface CardInput {
   ctx: EntryContext
   lines: readonly LineInfo[]
   site: string
+  /** Origin of the catalog's pages when they are not under `site` (EmitOptions.pageSite): receipt links name it. */
+  pageSite?: string
   dataVersion: string
   /** Install plan on the latest line (fresh app), or null. */
   plan: InstallPlan | null
@@ -380,6 +391,7 @@ export function moduleCard(i: CardInput): string {
       i.lines,
       i.site,
       !!i.preview || i.ctx.receipts.some((r) => r.harness.runner === 'preview-docker'),
+      i.pageSite,
     ),
     '',
     '## What it adds (read statically from the published code)',
