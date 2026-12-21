@@ -1,7 +1,7 @@
 {
   "locator": "npm:@dainamite/billing",
   "version": "2.5.0",
-  "computedAt": "2026-12-21T00:28:48Z",
+  "computedAt": "2026-12-21T03:07:26Z",
   "identity": {
     "type": "3rd-party",
     "typeReason": "Owner dainamite-technologies is not a public member of open-mercato and not in policy/community.yml.",
@@ -53,7 +53,7 @@
     "declaredVsObserved": {
       "status": "mismatch",
       "notes": [
-        "Built for 0.9; verified on 0.10, next."
+        "Built for 0.9, 0.10; verified on 0.10, next."
       ]
     }
   },
@@ -91,7 +91,7 @@
     {
       "id": "VER-1",
       "pass": true,
-      "detail": "Receipt on 0.10: verified (1.2.0)."
+      "detail": "Receipt on 0.10: verified (2.5.0)."
     },
     {
       "id": "VER-2",
@@ -125,7 +125,7 @@
           "text": "Third-party code runs with access to all tenants' data."
         }
       ],
-      "consentText": "Install @dainamite/billing@1.2.0"
+      "consentText": "Install @dainamite/billing@2.5.0"
     },
     "0.9": {
       "decision": "ask",
@@ -149,19 +149,19 @@
           "text": "Third-party code runs with access to all tenants' data."
         }
       ],
-      "consentText": "Install @dainamite/billing@1.2.0"
+      "consentText": "Install @dainamite/billing@2.5.0"
     }
   },
   "state": "active",
   "recommended": {
-    "0.10": "1.2.0",
+    "0.10": "2.5.0",
     "0.9": null,
-    "next": "1.2.0"
+    "next": "2.5.0"
   },
   "evaluated": {
-    "0.10": "1.2.0",
+    "0.10": "2.5.0",
     "0.9": "2.5.0",
-    "next": "1.2.0"
+    "next": "2.5.0"
   },
   "verdictPreset": "classic"
 }
