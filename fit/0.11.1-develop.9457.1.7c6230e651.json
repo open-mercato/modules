@@ -1,6 +1,6 @@
 {
   "om": "0.11.1-develop.9457.1.7c6230e651",
-  "computedAt": "2026-12-16T00:29:33.815Z",
+  "computedAt": "2026-12-21T18:21:25.508Z",
   "driftAgainst": "0.10.1",
   "cells": {
     "github:TeamEnxoo/enxoo-om-docgen@0.1.2": {
@@ -660,6 +660,41 @@
       },
       "hostDuplicates": []
     },
+    "npm:@dainamite/billing@2.6.0": {
+      "status": "drift",
+      "checked": 151,
+      "missing": [],
+      "drift": [
+        "@open-mercato/ai-assistant/modules/ai_assistant/lib/ai-agent-definition#AiAgentDefinition",
+        "@open-mercato/ai-assistant/modules/ai_assistant/lib/types#McpToolContext",
+        "@open-mercato/core/modules/auth/services/rbacService#RbacService",
+        "@open-mercato/shared/lib/commands#CommandBus",
+        "@open-mercato/shared/lib/commands#CommandRuntimeContext",
+        "@open-mercato/shared/lib/commands/types#CommandRuntimeContext",
+        "@open-mercato/shared/lib/crud/errors#CrudHttpError",
+        "@open-mercato/shared/lib/crud/mutation-guard-registry#bridgeLegacyGuard",
+        "@open-mercato/shared/lib/data/engine#DataEngine",
+        "@open-mercato/shared/lib/di/container#createRequestContainer",
+        "@open-mercato/shared/lib/email/send#SendEmailOptions",
+        "@open-mercato/shared/lib/encryption/indexDoc#decryptIndexDocForSearch",
+        "@open-mercato/shared/lib/logger#createLogger",
+        "@open-mercato/shared/lib/openapi/crud#defaultCreateResponseSchema",
+        "@open-mercato/shared/lib/openapi/crud#defaultOkResponseSchema",
+        "@open-mercato/shared/lib/query/types#QueryJoinEdge",
+        "@open-mercato/shared/modules/registry#ModuleCli",
+        "@open-mercato/shared/modules/registry#ModuleInfo",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig",
+        "@open-mercato/ui/backend/DataTable#DataTableProps",
+        "@open-mercato/ui/backend/injection/InjectionSpot#useInjectionWidgets",
+        "@open-mercato/ui/backend/injection/useGuardedMutation#useGuardedMutation"
+      ],
+      "declared": {
+        "range": ">=0.9.0 <0.11.0",
+        "kind": "bounded",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "npm:@dainamite/cpq-billing-connector@0.1.1": {
       "status": "drift",
       "checked": 6,
@@ -1059,6 +1094,31 @@
       },
       "hostDuplicates": []
     },
+    "npm:@dainamite/cpq-billing-connector@6.4.2": {
+      "status": "drift",
+      "checked": 53,
+      "missing": [],
+      "drift": [
+        "@open-mercato/ai-assistant/modules/ai_assistant/lib/ai-agent-definition#AiAgentDefinition",
+        "@open-mercato/core/modules/directory/utils/organizationScope#resolveFeatureCheckContext",
+        "@open-mercato/shared/lib/commands#CommandBus",
+        "@open-mercato/shared/lib/commands#CommandRuntimeContext",
+        "@open-mercato/shared/lib/commands/command-bus#CommandBus",
+        "@open-mercato/shared/lib/crud/mutation-guard-registry#MutationGuard",
+        "@open-mercato/shared/lib/crud/route-mutation-guard#runRouteMutationGuards",
+        "@open-mercato/shared/lib/di/container#createRequestContainer",
+        "@open-mercato/shared/modules/registry#ModuleCli",
+        "@open-mercato/shared/modules/registry#ModuleInfo",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig",
+        "@open-mercato/ui/backend/injection/useGuardedMutation#useGuardedMutation"
+      ],
+      "declared": {
+        "range": ">=0.9.0 <0.11.0",
+        "kind": "bounded",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "npm:@dainamite/cpq@0.3.0": {
       "status": "drift",
       "checked": 58,
@@ -1430,6 +1490,45 @@
       "hostDuplicates": []
     },
     "npm:@dainamite/cpq@1.11.0": {
+      "status": "drift",
+      "checked": 140,
+      "missing": [],
+      "drift": [
+        "@open-mercato/ai-assistant/modules/ai_assistant/lib/ai-agent-definition#AiAgentDefinition",
+        "@open-mercato/ai-assistant/modules/ai_assistant/lib/types#McpToolContext",
+        "@open-mercato/core/modules/auth/data/entities#User",
+        "@open-mercato/core/modules/auth/services/rbacService#RbacService",
+        "@open-mercato/core/modules/customers/data/entities#CustomerEntity",
+        "@open-mercato/core/modules/directory/utils/organizationScope#resolveFeatureCheckContext",
+        "@open-mercato/core/modules/sales/data/entities#SalesOrder",
+        "@open-mercato/core/modules/sales/data/entities#SalesOrderLine",
+        "@open-mercato/core/modules/sales/data/entities#SalesQuote",
+        "@open-mercato/core/modules/sales/data/entities#SalesQuoteLine",
+        "@open-mercato/core/modules/sales/services/salesDocumentNumberGenerator#SalesDocumentNumberGenerator",
+        "@open-mercato/shared/lib/commands#CommandBus",
+        "@open-mercato/shared/lib/commands#CommandRuntimeContext",
+        "@open-mercato/shared/lib/commands/command-interceptor#CommandInterceptor",
+        "@open-mercato/shared/lib/commands/command-interceptor#CommandInterceptorBeforeResult",
+        "@open-mercato/shared/lib/crud/route-mutation-guard#runRouteMutationGuards",
+        "@open-mercato/shared/lib/di/container#createRequestContainer",
+        "@open-mercato/shared/lib/encryption/tenantDataEncryptionService#TenantDataEncryptionService",
+        "@open-mercato/shared/modules/registry#Module",
+        "@open-mercato/shared/modules/registry#ModuleCli",
+        "@open-mercato/shared/modules/registry#ModuleInfo",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig",
+        "@open-mercato/ui/backend/DataTable#DataTableProps",
+        "@open-mercato/ui/backend/RowActions#RowActionItem",
+        "@open-mercato/ui/backend/injection/InjectionSpot#useInjectionWidgets",
+        "@open-mercato/ui/backend/inputs#TagsInput"
+      ],
+      "declared": {
+        "range": ">=0.9.0 <0.11.0",
+        "kind": "bounded",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@dainamite/cpq@1.11.1": {
       "status": "drift",
       "checked": 140,
       "missing": [],

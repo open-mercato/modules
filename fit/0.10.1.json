@@ -1,6 +1,6 @@
 {
   "om": "0.10.1",
-  "computedAt": "2026-12-16T00:29:33.815Z",
+  "computedAt": "2026-12-21T18:21:25.508Z",
   "driftAgainst": "0.10.1",
   "cells": {
     "github:TeamEnxoo/enxoo-om-docgen@0.1.2": {
@@ -267,6 +267,18 @@
       },
       "hostDuplicates": []
     },
+    "npm:@dainamite/billing@2.6.0": {
+      "status": "ok",
+      "checked": 151,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": ">=0.9.0 <0.11.0",
+        "kind": "bounded",
+        "satisfied": true
+      },
+      "hostDuplicates": []
+    },
     "npm:@dainamite/cpq-billing-connector@0.1.1": {
       "status": "ok",
       "checked": 6,
@@ -483,6 +495,18 @@
       },
       "hostDuplicates": []
     },
+    "npm:@dainamite/cpq-billing-connector@6.4.2": {
+      "status": "ok",
+      "checked": 53,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": ">=0.9.0 <0.11.0",
+        "kind": "bounded",
+        "satisfied": true
+      },
+      "hostDuplicates": []
+    },
     "npm:@dainamite/cpq@0.3.0": {
       "status": "ok",
       "checked": 58,
@@ -616,6 +640,18 @@
       "hostDuplicates": []
     },
     "npm:@dainamite/cpq@1.11.0": {
+      "status": "ok",
+      "checked": 140,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": ">=0.9.0 <0.11.0",
+        "kind": "bounded",
+        "satisfied": true
+      },
+      "hostDuplicates": []
+    },
+    "npm:@dainamite/cpq@1.11.1": {
       "status": "ok",
       "checked": 140,
       "missing": [],
