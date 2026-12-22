@@ -18,6 +18,7 @@ import { emptyPresetVersion, INSTALLABLE_META_KEY, otherVersionCells } from './p
 import { anatomySignal, unionGlyph } from './signals.ts'
 import { serviceSdks } from './sdks.ts'
 import type { Rule } from './tier.ts'
+import { runPageUrl } from './run-paths.ts'
 import { ALIASES_META_KEY } from './search.ts'
 
 const uniq = <T>(xs: readonly T[]) => [...new Set(xs)]
@@ -282,6 +283,11 @@ export interface EntryInput extends HealthInput {
   stats?: Stats | null
   /** Site root plus base path, no trailing slash (e.g. https://open-mercato.github.io/modules). */
   site: string
+  /**
+   * Origin of the catalog's pages when they are not under `site` (EmitOptions.pageSite): `links.page` names the page
+   * there, the files stay under `site`.
+   */
+  pageSite?: string
   /** Sigil from lib/sigil (WP11); default: union glyph of the facts and an FNV phase. */
   sigil?: IndexEntry['sigil']
   /**
@@ -442,7 +448,8 @@ function indexEntryOf(i: EntryInput, ev: Evaluation): IndexEntry {
     if (!requires.some((x) => x.resolvesTo === r.resolvesTo)) requires.push(r)
   const stat = i.stats?.entries[i.locator]
   const repo = d.github ?? (d.repo ? (d.repo.split('#')[0] ?? null) : (i.sync?.github?.repo ?? null))
-  const page = `${i.site}/m/${path}`
+  const file = `${i.site}/m/${path}`
+  const page = runPageUrl(i.site, i.pageSite, `/m/${path}`)
   const meta: Record<string, unknown> = {}
   if (d.aliases && d.aliases.length > 0) meta[ALIASES_META_KEY] = d.aliases
   if (npm) meta[INSTALLABLE_META_KEY] = ev.installableVersions
@@ -505,9 +512,9 @@ function indexEntryOf(i: EntryInput, ev: Evaluation): IndexEntry {
     },
     links: {
       page,
-      md: `${page}.md`,
-      json: `${page}.json`,
-      facts: facts ? `${page}/v/${facts.package.version}/facts.json` : null,
+      md: `${file}.md`,
+      json: `${file}.json`,
+      facts: facts ? `${file}/v/${facts.package.version}/facts.json` : null,
       npm: npm ? `https://www.npmjs.com/package/${npm}` : null,
       repo: repo ? `https://github.com/${repo}` : null,
       docs: d.links.docs ?? null,

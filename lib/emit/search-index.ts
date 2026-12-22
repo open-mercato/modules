@@ -16,6 +16,8 @@ export function buildPublishedSearchIndex(
   generatedAt: string,
   site: string,
   receiptSource?: ReceiptSource | null,
+  /** Origin of the catalog's pages when they are not under `site` (EmitOptions.pageSite). */
+  pageSite?: string,
 ): SearchIndexData {
   return buildSearchIndex({
     entries,
@@ -24,6 +26,7 @@ export function buildPublishedSearchIndex(
     dataVersion,
     generatedAt,
     site,
+    ...(pageSite ? { pageSite } : {}),
     ...(receiptSource !== undefined ? { receiptSource } : {}),
   })
 }

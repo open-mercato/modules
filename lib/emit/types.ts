@@ -150,6 +150,12 @@ export interface EmitOptions {
    * the `url` of each skill, which on `site` (www, still Webflow) answers 404 until the switch.
    */
   servingSite?: string
+  /**
+   * Origin of the catalog's pages when they are at the root of www and not under `site` (PAGE_BASE, decision of 10 Dec
+   * 2026: `https://www.openmercato.com`, with `site` `https://www.openmercato.com/run`). Page URLs of the published
+   * files (a module's page, a receipt, a built-in module, the home page) name the page there; files stay under `site`.
+   */
+  pageSite?: string
 }
 
 /** Per-entry state the emitter keeps next to the IndexEntry. */

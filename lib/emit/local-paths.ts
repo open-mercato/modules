@@ -5,6 +5,7 @@
 // is the check behind it: the build fails when any published file still contains one.
 
 import type { Facts, Receipt } from '../schema/data/index.ts'
+import { runPageUrl } from '../core/run-paths.ts'
 
 /**
  * What no published file may contain: a `file:` URL or a macOS home folder. Linux `/home/` is left to the README
@@ -53,10 +54,11 @@ function publicStep(s: Step): Step {
 
 /**
  * The published copy of a receipt. A run URL that is not `https:` (a preview run's local log folder) becomes the
- * receipt's own page, which says where the run happened; `harness.runner` keeps saying `preview-docker`. The steps'
- * log text loses its local paths (`stripLogLocalPaths`). A receipt with nothing to clean is returned as it is.
+ * receipt's own page (under `pageSite` when the pages are not under `site`), which says where the run happened;
+ * `harness.runner` keeps saying `preview-docker`. The steps' log text loses its local paths (`stripLogLocalPaths`).
+ * A receipt with nothing to clean is returned as it is.
  */
-export function publicReceipt(r: Receipt, site: string): Receipt {
+export function publicReceipt(r: Receipt, site: string, pageSite?: string): Receipt {
   const steps = r.steps.map(publicStep)
   const stepsChanged = steps.some((s, i) => s !== r.steps[i])
   const localRun = !/^https:\/\//i.test(r.run.url)
@@ -64,7 +66,7 @@ export function publicReceipt(r: Receipt, site: string): Receipt {
   return {
     ...r,
     steps: stepsChanged ? steps : r.steps,
-    run: localRun ? { ...r.run, url: `${site.replace(/\/+$/, '')}/r/${r.id}` } : r.run,
+    run: localRun ? { ...r.run, url: runPageUrl(site.replace(/\/+$/, ''), pageSite, `/r/${r.id}`) } : r.run,
   }
 }
 

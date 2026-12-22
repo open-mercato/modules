@@ -333,6 +333,9 @@ export const ModulesIndex = z.object({
   generatedAt: IsoDateTime,
   dataVersion: z.string(),
   site: z.string().url(),
+  // the origin of the pages when they are not under `site` (decision of 10 Dec 2026, additive): a page's address is
+  // its path at the root of www there (`/m/<x>`; the catalog's about page is `/modules/about`), files stay under `site`
+  pageSite: z.string().url().optional(),
   // nightly = run.at of the last successful collect; npm = last watch (generatedAt changes on every build);
   // source = runner of the newest receipt (review r6, additive): 'ci' (nightly CI) or 'preview' (a preview run in
   // Docker on the maintainer's machine before the first CI night, so `nightly` is that run's time); null without receipts

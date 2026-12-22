@@ -140,6 +140,7 @@ export function buildEntryContexts(data: EmitData, opts: EmitOptions, warn: (m: 
       presets: data.presets,
       stats: data.stats,
       site: opts.site,
+      ...(opts.pageSite ? { pageSite: opts.pageSite } : {}),
       sigil,
       catalog,
       routesOf: (v) => allFacts.get(v)?.modules.flatMap((m) => m.http.routes),
@@ -248,6 +249,7 @@ export function buildModulesIndex(
     $schema: schemaUrl('modules'),
     schemaVersion: 1,
     site: opts.site,
+    ...(opts.pageSite ? { pageSite: opts.pageSite } : {}),
     dataAsOf: {
       nightly: maxIso(allReceipts.map((r) => r.run.at)),
       npm: data.lines?.resolvedAt ?? null,

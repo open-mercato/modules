@@ -26,6 +26,7 @@ import {
   unpinnedGit,
   unpinnedInstallText,
 } from './policy.ts'
+import { runPageUrl } from './run-paths.ts'
 import type { ReceiptSource } from './source.ts'
 
 /** Searchable fields and their weights (spec 8.2). */
@@ -245,6 +246,8 @@ export interface SearchIndexData {
   generatedAt: string
   /** Site root without a trailing slash; card URLs are built from it. */
   site: string
+  /** Origin of the catalog's pages when they are not under `site` (EmitOptions.pageSite); page URLs use it. */
+  pageSite?: string
   lines: LineInfo[]
   index: AsPlainObject
   modules: Record<string, ModuleMeta>
@@ -416,6 +419,8 @@ export interface BuildSearchIndexInput {
   dataVersion: string
   generatedAt: string
   site: string
+  /** Origin of the catalog's pages when they are not under `site`. */
+  pageSite?: string
   /** `dataAsOf.source` of modules.json (review r6). */
   receiptSource?: ReceiptSource | null
 }
@@ -442,6 +447,7 @@ export function buildSearchIndex(i: BuildSearchIndexInput): SearchIndexData {
     dataVersion: i.dataVersion,
     generatedAt: i.generatedAt,
     site: i.site.replace(/\/+$/, ''),
+    ...(i.pageSite ? { pageSite: i.pageSite.replace(/\/+$/, '') } : {}),
     lines: i.lines.map((l) => ({ key: l.key, version: l.version, source: l.source })),
     index: ms.toJSON(),
     modules,
@@ -456,7 +462,9 @@ export function loadSearchIndex(data: SearchIndexData): Searcher {
   return { ms: MiniSearch.loadJS<Doc>(index, SEARCH_OPTIONS), data: rest }
 }
 
-const absolute = (site: string, page: string) => (/^https?:\/\//.test(page) ? page : `${site}${page}`)
+/** The absolute address of a page: as it is when absolute, else at its address under the index's page site. */
+const absolute = (data: Pick<SearchIndexData, 'site' | 'pageSite'>, page: string) =>
+  /^https?:\/\//.test(page) ? page : runPageUrl(data.site, data.pageSite, page)
 
 /** Chips for the fields a result matched on (spec 8.2): name, summary, provider, event, entity, permission, env. */
 export function matchedOn(
@@ -757,7 +765,7 @@ function search(searcher: Searcher, rawInput: SearchModulesInput, maxLimit: numb
     installableFrom: m.version.installableFrom,
     ...installFields(m, line, latest, data.modules),
     matchedOn: chips,
-    card: absolute(data.site, m.page),
+    card: absolute(data, m.page),
   })
   const builtInCard = (b: BuiltInMeta, chips: string[]): BuiltInCard => ({
     id: b.id,
@@ -770,7 +778,7 @@ function search(searcher: Searcher, rawInput: SearchModulesInput, maxLimit: numb
     install: b.enableChain
       ? builtInChainCommand(b, line, line && b.inPresets?.includes(line) ? 'empty' : 'classic')
       : b.install || builtInEnableCommand(b.id),
-    page: absolute(data.site, b.page),
+    page: absolute(data, b.page),
     matchedOn: chips,
     presetNote: builtInPresetNote(b, line),
   })

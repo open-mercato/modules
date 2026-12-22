@@ -16,6 +16,7 @@ import type {
 import { templatePagePath, type TemplateDescriptor } from '../schema/template.ts'
 import { basePrefix } from './screenshots.ts'
 import type { EmitData, LoadedTemplate } from './types.ts'
+import { runPageUrl } from '../core/run-paths.ts'
 
 export { builtOn }
 
@@ -204,7 +205,7 @@ function screenshots(
 
 export function buildTemplates(
   data: EmitData,
-  opts: { site: string; base: string; now: string },
+  opts: { site: string; base: string; now: string; pageSite?: string },
   links: TemplateLinks,
   warn: (m: string) => void,
 ): TemplateEmit {
@@ -254,7 +255,7 @@ export function buildTemplates(
       source: { ...source, facts: facts ? detailFacts(d, facts, latest, links) : null },
       verified: null,
     }
-    details.push({ path: t.path, json, md: templateCard(json, opts.site) })
+    details.push({ path: t.path, json, md: templateCard(json, opts.site, opts.pageSite) })
   }
   const count = (s: string) => templates.filter((x) => x.status === s).length
   return {
@@ -273,7 +274,7 @@ export function buildTemplates(
 const plural = (n: number, one: string, many = `${one}s`): string => `${n} ${n === 1 ? one : many}`
 
 /** The Markdown twin of `/t/<owner>/<repo>.json` for agents. Only validated fields and computed facts. */
-export function templateCard(t: TemplateDetail, site: string): string {
+export function templateCard(t: TemplateDetail, site: string, pageSite?: string): string {
   const e = t.entry
   const f = t.source.facts
   const out: string[] = [`# ${e.github}`, '', e.summary, '']
@@ -339,7 +340,7 @@ export function templateCard(t: TemplateDetail, site: string): string {
     for (const m of inv.entries) {
       const from = m.package ?? m.from
       const when = m.when ? ` when \`${m.when}\`` : ''
-      const page = m.page ? ` (${site}${m.page})` : ''
+      const page = m.page ? ` (${runPageUrl(site, pageSite, m.page)})` : ''
       out.push(`- \`${m.id}\` from \`${from}\`${when}${page}`)
     }
     if (inv.unparsed.length > 0) {

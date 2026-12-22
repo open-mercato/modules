@@ -10,6 +10,9 @@ const STACK_EXCERPT =
   '03:23:38.310 ERROR [shared:bootstrap] Failed to load the app-level DI module filePath=/home/om-cell/app/src/di.ts\n' +
   '    file:///home/om-cell/app/node_modules/@open-mercato/core/dist/bootstrap.js:4'
 
+/** The origin of the pages at the root of www (EmitOptions.pageSite); the files stay under its /run. */
+const WWW = 'https://www.openmercato.com'
+
 const withStack = (r: Receipt): Receipt =>
   r.steps.length === 0 ? r : { ...r, steps: [{ ...r.steps[0]!, excerpt: STACK_EXCERPT }, ...r.steps.slice(1)] }
 
@@ -37,11 +40,39 @@ describe('receipt step logs without local paths', () => {
     expect(publicReceipt(clean, SITE)).toBe(clean)
   })
 
-  test('no emitted file quotes a step log with file://', () => {
+  test('with pageSite a preview run links its receipt at the root of www and its steps are still cleaned', () => {
+    const r = fixtureData({ skills: skillsDir() }).baseline[0]!
+    const local = withStack({ ...r, run: { ...r.run, url: 'file:///Users/me/.om/runs/1/' } })
+    expect(local.steps.length).toBeGreaterThan(0)
+    const pub = publicReceipt(local, `${WWW}/run/`, WWW)
+    expect(pub.run).toEqual({ ...local.run, url: `${WWW}/r/${r.id}` })
+    expect(pub.steps[0]!.excerpt).toBe(stripLogLocalPaths(STACK_EXCERPT))
+    expect(pub.steps.slice(1)).toEqual(local.steps.slice(1))
+    expect(JSON.stringify(pub)).not.toMatch(LOCAL_PATH_RE)
+    // without pageSite the receipt's page stays under the site, with the same steps
+    const under = publicReceipt(local, `${WWW}/run/`)
+    expect(under.run.url).toBe(`${WWW}/run/r/${r.id}`)
+    expect(under.steps).toEqual(pub.steps)
+  })
+
+  test('with pageSite a CI run keeps its link, and a receipt with nothing to clean is published as it is', () => {
+    const r = fixtureData({ skills: skillsDir() }).baseline[0]!
+    const ci = withStack({ ...r, run: { ...r.run, url: 'https://github.com/open-mercato/modules/actions/runs/1' } })
+    const pub = publicReceipt(ci, `${WWW}/run`, WWW)
+    expect(pub.run).toBe(ci.run)
+    expect(pub.steps[0]!.excerpt).not.toMatch(LOCAL_PATH_RE)
+    const clean = { ...ci, steps: ci.steps.map((s) => ({ ...s, excerpt: null })) }
+    expect(publicReceipt(clean, `${WWW}/run`, WWW)).toBe(clean)
+  })
+
+  test.each([
+    ['the pages under the site', OPTS],
+    ['the pages at the root of www', { ...OPTS, site: `${WWW}/run`, base: '/run', home: '/modules', pageSite: WWW }],
+  ])('no emitted file quotes a step log with file://, %s', (_name, opts) => {
     const data = fixtureData({ skills: skillsDir() })
     data.baseline = data.baseline.map(withStack)
     for (const [k, list] of data.receipts) data.receipts.set(k, list.map(withStack))
-    const out = buildEmit(data, OPTS)
+    const out = buildEmit(data, opts)
     const texts = [...out.public, ...out.site].map(
       ([path, v]) => [path, typeof v === 'string' ? v : Buffer.from(v).toString('utf8')] as [string, string],
     )

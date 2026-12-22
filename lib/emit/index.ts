@@ -42,6 +42,7 @@ import { buildPublishedSearchIndex } from './search-index.ts'
 import { compileRunAssets, EMPTY_PAGE_INPUTS } from './run-assets.ts'
 import type { SiteMeta } from './site-data.ts'
 import { TemplateDetail, TemplatesIndex } from '../schema/published/templates.ts'
+import { runPageUrl } from '../core/run-paths.ts'
 import { buildTemplates } from './templates.ts'
 import type { EmitData, EmitOptions, FileMap } from './types.ts'
 import { byteLength, lineList, toJson, toPrettyJson } from './util.ts'
@@ -89,8 +90,8 @@ function plansFor(
  * What the emitter publishes from the data: receipts and facts without paths into someone's machine (round 5): a
  * preview run's local log folder becomes the receipt's page, a local link in a README keeps its text.
  */
-function publicData(data: EmitData, site: string): EmitData {
-  const receipt = (r: ReceiptT): ReceiptT => publicReceipt(r, site)
+function publicData(data: EmitData, site: string, pageSite?: string): EmitData {
+  const receipt = (r: ReceiptT): ReceiptT => publicReceipt(r, site, pageSite)
   return {
     ...data,
     baseline: data.baseline.map(receipt),
@@ -121,7 +122,7 @@ function withPeerLibraries(data: EmitData): EmitData {
 }
 
 export function buildEmit(input: EmitData, opts: EmitOptions): EmitResult {
-  const pub0 = withPeerLibraries(publicData(input, opts.site))
+  const pub0 = withPeerLibraries(publicData(input, opts.site, opts.pageSite))
   // day 0 (review r9): before the first night writes data/presets.json, a new app still ships events and search
   const data: EmitData = pub0.lines
     ? { ...pub0, presets: presetsOrFallback(pub0.presets, lineList(pub0.lines), pub0.lines.resolvedAt) }
@@ -169,8 +170,13 @@ export function buildEmit(input: EmitData, opts: EmitOptions): EmitResult {
   const recent = recentChanges(withCurrentLevels(data.changes, entries), opts.now)
   if (recent.truncated) warn('changes.json: trimmed to the 60 KB budget')
   put('changes.json', ChangesFile, recent.changes)
-  // the home page: `<site>/`, or `<site>/modules` with a home path (lib/core/site-host.ts)
-  const homePage = opts.home && opts.home !== '/' ? `${opts.site}${opts.home}` : `${opts.site}/`
+  // the home page: `<site>/`, or `<site>/modules` with a home path (lib/core/site-host.ts); `<pageSite>/modules` when
+  // the pages are at the root of www (lib/core/run-paths.ts)
+  const homePage = opts.pageSite
+    ? runPageUrl(opts.site, opts.pageSite, '/')
+    : opts.home && opts.home !== '/'
+      ? `${opts.site}${opts.home}`
+      : `${opts.site}/`
   pub.set(
     'feed.xml',
     buildFeed(recent.changes, entries, opts.site, opts.now, index.dataAsOf.source === 'preview', homePage),
@@ -223,6 +229,7 @@ export function buildEmit(input: EmitData, opts: EmitOptions): EmitResult {
       ctx: c,
       lines,
       site: opts.site,
+      ...(opts.pageSite ? { pageSite: opts.pageSite } : {}),
       dataVersion: index.dataVersion,
       plan: latest ? (plans[e.locator]?.[latest.key] ?? null) : null,
       // every card of a preview build carries the preview line (review r10), not only those with receipts of their own
@@ -282,6 +289,7 @@ export function buildEmit(input: EmitData, opts: EmitOptions): EmitResult {
         opts.now,
         opts.site,
         index.dataAsOf.source ?? null,
+        opts.pageSite,
       ),
     ),
   )
