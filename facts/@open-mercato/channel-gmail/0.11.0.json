@@ -1,0 +1,373 @@
+{
+  "factsVersion": 1,
+  "extractor": {
+    "engine": "@open-mercato/cli@0.9.0 extractModuleFacts",
+    "factsContractVersion": 2,
+    "catalog": "om-modules rentgen 5",
+    "durationMs": 47
+  },
+  "package": {
+    "locator": "npm:@open-mercato/channel-gmail",
+    "name": "@open-mercato/channel-gmail",
+    "version": "0.11.0",
+    "integrity": "sha512-3qGU2S/tvsHh3JWVdJbHGBmUiauHMBS1aD3QIPkRbbq2G1viD6QFBSVidq05ybHMm5Roi4PrLE0fveG03ef28g==",
+    "source": "npm-tarball",
+    "gitRef": null
+  },
+  "gate": {
+    "installable": true,
+    "needsModuleFlag": false,
+    "reason": null,
+    "modules": [
+      {
+        "id": "channel_gmail",
+        "src": true,
+        "dist": true
+      }
+    ]
+  },
+  "kind": "module",
+  "license": {
+    "value": "MIT",
+    "kind": "osi",
+    "mismatch": false,
+    "sources": {
+      "packageJson": "MIT",
+      "licenseFile": null,
+      "moduleInfo": null,
+      "integrationTs": "MIT"
+    }
+  },
+  "omPeers": {
+    "@open-mercato/ai-assistant": "0.11.0",
+    "@open-mercato/shared": "0.11.0"
+  },
+  "dependencies": {
+    "@open-mercato/core": "0.11.0",
+    "@open-mercato/ui": "0.11.0",
+    "@types/mailparser": "^3.4.5",
+    "mailparser": "^3.9.17"
+  },
+  "agentsMd": true,
+  "readmeExcerpt": null,
+  "modules": [
+    {
+      "id": "channel_gmail",
+      "title": "Gmail Email Channel",
+      "description": "Connect per-user Gmail accounts via OAuth2. Outbound via gmail.users.messages.send; inbound via History API polling. Pairs with the Communications Hub.",
+      "requires": [
+        {
+          "raw": "communication_channels",
+          "resolvesTo": "core:communication_channels"
+        },
+        {
+          "raw": "integrations",
+          "resolvesTo": "core:integrations"
+        }
+      ],
+      "ejectable": null,
+      "data": {
+        "entities": [],
+        "migrations": {
+          "count": 0,
+          "first": null,
+          "last": null
+        },
+        "customEntities": 0
+      },
+      "http": {
+        "routes": [],
+        "legacyRouteFiles": 0,
+        "authResolved": 1
+      },
+      "security": {
+        "aclFeatures": [
+          "channel_gmail.view",
+          "channel_gmail.configure"
+        ],
+        "setupDefaultRoleFeatures": true
+      },
+      "events": {
+        "emits": [],
+        "subscribes": []
+      },
+      "ui": {
+        "backendPages": [],
+        "frontendPages": [],
+        "widgets": 1,
+        "extensionHosts": 0
+      },
+      "background": {
+        "workers": [],
+        "cli": []
+      },
+      "ai": {
+        "tools": [],
+        "agents": []
+      },
+      "config": {
+        "credentials": [
+          {
+            "key": "clientId",
+            "type": "text",
+            "required": true
+          },
+          {
+            "key": "clientSecret",
+            "type": "secret",
+            "required": true
+          },
+          {
+            "key": "scopes",
+            "type": "text",
+            "required": false
+          }
+        ],
+        "env": [
+          {
+            "name": "OM_CHANNEL_GMAIL_REQUEST_TIMEOUT_MS",
+            "src": {
+              "file": "src/modules/channel_gmail/lib/gmail-client.ts",
+              "line": 222
+            }
+          }
+        ]
+      },
+      "network": {
+        "hosts": [
+          {
+            "host": "accounts.google.com",
+            "src": {
+              "file": "src/modules/channel_gmail/lib/oauth.ts",
+              "line": 65
+            },
+            "confidence": "high"
+          },
+          {
+            "host": "gmail.googleapis.com",
+            "src": {
+              "file": "src/modules/channel_gmail/lib/gmail-client.ts",
+              "line": 21
+            },
+            "confidence": "high"
+          },
+          {
+            "host": "oauth2.googleapis.com",
+            "src": {
+              "file": "src/modules/channel_gmail/lib/oauth.ts",
+              "line": 22
+            },
+            "confidence": "low"
+          },
+          {
+            "host": "www.googleapis.com",
+            "src": {
+              "file": "src/modules/channel_gmail/lib/oauth.ts",
+              "line": 105
+            },
+            "confidence": "high"
+          }
+        ],
+        "undeclared": []
+      },
+      "extends": [
+        {
+          "kind": "specialized-registry",
+          "target": "integration:channel_gmail"
+        },
+        {
+          "kind": "widget",
+          "target": "profile:communication-channels:connect"
+        }
+      ],
+      "omImports": {
+        "@open-mercato/core": {
+          "modules/communication_channels/components/OAuthProviderSetupHint": [
+            "OAuthProviderSetupHint"
+          ],
+          "modules/communication_channels/lib/adapter": [
+            "ApplyInboundSourcesChangeInput",
+            "ApplyPushNotificationInput",
+            "BuildOAuthAuthorizeUrlInput",
+            "BuildOAuthAuthorizeUrlResult",
+            "ChannelAdapter",
+            "ChannelCapabilities",
+            "ChannelNativeContent",
+            "ContactHint",
+            "ConvertOutboundInput",
+            "DeleteChannelMessageInput",
+            "ExchangeOAuthCodeInput",
+            "ExchangeOAuthCodeResult",
+            "FetchHistoryInput",
+            "GetMessageStatusInput",
+            "HistoryPage",
+            "ImportHistoryInput",
+            "ImportHistoryPage",
+            "InboundMessage",
+            "InboundSourceIssue",
+            "InboundSourceOption",
+            "ListInboundSourcesInput",
+            "MessageStatus",
+            "NormalizedInboundMessage",
+            "PushRegistration",
+            "RefreshCredentialsInput",
+            "RefreshedCredentials",
+            "RegisterPushInput",
+            "ResolveContactInput",
+            "SendMessageInput",
+            "SendMessageResult",
+            "UnregisterPushInput",
+            "VerifyWebhookInput"
+          ],
+          "modules/communication_channels/lib/adapter-compat": [
+            "validateAdapterCapabilities"
+          ],
+          "modules/communication_channels/lib/adapter-registry-singleton": [
+            "hasChannelAdapter",
+            "registerChannelAdapter"
+          ],
+          "modules/communication_channels/lib/email-capabilities": [
+            "baseEmailCapabilities"
+          ],
+          "modules/communication_channels/lib/email-contact": [
+            "emailResolveContact"
+          ],
+          "modules/communication_channels/lib/email-mime": [
+            "ParsedMail",
+            "composeEmailMessage",
+            "decodeCursor",
+            "encodeCursor",
+            "escapeQuotes",
+            "generateMessageId",
+            "htmlToText",
+            "normalizeMimeInbound",
+            "referencesFromMeta",
+            "sanitizeHeaderValue",
+            "stringOrUndefined",
+            "stripBrackets",
+            "toAddressList"
+          ],
+          "modules/communication_channels/lib/import-history-limits": [
+            "IMPORT_HISTORY_DEFAULT_MAX_MESSAGES",
+            "IMPORT_HISTORY_DEFAULT_SINCE_DAYS",
+            "getImportHistoryMaxMessages",
+            "getImportHistoryMaxSinceDays"
+          ],
+          "modules/communication_channels/lib/oauth-token": [
+            "OAuthTokenResponse",
+            "requestOAuthToken",
+            "tokenResponseToExpiresAt"
+          ],
+          "modules/communication_channels/lib/outbound-attachments": [
+            "resolveOutboundAttachmentBytes"
+          ],
+          "modules/communication_channels/lib/provider-health": [
+            "makeClientConfigHealthCheck"
+          ],
+          "modules/communication_channels/lib/use-connect-channel": [
+            "useConnectChannel"
+          ],
+          "modules/communication_channels/lib/use-oauth-provider-status": [
+            "useOAuthProviderStatus"
+          ]
+        },
+        "@open-mercato/shared": {
+          "lib/di/container": [
+            "AppContainer"
+          ],
+          "lib/di/process-registrar": [
+            "defineProcessDiRegistrar",
+            "registerProcessActivation"
+          ],
+          "lib/http/fetchWithTimeout": [
+            "FetchTimeoutError",
+            "fetchWithTimeout"
+          ],
+          "lib/i18n/context": [
+            "useT"
+          ],
+          "lib/logger": [
+            "createLogger"
+          ],
+          "lib/telemetry/runtime": [
+            "getTelemetryRuntime"
+          ],
+          "modules/integrations/types": [
+            "IntegrationBundle",
+            "IntegrationDefinition",
+            "buildIntegrationDetailWidgetSpotId"
+          ],
+          "modules/privacy": [
+            "PrivacyModuleDeclaration"
+          ],
+          "modules/setup": [
+            "ModuleSetupConfig"
+          ],
+          "modules/widgets/injection": [
+            "InjectionWidgetComponentProps",
+            "InjectionWidgetModule",
+            "ModuleInjectionTable"
+          ]
+        },
+        "@open-mercato/ui": {
+          "primitives/button": [
+            "Button"
+          ],
+          "primitives/social-button": [
+            "SocialButton"
+          ]
+        }
+      },
+      "collisionKeys": {
+        "moduleId": "channel_gmail",
+        "tables": [],
+        "aclFeatures": [
+          "channel_gmail.view",
+          "channel_gmail.configure"
+        ],
+        "eventIds": [],
+        "backendRoutes": []
+      },
+      "publicRoutes": 0,
+      "glyph": "0010002",
+      "lint": [
+        {
+          "code": "peer-exact-pin",
+          "severity": "warn",
+          "message": "Peer dependencies pin Open Mercato exactly (@open-mercato/ai-assistant 0.11.0 and 1 more), so an app on any other release of Open Mercato gets a Yarn peer warning.",
+          "anchor": "i2 §1.4",
+          "src": null
+        },
+        {
+          "code": "peer-range-behind",
+          "severity": "info",
+          "message": "Built for 0.11.0 does not include Open Mercato 0.10.1.",
+          "anchor": "w4 §4.2",
+          "src": null
+        },
+        {
+          "code": "ships-tests",
+          "severity": "info",
+          "message": "The tarball ships test files.",
+          "anchor": null,
+          "src": null
+        },
+        {
+          "code": "version-drift",
+          "severity": "info",
+          "message": "integration.ts says 0.1.0, package.json says 0.11.0.",
+          "anchor": null,
+          "src": {
+            "file": "src/modules/channel_gmail/integration.ts",
+            "line": 5
+          }
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "routesAuthResolved": 1,
+    "integrationTs": "expanded"
+  },
+  "diagnostics": []
+}

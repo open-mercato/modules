@@ -1,20 +1,20 @@
 {
   "locator": "npm:@open-mercato/events",
-  "checkedAt": "2026-12-21T04:22:11Z",
+  "checkedAt": "2026-12-22T18:21:19Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@open-mercato/events",
     "distTags": {
       "canary": "0.6.8-canary.322.1.0b9d350501",
-      "latest": "0.10.1",
+      "latest": "0.11.0",
       "develop": "0.11.1-develop.9457.1.7c6230e651"
     },
-    "latestStable": "0.10.1",
-    "previousStable": "0.10.0",
+    "latestStable": "0.11.0",
+    "previousStable": "0.10.1",
     "preview": null,
     "publishedAt": {
-      "0.10.1": "2026-11-25T12:48:43Z",
-      "0.10.0": "2026-11-23T08:30:34Z"
+      "0.11.0": "2026-12-22T16:30:50Z",
+      "0.10.1": "2026-11-25T12:48:43Z"
     },
     "deprecated": null,
     "license": "MIT",
@@ -30,20 +30,21 @@
     "peerDependencies": {},
     "dependencies": {
       "pg": "8.23.0",
-      "@open-mercato/queue": "0.10.1",
-      "@open-mercato/shared": "0.10.1"
+      "zod": "^4.6.6",
+      "@open-mercato/queue": "0.11.0",
+      "@open-mercato/shared": "0.11.0"
     },
     "installScripts": [],
-    "integrity": "sha512-LAlPAKAdlIzlQ8tUjaxcxz3TBT6OqJa5m1vfom6N1Kx5mRDeisOrBF9vtdCbyMr5/+Qi+JxMr/VBlAI7WtKafQ==",
-    "tarball": "https://registry.npmjs.org/@open-mercato/events/-/events-0.10.1.tgz"
+    "integrity": "sha512-8nmqhHsWO4ntwo+7pZnBEhcCNXymqySj+GFhscwkJcz2yJJ0wZZ38usGmH993VSDxHtvkpRcZ3aHTZoQi3IQ1w==",
+    "tarball": "https://registry.npmjs.org/@open-mercato/events/-/events-0.11.0.tgz"
   },
   "github": {
     "repo": "open-mercato/open-mercato",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-21T04:18:22Z",
+    "pushedAt": "2026-12-22T18:19:27Z",
     "defaultBranch": "main",
-    "stars": 2044,
+    "stars": 2056,
     "license": "MIT",
     "topics": [
       "crm",
@@ -60,6 +61,10 @@
     ],
     "ownerType": "Organization",
     "tags": [
+      {
+        "name": "v0.11.0",
+        "sha": "2aa284a483d41322aabcd0c259113d719f358a52"
+      },
       {
         "name": "green/2026-12-14",
         "sha": "1ef0f616f4865974681e6e283ac1a73af2fb8e1a"
@@ -237,12 +242,12 @@
   "provenance": {
     "status": "verified",
     "sourceRepo": "open-mercato/open-mercato",
-    "commit": "cafc9dec247e197830224e4ee8fd025a2c9171c7",
+    "commit": "2aa284a483d41322aabcd0c259113d719f358a52",
     "workflow": null
   },
   "advisories": [],
   "type": "official",
   "typeReason": "Scope @open-mercato.",
-  "downloads30d": 141710,
+  "downloads30d": 137452,
   "errors": []
 }

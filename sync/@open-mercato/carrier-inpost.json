@@ -1,20 +1,20 @@
 {
   "locator": "npm:@open-mercato/carrier-inpost",
-  "checkedAt": "2026-12-21T04:22:11Z",
+  "checkedAt": "2026-12-22T18:21:19Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@open-mercato/carrier-inpost",
     "distTags": {
       "canary": "1.0.0-canary.30085482738.1.198ca40",
-      "latest": "0.10.1",
+      "latest": "0.11.0",
       "develop": "0.11.1-develop.9457.1.7c6230e651"
     },
-    "latestStable": "0.10.1",
-    "previousStable": "0.10.0",
+    "latestStable": "0.11.0",
+    "previousStable": "0.10.1",
     "preview": null,
     "publishedAt": {
-      "0.10.1": "2026-11-25T12:46:08Z",
-      "0.10.0": "2026-11-23T08:27:06Z"
+      "0.11.0": "2026-12-22T16:27:09Z",
+      "0.10.1": "2026-11-25T12:46:08Z"
     },
     "deprecated": null,
     "license": "MIT",
@@ -31,26 +31,26 @@
       "react": "^19.0.0",
       "react-is": ">=18.0.0",
       "react-dom": "^19.0.0",
-      "@open-mercato/shared": "0.10.1",
+      "@open-mercato/shared": "0.11.0",
       "@mikro-orm/postgresql": "^7.0.14",
-      "@open-mercato/ai-assistant": "0.10.1"
+      "@open-mercato/ai-assistant": "0.11.0"
     },
     "dependencies": {
       "ts-pattern": "^5.0.0",
-      "@open-mercato/ui": "0.10.1",
-      "@open-mercato/core": "0.10.1"
+      "@open-mercato/ui": "0.11.0",
+      "@open-mercato/core": "0.11.0"
     },
     "installScripts": [],
-    "integrity": "sha512-BB+4qEhrSnbqq3x87tce1EOKjJzaC5h/1MF66Xl/o0fpO9PME3ib5KOVaH9r+2e1izIQAGW9Th86wEQjXEBe8Q==",
-    "tarball": "https://registry.npmjs.org/@open-mercato/carrier-inpost/-/carrier-inpost-0.10.1.tgz"
+    "integrity": "sha512-Jcceg0TCXMcXZIuNYtTJN28D/DVDaS0AyvouUT+CbpQ/yGqGgGJYOPi+RG1Z7xrYywMh6lX73O5mowmucRxzog==",
+    "tarball": "https://registry.npmjs.org/@open-mercato/carrier-inpost/-/carrier-inpost-0.11.0.tgz"
   },
   "github": {
     "repo": "open-mercato/open-mercato",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-21T04:18:22Z",
+    "pushedAt": "2026-12-22T18:19:27Z",
     "defaultBranch": "main",
-    "stars": 2044,
+    "stars": 2056,
     "license": "MIT",
     "topics": [
       "crm",
@@ -67,6 +67,10 @@
     ],
     "ownerType": "Organization",
     "tags": [
+      {
+        "name": "v0.11.0",
+        "sha": "2aa284a483d41322aabcd0c259113d719f358a52"
+      },
       {
         "name": "green/2026-12-14",
         "sha": "1ef0f616f4865974681e6e283ac1a73af2fb8e1a"
@@ -244,12 +248,12 @@
   "provenance": {
     "status": "verified",
     "sourceRepo": "open-mercato/open-mercato",
-    "commit": "cafc9dec247e197830224e4ee8fd025a2c9171c7",
+    "commit": "2aa284a483d41322aabcd0c259113d719f358a52",
     "workflow": null
   },
   "advisories": [],
   "type": "official",
   "typeReason": "Scope @open-mercato.",
-  "downloads30d": 43093,
+  "downloads30d": 37749,
   "errors": []
 }

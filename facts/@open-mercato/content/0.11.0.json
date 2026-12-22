@@ -1,0 +1,553 @@
+{
+  "factsVersion": 1,
+  "extractor": {
+    "engine": "@open-mercato/cli@0.9.0 extractModuleFacts",
+    "factsContractVersion": 2,
+    "catalog": "om-modules rentgen 5",
+    "durationMs": 91
+  },
+  "package": {
+    "locator": "npm:@open-mercato/content",
+    "name": "@open-mercato/content",
+    "version": "0.11.0",
+    "integrity": "sha512-x9h7zz/UKOBx1/oYltb9vkOf8jYQn3bQXOl9jNFJHbADgA31nGNXfEjS+lQ4oBA4FCyDs3IP+Tj0ekBS+Vq5gw==",
+    "source": "npm-tarball",
+    "gitRef": null
+  },
+  "gate": {
+    "installable": true,
+    "needsModuleFlag": false,
+    "reason": null,
+    "modules": [
+      {
+        "id": "content",
+        "src": true,
+        "dist": true
+      }
+    ]
+  },
+  "kind": "module",
+  "license": {
+    "value": "MIT",
+    "kind": "osi",
+    "mismatch": false,
+    "sources": {
+      "packageJson": "MIT",
+      "licenseFile": null,
+      "moduleInfo": null,
+      "integrationTs": null
+    }
+  },
+  "omPeers": {
+    "@open-mercato/shared": "0.11.0"
+  },
+  "dependencies": {},
+  "agentsMd": true,
+  "readmeExcerpt": "# @open-mercato/content 📄\n\nStatic content module for policy and legal pages in Open Mercato apps.\n\n`@open-mercato/content` provides a clean way to ship pages like Privacy Policy, Terms, and other managed static content.\n\n## Why this package ✨\n\n- 🧾 Legal and policy pages out of the box\n- 🧩 Fits directly into the module auto-discovery system\n- 🌍 Works with platform i18n workflows\n- ⚡ Keeps static content maintainable and versionable\n\n## Install\n\n```bash\nyarn add @open-mercato/content\n```\n\n## Learn more\n\n- GitHub (package): https://github.com/open-mercato/open-mercato/tree/main/packages/content\n- GitHub (project): https://github.com/open-mercato/open-mercato\n- Docs: https://docs.openmercato.com\n\n## License\n\nMIT\n",
+  "modules": [
+    {
+      "id": "content",
+      "title": "Content",
+      "description": "Static informational pages such as terms of service and privacy policy.",
+      "requires": [],
+      "ejectable": null,
+      "data": {
+        "entities": [
+          {
+            "id": "content:legal_document",
+            "table": "legal_documents",
+            "src": {
+              "file": "src/modules/content/data/entities.ts",
+              "line": 28
+            }
+          },
+          {
+            "id": "content:legal_document_domain",
+            "table": "legal_document_domains",
+            "src": {
+              "file": "src/modules/content/data/entities.ts",
+              "line": 84
+            }
+          }
+        ],
+        "migrations": {
+          "count": 1,
+          "first": "2026-12-12",
+          "last": "2026-12-12"
+        },
+        "customEntities": 0
+      },
+      "http": {
+        "routes": [
+          {
+            "method": "GET",
+            "path": "/api/content/legal-document-domains",
+            "requireAuth": true,
+            "requireFeatures": [
+              "content.legal_documents.view"
+            ],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/content/api/legal-document-domains/route.ts",
+              "line": 91
+            }
+          },
+          {
+            "method": "POST",
+            "path": "/api/content/legal-document-domains",
+            "requireAuth": true,
+            "requireFeatures": [
+              "content.legal_documents.manage"
+            ],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/content/api/legal-document-domains/route.ts",
+              "line": 89
+            }
+          },
+          {
+            "method": "PUT",
+            "path": "/api/content/legal-document-domains",
+            "requireAuth": true,
+            "requireFeatures": [
+              "content.legal_documents.manage"
+            ],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/content/api/legal-document-domains/route.ts",
+              "line": 89
+            }
+          },
+          {
+            "method": "DELETE",
+            "path": "/api/content/legal-document-domains",
+            "requireAuth": true,
+            "requireFeatures": [
+              "content.legal_documents.manage"
+            ],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/content/api/legal-document-domains/route.ts",
+              "line": 89
+            }
+          },
+          {
+            "method": "GET",
+            "path": "/api/content/legal-documents",
+            "requireAuth": true,
+            "requireFeatures": [
+              "content.legal_documents.view"
+            ],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/content/api/legal-documents/route.ts",
+              "line": 124
+            }
+          },
+          {
+            "method": "POST",
+            "path": "/api/content/legal-documents",
+            "requireAuth": true,
+            "requireFeatures": [
+              "content.legal_documents.manage"
+            ],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/content/api/legal-documents/route.ts",
+              "line": 100
+            }
+          },
+          {
+            "method": "PUT",
+            "path": "/api/content/legal-documents",
+            "requireAuth": true,
+            "requireFeatures": [
+              "content.legal_documents.manage"
+            ],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/content/api/legal-documents/route.ts",
+              "line": 100
+            }
+          },
+          {
+            "method": "DELETE",
+            "path": "/api/content/legal-documents",
+            "requireAuth": true,
+            "requireFeatures": [
+              "content.legal_documents.manage"
+            ],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/content/api/legal-documents/route.ts",
+              "line": 100
+            }
+          },
+          {
+            "method": "POST",
+            "path": "/api/content/legal-documents/[id]/publish",
+            "requireAuth": true,
+            "requireFeatures": [
+              "content.legal_documents.manage"
+            ],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/content/api/legal-documents/[id]/publish/route.ts",
+              "line": 22
+            }
+          },
+          {
+            "method": "GET",
+            "path": "/api/content/legal-documents/current",
+            "requireAuth": true,
+            "requireFeatures": [
+              "content.legal_documents.view"
+            ],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/content/api/legal-documents/current/route.ts",
+              "line": 22
+            }
+          },
+          {
+            "method": "GET",
+            "path": "/api/content/legal-documents/public-access",
+            "requireAuth": true,
+            "requireFeatures": [
+              "content.legal_documents.view"
+            ],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/content/api/legal-documents/public-access/route.ts",
+              "line": 46
+            }
+          },
+          {
+            "method": "PUT",
+            "path": "/api/content/legal-documents/public-access",
+            "requireAuth": true,
+            "requireFeatures": [
+              "content.legal_documents.manage"
+            ],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/content/api/legal-documents/public-access/route.ts",
+              "line": 96
+            }
+          }
+        ],
+        "legacyRouteFiles": 0,
+        "authResolved": 1
+      },
+      "security": {
+        "aclFeatures": [
+          "content.legal_documents.view",
+          "content.legal_documents.manage"
+        ],
+        "setupDefaultRoleFeatures": true
+      },
+      "events": {
+        "emits": [
+          {
+            "id": "content.legal_document.published",
+            "src": {
+              "file": "src/modules/content/events.ts",
+              "line": 5
+            }
+          }
+        ],
+        "subscribes": [
+          {
+            "event": "content.legal_document.published",
+            "src": {
+              "file": "src/modules/content/subscribers/legal-document-cache-invalidation.ts",
+              "line": 5
+            }
+          }
+        ]
+      },
+      "ui": {
+        "backendPages": [
+          {
+            "path": "/backend/content/legal-documents",
+            "requireFeatures": [
+              "content.legal_documents.view"
+            ]
+          },
+          {
+            "path": "/backend/content/legal-documents/[id]",
+            "requireFeatures": [
+              "content.legal_documents.view"
+            ]
+          },
+          {
+            "path": "/backend/content/legal-documents/create",
+            "requireFeatures": [
+              "content.legal_documents.manage"
+            ]
+          }
+        ],
+        "frontendPages": [
+          {
+            "path": "/privacy"
+          },
+          {
+            "path": "/terms"
+          }
+        ],
+        "widgets": 0,
+        "extensionHosts": 3
+      },
+      "background": {
+        "workers": [],
+        "cli": [
+          "import-legal-documents"
+        ]
+      },
+      "ai": {
+        "tools": [],
+        "agents": []
+      },
+      "config": {
+        "credentials": [],
+        "env": []
+      },
+      "network": {
+        "hosts": [],
+        "undeclared": []
+      },
+      "extends": [],
+      "omImports": {
+        "@open-mercato/cache": {
+          ".": [
+            "runWithCacheTenant"
+          ]
+        },
+        "@open-mercato/shared": {
+          "lib/auth/server": [
+            "AuthContext",
+            "getAuthFromCookies"
+          ],
+          "lib/cli/parseModuleCliOptions": [
+            "parseModuleCliOptions"
+          ],
+          "lib/commands": [
+            "CommandBus",
+            "CommandHandler",
+            "CommandRuntimeContext",
+            "registerCommand"
+          ],
+          "lib/commands/helpers": [
+            "buildChanges",
+            "emitCrudSideEffects",
+            "emitCrudUndoSideEffects",
+            "requireId"
+          ],
+          "lib/crud/errors": [
+            "CrudHttpError",
+            "forbidden",
+            "isCrudHttpError",
+            "notFound",
+            "translateCrudErrorBody"
+          ],
+          "lib/crud/factory": [
+            "makeCrudRoute"
+          ],
+          "lib/crud/optimistic-lock-command": [
+            "enforceCommandOptimisticLockWithGuards"
+          ],
+          "lib/crud/route-mutation-guard": [
+            "runRouteMutationGuards"
+          ],
+          "lib/data/engine": [
+            "DataEngine"
+          ],
+          "lib/db/escapeLikePattern": [
+            "escapeLikePattern"
+          ],
+          "lib/di/container": [
+            "AppContainer",
+            "createRequestContainer"
+          ],
+          "lib/di/process-registrar": [
+            "asScopedService",
+            "defineProcessDiRegistrar"
+          ],
+          "lib/hostname": [
+            "HeaderGetter",
+            "normalizeHostname",
+            "platformDomains",
+            "readForcedHost",
+            "tryNormalizeHostname"
+          ],
+          "lib/i18n/context": [
+            "useOptionalT",
+            "useT"
+          ],
+          "lib/i18n/server": [
+            "resolveTranslations"
+          ],
+          "lib/i18n/translate": [
+            "createTranslator",
+            "getZodIssueTranslation"
+          ],
+          "lib/logger": [
+            "createLogger"
+          ],
+          "lib/openapi": [
+            "OpenApiRouteDoc"
+          ],
+          "lib/telemetry/runtime": [
+            "getTelemetryRuntime",
+            "reportTelemetryError"
+          ],
+          "lib/utils": [
+            "cn"
+          ],
+          "modules/events": [
+            "createModuleEvents"
+          ],
+          "modules/privacy": [
+            "PrivacyModuleDeclaration"
+          ],
+          "modules/registry": [
+            "ModuleCli",
+            "ModuleInfo"
+          ],
+          "modules/setup": [
+            "ModuleSetupConfig"
+          ]
+        },
+        "@open-mercato/ui": {
+          "backend/DataTable": [
+            "DataTable"
+          ],
+          "backend/FlashMessages": [
+            "flash"
+          ],
+          "backend/Page": [
+            "Page",
+            "PageBody"
+          ],
+          "backend/RowActions": [
+            "RowActions"
+          ],
+          "backend/SectionHeader": [
+            "CollapsibleSection",
+            "SectionHeader"
+          ],
+          "backend/confirm-dialog": [
+            "useConfirmDialog"
+          ],
+          "backend/detail": [
+            "ErrorMessage",
+            "LoadingMessage"
+          ],
+          "backend/injection/useGuardedMutation": [
+            "useGuardedMutation"
+          ],
+          "backend/inputs": [
+            "SwitchableMarkdownInput"
+          ],
+          "backend/utils/apiCall": [
+            "ApiCallResult",
+            "apiCall",
+            "withScopedApiRequestHeaders"
+          ],
+          "backend/utils/optimisticLock": [
+            "buildOptimisticLockHeader",
+            "extractOptimisticLockConflict",
+            "extractRecordLockConflict"
+          ],
+          "primitives/alert": [
+            "Alert",
+            "AlertDescription",
+            "AlertTitle"
+          ],
+          "primitives/badge": [
+            "Badge"
+          ],
+          "primitives/button": [
+            "Button"
+          ],
+          "primitives/dialog": [
+            "Dialog",
+            "DialogContent",
+            "DialogFooter",
+            "DialogHeader",
+            "DialogTitle"
+          ],
+          "primitives/dropdown-menu": [
+            "DropdownMenu",
+            "DropdownMenuContent",
+            "DropdownMenuItem",
+            "DropdownMenuSeparator",
+            "DropdownMenuTrigger"
+          ],
+          "primitives/empty-state": [
+            "EmptyState"
+          ],
+          "primitives/input": [
+            "Input"
+          ],
+          "primitives/label": [
+            "Label"
+          ],
+          "primitives/status-badge": [
+            "StatusBadge",
+            "StatusMap"
+          ]
+        }
+      },
+      "collisionKeys": {
+        "moduleId": "content",
+        "tables": [
+          "legal_documents",
+          "legal_document_domains"
+        ],
+        "aclFeatures": [
+          "content.legal_documents.view",
+          "content.legal_documents.manage"
+        ],
+        "eventIds": [
+          "content.legal_document.published"
+        ],
+        "backendRoutes": [
+          "/backend/content/legal-documents",
+          "/backend/content/legal-documents/[id]",
+          "/backend/content/legal-documents/create"
+        ]
+      },
+      "publicRoutes": 0,
+      "glyph": "2322100",
+      "lint": [
+        {
+          "code": "peer-exact-pin",
+          "severity": "warn",
+          "message": "Peer dependencies pin Open Mercato exactly (@open-mercato/shared 0.11.0), so an app on any other release of Open Mercato gets a Yarn peer warning.",
+          "anchor": "i2 §1.4",
+          "src": null
+        },
+        {
+          "code": "peer-range-behind",
+          "severity": "info",
+          "message": "Built for 0.11.0 does not include Open Mercato 0.10.1.",
+          "anchor": "w4 §4.2",
+          "src": null
+        },
+        {
+          "code": "ships-tests",
+          "severity": "info",
+          "message": "The tarball ships test files.",
+          "anchor": null,
+          "src": null
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "routesAuthResolved": 1,
+    "integrationTs": "absent"
+  },
+  "diagnostics": []
+}

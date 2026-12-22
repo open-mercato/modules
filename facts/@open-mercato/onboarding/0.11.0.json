@@ -1,0 +1,545 @@
+{
+  "factsVersion": 1,
+  "extractor": {
+    "engine": "@open-mercato/cli@0.9.0 extractModuleFacts",
+    "factsContractVersion": 2,
+    "catalog": "om-modules rentgen 5",
+    "durationMs": 65
+  },
+  "package": {
+    "locator": "npm:@open-mercato/onboarding",
+    "name": "@open-mercato/onboarding",
+    "version": "0.11.0",
+    "integrity": "sha512-oa9OdChXmaSED6jdYN3MB56SUZzZPB4hAJVInED9fQE9Bkd7QCntUSRfGnKOQhEVIkY3T3w3s6lO7V68WBoN8Q==",
+    "source": "npm-tarball",
+    "gitRef": null
+  },
+  "gate": {
+    "installable": true,
+    "needsModuleFlag": false,
+    "reason": null,
+    "modules": [
+      {
+        "id": "onboarding",
+        "src": true,
+        "dist": true
+      }
+    ]
+  },
+  "kind": "module",
+  "license": {
+    "value": "MIT",
+    "kind": "osi",
+    "mismatch": false,
+    "sources": {
+      "packageJson": "MIT",
+      "licenseFile": null,
+      "moduleInfo": "MIT",
+      "integrationTs": null
+    }
+  },
+  "omPeers": {
+    "@open-mercato/shared": "0.11.0"
+  },
+  "dependencies": {},
+  "agentsMd": true,
+  "readmeExcerpt": "# @open-mercato/onboarding 🚀\n\nTenant onboarding and first-run experience for Open Mercato.\n\n`@open-mercato/onboarding` helps orchestrate setup flows, initial configuration, defaults, and guided adoption steps.\n\n## Why this package ✨\n\n- 🪄 Guided tenant bootstrap experience\n- 🧩 Hooks for setup defaults and example data\n- 📬 Supports welcome and invitation-style flows\n- ⚡ Reduces time-to-value for new installations\n\n## Install\n\n```bash\nyarn add @open-mercato/onboarding\n```\n\n## Learn more\n\n- GitHub (package): https://github.com/open-mercato/open-mercato/tree/main/packages/onboarding\n- GitHub (project): https://github.com/open-mercato/open-mercato\n- Docs: https://docs.openmercato.com\n\n## License\n\nMIT\n",
+  "modules": [
+    {
+      "id": "onboarding",
+      "title": "Onboarding",
+      "description": "Self-service tenant and organization onboarding flow.",
+      "requires": [],
+      "ejectable": null,
+      "data": {
+        "entities": [
+          {
+            "id": "onboarding:onboarding_request",
+            "table": "onboarding_requests",
+            "src": {
+              "file": "src/modules/onboarding/data/entities.ts",
+              "line": 9
+            }
+          },
+          {
+            "id": "onboarding:onboarding_existing_account_notice",
+            "table": "onboarding_existing_account_notices",
+            "src": {
+              "file": "src/modules/onboarding/data/entities.ts",
+              "line": 97
+            }
+          }
+        ],
+        "migrations": {
+          "count": 9,
+          "first": "2026-01-12",
+          "last": "2026-12-14"
+        },
+        "customEntities": 0
+      },
+      "http": {
+        "routes": [
+          {
+            "method": "POST",
+            "path": "/api/onboarding/demo-feedback",
+            "requireAuth": false,
+            "requireFeatures": [],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/onboarding/api/demo-feedback/route.ts",
+              "line": 33
+            }
+          },
+          {
+            "method": "POST",
+            "path": "/api/onboarding/onboarding",
+            "requireAuth": false,
+            "requireFeatures": [],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/onboarding/api/post/onboarding.ts",
+              "line": 296
+            }
+          },
+          {
+            "method": "GET",
+            "path": "/api/onboarding/onboarding/status",
+            "requireAuth": false,
+            "requireFeatures": [],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/onboarding/api/get/onboarding/status.ts",
+              "line": 196
+            }
+          },
+          {
+            "method": "GET",
+            "path": "/api/onboarding/onboarding/verify",
+            "requireAuth": false,
+            "requireFeatures": [],
+            "hasOpenApi": true,
+            "src": {
+              "file": "src/modules/onboarding/api/get/onboarding/verify.ts",
+              "line": 405
+            }
+          }
+        ],
+        "legacyRouteFiles": 3,
+        "authResolved": 1
+      },
+      "security": {
+        "aclFeatures": [
+          "onboarding.access",
+          "onboarding.submit",
+          "onboarding.verify"
+        ],
+        "setupDefaultRoleFeatures": false
+      },
+      "events": {
+        "emits": [],
+        "subscribes": [
+          {
+            "event": "auth.user.deleted",
+            "src": {
+              "file": "src/modules/onboarding/subscribers/user-deleted-cleanup.ts",
+              "line": 6
+            }
+          }
+        ]
+      },
+      "ui": {
+        "backendPages": [],
+        "frontendPages": [
+          {
+            "path": "/onboarding"
+          },
+          {
+            "path": "/onboarding/preparing"
+          }
+        ],
+        "widgets": 0,
+        "extensionHosts": 2
+      },
+      "background": {
+        "workers": [],
+        "cli": []
+      },
+      "ai": {
+        "tools": [],
+        "agents": []
+      },
+      "config": {
+        "credentials": [],
+        "env": [
+          {
+            "name": "DEMO_MODE",
+            "src": {
+              "file": "src/modules/onboarding/api/demo-feedback/route.ts",
+              "line": 34
+            }
+          },
+          {
+            "name": "ADMIN_EMAIL",
+            "src": {
+              "file": "src/modules/onboarding/api/demo-feedback/route.ts",
+              "line": 61
+            }
+          },
+          {
+            "name": "SELF_SERVICE_ONBOARDING_ENABLED",
+            "src": {
+              "file": "src/modules/onboarding/api/get/onboarding/status.ts",
+              "line": 56
+            }
+          }
+        ]
+      },
+      "network": {
+        "hosts": [],
+        "undeclared": []
+      },
+      "extends": [
+        {
+          "kind": "subscriber",
+          "target": "auth.user.deleted"
+        }
+      ],
+      "omImports": {
+        "@open-mercato/core": {
+          "bootstrap": [
+            "getCachedRateLimiterService"
+          ],
+          "modules/auth/data/entities": [
+            "User"
+          ],
+          "modules/auth/lib/consentLogService": [
+            "ConsentLogService",
+            "createConsentLogService"
+          ],
+          "modules/auth/lib/rateLimitCheck": [
+            "checkAuthRateLimit"
+          ],
+          "modules/auth/lib/setup-app": [
+            "setupInitialTenant"
+          ]
+        },
+        "@open-mercato/onboarding": {
+          "modules/onboarding/data/entities": [
+            "OnboardingRequest"
+          ],
+          "modules/onboarding/data/validators": [
+            "onboardingStartSchema",
+            "onboardingVerifySchema"
+          ],
+          "modules/onboarding/emails/AdminNotificationEmail": [
+            "default"
+          ],
+          "modules/onboarding/emails/FeedbackEmail": [
+            "default"
+          ],
+          "modules/onboarding/emails/VerificationEmail": [
+            "default"
+          ],
+          "modules/onboarding/emails/WorkspaceReadyEmail": [
+            "default"
+          ],
+          "modules/onboarding/lib/consentClientIp": [
+            "resolveConsentClientIp"
+          ],
+          "modules/onboarding/lib/deferred-provisioning": [
+            "resolveProvisioningIds",
+            "runDeferredProvisioning"
+          ],
+          "modules/onboarding/lib/existing-account-notice": [
+            "sendExistingAccountNotice"
+          ],
+          "modules/onboarding/lib/optionalLegalServices": [
+            "resolveOnboardingTermsSnapshot",
+            "tryResolveOptional"
+          ],
+          "modules/onboarding/lib/preparation-claim": [
+            "PREPARATION_CLAIM_STALE_MS",
+            "isPreparationClaimActive"
+          ],
+          "modules/onboarding/lib/provisioning": [
+            "runBestEffortProvisioningStep"
+          ],
+          "modules/onboarding/lib/provisioning-lease": [
+            "ONBOARDING_PROCESSING_LOCK_MS",
+            "ProvisioningLease",
+            "ProvisioningLeaseLostError",
+            "isProvisioningLeaseActive",
+            "startProvisioningLeaseHeartbeat"
+          ],
+          "modules/onboarding/lib/ready-email": [
+            "sendWorkspaceReadyEmail"
+          ],
+          "modules/onboarding/lib/service": [
+            "OnboardingService"
+          ],
+          "modules/onboarding/lib/verify-base-url": [
+            "resolveVerifyRedirectBaseUrl"
+          ],
+          "modules/onboarding/lib/verify-redirects": [
+            "redirectToLogin",
+            "redirectToPreparing",
+            "redirectWithStatus"
+          ]
+        },
+        "@open-mercato/search": {
+          ".": [
+            "SearchIndexer"
+          ]
+        },
+        "@open-mercato/shared": {
+          "lib/auth/jwt": [
+            "signAudienceJwt",
+            "verifyAudienceJwt"
+          ],
+          "lib/auth/passwordHasher": [
+            "getPasswordHasher"
+          ],
+          "lib/auth/passwordPolicy": [
+            "buildPasswordSchema",
+            "formatPasswordRequirements",
+            "getPasswordPolicy"
+          ],
+          "lib/auth/userDeletedEvent": [
+            "readAuthUserDeletedPayload"
+          ],
+          "lib/boolean": [
+            "parseBooleanToken",
+            "parseBooleanWithDefault"
+          ],
+          "lib/crud/errors": [
+            "isUniqueViolation"
+          ],
+          "lib/db/declarations": [
+            "DatabaseModuleDeclarations",
+            "validateDeclaredDatabaseBinding"
+          ],
+          "lib/db/runtime": [
+            "runWithFreshDatabaseExecutionContext"
+          ],
+          "lib/di/container": [
+            "AppContainer",
+            "createRequestContainer"
+          ],
+          "lib/di/process-registrar": [
+            "asScopedService",
+            "defineProcessDiRegistrar"
+          ],
+          "lib/email/send": [
+            "sendEmail"
+          ],
+          "lib/encryption/aes": [
+            "hashForLookup",
+            "looksLikeEncryptedPayload",
+            "lookupHashCandidates"
+          ],
+          "lib/encryption/encryptionUnavailableError": [
+            "isEncryptionUnavailableError"
+          ],
+          "lib/encryption/entityIds": [
+            "getEntityIds"
+          ],
+          "lib/encryption/find": [
+            "findOneWithDecryption",
+            "findWithDecryption"
+          ],
+          "lib/encryption/tenantDataEncryptionService": [
+            "resolveEncryptionKeyId",
+            "runWithSealedReadsKept"
+          ],
+          "lib/encryption/writeKeyPin": [
+            "runWithContainerWritePin"
+          ],
+          "lib/entities/system-entities": [
+            "flattenSystemEntityIds"
+          ],
+          "lib/hostname": [
+            "HeaderGetter"
+          ],
+          "lib/i18n/config": [
+            "Locale",
+            "defaultLocale",
+            "locales"
+          ],
+          "lib/i18n/context": [
+            "useLocale",
+            "useT"
+          ],
+          "lib/i18n/locale-set": [
+            "getSupportedLocales"
+          ],
+          "lib/i18n/server": [
+            "loadDictionary",
+            "resolveTranslations"
+          ],
+          "lib/i18n/translate": [
+            "createFallbackTranslator",
+            "translateWithFallback"
+          ],
+          "lib/logger": [
+            "createLogger"
+          ],
+          "lib/modules/registry": [
+            "getModules"
+          ],
+          "lib/openapi": [
+            "OpenApiMethodDoc",
+            "OpenApiRouteDoc"
+          ],
+          "lib/ratelimit/config": [
+            "readEndpointRateLimitConfig"
+          ],
+          "lib/ratelimit/helpers": [
+            "getClientIp",
+            "rateLimitErrorSchema"
+          ],
+          "lib/telemetry/runtime": [
+            "getTelemetryRuntime",
+            "reportTelemetryError"
+          ],
+          "lib/url": [
+            "AppOriginConfigurationError",
+            "AppOriginRejectedError",
+            "assertAllowedAppOrigin",
+            "getSecurityEmailBaseUrl",
+            "mapSecurityEmailUrlError",
+            "resolveRequestOrigin"
+          ],
+          "modules/encryption": [
+            "ModuleEncryptionMap"
+          ],
+          "modules/privacy": [
+            "PrivacyCountResult",
+            "PrivacyEraseOptions",
+            "PrivacyEraseResult",
+            "PrivacyExportResult",
+            "PrivacyFindSubjectsOptions",
+            "PrivacyHandler",
+            "PrivacyLookup",
+            "PrivacyModuleDeclaration",
+            "PrivacyRecordRef",
+            "PrivacyRequest",
+            "PrivacyScope",
+            "PrivacySubject",
+            "getLookupValuesByKind"
+          ],
+          "modules/registry": [
+            "ModuleInfo"
+          ]
+        },
+        "@open-mercato/ui": {
+          "backend/utils/apiCall": [
+            "apiCall"
+          ],
+          "primitives/alert": [
+            "Alert",
+            "AlertDescription"
+          ],
+          "primitives/button": [
+            "Button"
+          ],
+          "primitives/card": [
+            "Card",
+            "CardContent",
+            "CardDescription",
+            "CardHeader",
+            "CardTitle"
+          ],
+          "primitives/checkbox": [
+            "Checkbox"
+          ],
+          "primitives/email-input": [
+            "EmailInput"
+          ],
+          "primitives/input": [
+            "Input"
+          ],
+          "primitives/label": [
+            "Label"
+          ],
+          "primitives/password-input": [
+            "PasswordInput"
+          ],
+          "primitives/spinner": [
+            "Spinner"
+          ]
+        }
+      },
+      "collisionKeys": {
+        "moduleId": "onboarding",
+        "tables": [
+          "onboarding_requests",
+          "onboarding_existing_account_notices"
+        ],
+        "aclFeatures": [
+          "onboarding.access",
+          "onboarding.submit",
+          "onboarding.verify"
+        ],
+        "eventIds": [],
+        "backendRoutes": []
+      },
+      "publicRoutes": 4,
+      "glyph": "2221001",
+      "lint": [
+        {
+          "code": "peer-exact-pin",
+          "severity": "warn",
+          "message": "Peer dependencies pin Open Mercato exactly (@open-mercato/shared 0.11.0), so an app on any other release of Open Mercato gets a Yarn peer warning.",
+          "anchor": "i2 §1.4",
+          "src": null
+        },
+        {
+          "code": "setup-default-role-features",
+          "severity": "warn",
+          "message": "acl.ts declares features but setup.ts has no defaultRoleFeatures.",
+          "anchor": "module-development.md:48",
+          "src": null
+        },
+        {
+          "code": "peer-range-behind",
+          "severity": "info",
+          "message": "Built for 0.11.0 does not include Open Mercato 0.10.1.",
+          "anchor": "w4 §4.2",
+          "src": null
+        },
+        {
+          "code": "public-routes",
+          "severity": "info",
+          "message": "4 of 4 routes do not require authentication.",
+          "anchor": null,
+          "src": {
+            "file": "src/modules/onboarding/api/demo-feedback/route.ts",
+            "line": 33
+          }
+        },
+        {
+          "code": "ships-tests",
+          "severity": "info",
+          "message": "The tarball ships test files.",
+          "anchor": null,
+          "src": null
+        },
+        {
+          "code": "version-drift",
+          "severity": "info",
+          "message": "ModuleInfo says 0.1.0, package.json says 0.11.0.",
+          "anchor": null,
+          "src": {
+            "file": "src/modules/onboarding/index.ts",
+            "line": 3
+          }
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "routesAuthResolved": 1,
+    "integrationTs": "absent"
+  },
+  "diagnostics": []
+}

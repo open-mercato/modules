@@ -1,20 +1,20 @@
 {
   "locator": "npm:@open-mercato/enterprise",
-  "checkedAt": "2026-12-21T04:22:11Z",
+  "checkedAt": "2026-12-22T18:21:19Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@open-mercato/enterprise",
     "distTags": {
       "canary": "0.6.8-canary.322.1.0b9d350501",
-      "latest": "0.10.1",
+      "latest": "0.11.0",
       "develop": "0.11.1-develop.9457.1.7c6230e651"
     },
-    "latestStable": "0.10.1",
-    "previousStable": "0.10.0",
+    "latestStable": "0.11.0",
+    "previousStable": "0.10.1",
     "preview": null,
     "publishedAt": {
-      "0.10.1": "2026-11-25T12:52:11Z",
-      "0.10.0": "2026-11-23T08:38:33Z"
+      "0.11.0": "2026-12-22T16:34:18Z",
+      "0.10.1": "2026-11-25T12:52:11Z"
     },
     "deprecated": null,
     "license": "SEE LICENSE IN LICENSE.md",
@@ -33,41 +33,46 @@
       "react-is": ">=18.0.0",
       "react-dom": "^19.0.0",
       "@mikro-orm/core": "^7.0.14",
-      "@open-mercato/shared": "0.10.1"
+      "@open-mercato/shared": "0.11.0"
     },
     "dependencies": {
       "ai": "^7.0.4",
+      "pg": "8.23.0",
       "yaml": "2.9.0",
       "qrcode": "^1.5.4",
       "otpauth": "9.5.1",
+      "@types/pg": "^8.23.1",
       "@dnd-kit/core": "^6.3.1",
       "@types/qrcode": "^1.5.5",
       "openid-client": "^6.8.4",
       "@ai-sdk/openai": "^4.0.2",
-      "@open-mercato/ui": "0.10.1",
+      "age-encryption": "0.3.1",
+      "@open-mercato/ui": "0.11.0",
       "@ai-sdk/anthropic": "^4.0.1",
       "@dnd-kit/sortable": "^10.0.0",
       "@dnd-kit/utilities": "^3.2.2",
-      "@open-mercato/core": "0.10.1",
-      "@open-mercato/queue": "0.10.1",
+      "@open-mercato/core": "0.11.0",
+      "@open-mercato/cache": "0.11.0",
+      "@open-mercato/queue": "0.11.0",
       "@simplewebauthn/types": "^12.0.0",
       "@simplewebauthn/server": "^13.3.2",
-      "@open-mercato/scheduler": "0.10.1",
+      "@open-mercato/scheduler": "0.11.0",
+      "@open-mercato/telemetry": "0.11.0",
       "@simplewebauthn/browser": "^13.3.0",
-      "@open-mercato/ai-assistant": "0.10.1",
-      "@open-mercato/web-research": "0.10.1"
+      "@open-mercato/ai-assistant": "0.11.0",
+      "@open-mercato/web-research": "0.11.0"
     },
     "installScripts": [],
-    "integrity": "sha512-Jo3y6kwWrY0/5KSVG5GE5FI6gcB7z9EqJ/0BReTuYgY54qkV4o1oZD8iB6zvyjSMAm2aW6aFCRpB8jPvsbio9A==",
-    "tarball": "https://registry.npmjs.org/@open-mercato/enterprise/-/enterprise-0.10.1.tgz"
+    "integrity": "sha512-H7KEdgmACvG4FMQuotBy0cj6O+CWAzTFrrjc2+T8Zbunk5FWLjjvQsSRicevoXw80tdPY30qfMPyuUFIMXpfvA==",
+    "tarball": "https://registry.npmjs.org/@open-mercato/enterprise/-/enterprise-0.11.0.tgz"
   },
   "github": {
     "repo": "open-mercato/open-mercato",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-21T04:18:22Z",
+    "pushedAt": "2026-12-22T18:19:27Z",
     "defaultBranch": "main",
-    "stars": 2044,
+    "stars": 2056,
     "license": "MIT",
     "topics": [
       "crm",
@@ -84,6 +89,10 @@
     ],
     "ownerType": "Organization",
     "tags": [
+      {
+        "name": "v0.11.0",
+        "sha": "2aa284a483d41322aabcd0c259113d719f358a52"
+      },
       {
         "name": "green/2026-12-14",
         "sha": "1ef0f616f4865974681e6e283ac1a73af2fb8e1a"
@@ -261,12 +270,12 @@
   "provenance": {
     "status": "verified",
     "sourceRepo": "open-mercato/open-mercato",
-    "commit": "cafc9dec247e197830224e4ee8fd025a2c9171c7",
+    "commit": "2aa284a483d41322aabcd0c259113d719f358a52",
     "workflow": null
   },
   "advisories": [],
   "type": "official",
   "typeReason": "Scope @open-mercato.",
-  "downloads30d": 100381,
+  "downloads30d": 96150,
   "errors": []
 }

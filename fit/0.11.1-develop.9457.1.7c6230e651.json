@@ -1,6 +1,6 @@
 {
   "om": "0.11.1-develop.9457.1.7c6230e651",
-  "computedAt": "2026-12-21T18:21:25.508Z",
+  "computedAt": "2026-12-22T18:23:05.928Z",
   "driftAgainst": "0.10.1",
   "cells": {
     "github:TeamEnxoo/enxoo-om-docgen@0.1.2": {
@@ -2597,6 +2597,61 @@
       },
       "hostDuplicates": []
     },
+    "npm:@open-mercato/ai-assistant@0.11.0": {
+      "status": "no-fit",
+      "checked": 288,
+      "missing": [
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/attachments/lib/parent-entity-access",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/ai/tool-types",
+          "symbol": "AiToolExternalOptions",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/ai/tool-types",
+          "symbol": "AiToolExternalScope",
+          "kind": "symbol"
+        }
+      ],
+      "drift": [
+        "@open-mercato/core/modules/api_keys/services/apiKeyService#createSessionApiKey",
+        "@open-mercato/core/modules/attachments#AttachmentService",
+        "@open-mercato/core/modules/auth/data/entities#User",
+        "@open-mercato/core/modules/auth/services/rbacService#RbacService",
+        "@open-mercato/core/modules/configs/lib/module-config-service#ModuleConfigService",
+        "@open-mercato/search/service#SearchService",
+        "@open-mercato/search/types#SearchEntityConfig",
+        "@open-mercato/shared/lib/crud/errors#CrudHttpError",
+        "@open-mercato/shared/lib/di/container#createRequestContainer",
+        "@open-mercato/shared/lib/encryption/kms#KmsService",
+        "@open-mercato/shared/lib/encryption/tenantDataEncryptionService#TenantDataEncryptionService",
+        "@open-mercato/shared/lib/logger#createLogger",
+        "@open-mercato/shared/lib/search/entityAccess#SearchEntityConfigLookup",
+        "@open-mercato/shared/lib/search/entityAccess#SearchEntityDenyReason",
+        "@open-mercato/shared/modules/registry#Module",
+        "@open-mercato/shared/modules/registry#ModuleCli",
+        "@open-mercato/shared/modules/registry#ModuleInfo",
+        "@open-mercato/shared/modules/search#SearchOptions",
+        "@open-mercato/shared/modules/search#SearchResult",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig",
+        "@open-mercato/ui/backend/SectionHeader#CollapsibleSection",
+        "@open-mercato/ui/backend/injection/useGuardedMutation#useGuardedMutation",
+        "@open-mercato/ui/backend/utils/api#apiFetch"
+      ],
+      "declared": {
+        "range": "0.11.0",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "npm:@open-mercato/ai-assistant@0.8.0": {
       "status": "drift",
       "checked": 149,
@@ -2695,6 +2750,23 @@
       },
       "hostDuplicates": []
     },
+    "npm:@open-mercato/carrier-inpost@0.11.0": {
+      "status": "drift",
+      "checked": 38,
+      "missing": [],
+      "drift": [
+        "@open-mercato/core/modules/integrations/lib/credentials-service#createCredentialsService",
+        "@open-mercato/shared/lib/logger#createLogger",
+        "@open-mercato/shared/modules/registry#ModuleInfo",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig"
+      ],
+      "declared": {
+        "range": "0.11.0",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "npm:@open-mercato/carrier-inpost@0.4.6-canary-5eb138494e": {
       "status": "drift",
       "checked": 8,
@@ -2734,6 +2806,21 @@
       ],
       "declared": {
         "range": "0.10.1",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@open-mercato/channel-apns@0.11.0": {
+      "status": "drift",
+      "checked": 49,
+      "missing": [],
+      "drift": [
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig",
+        "@open-mercato/ui/backend/injection/useGuardedMutation#useGuardedMutation"
+      ],
+      "declared": {
+        "range": "0.11.0",
         "kind": "exact-pin",
         "satisfied": false
       },
@@ -2823,6 +2910,40 @@
       },
       "hostDuplicates": []
     },
+    "npm:@open-mercato/channel-discord@0.11.0": {
+      "status": "no-fit",
+      "checked": 123,
+      "missing": [
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/messages/compose-payload",
+          "symbol": "ComposeTransactionGuard",
+          "kind": "symbol"
+        }
+      ],
+      "drift": [
+        "@open-mercato/ai-assistant/modules/ai_assistant/lib/ai-agent-definition#AiAgentDefinition",
+        "@open-mercato/core/modules/communication_channels/data/entities#CommunicationChannel",
+        "@open-mercato/core/modules/communication_channels/lib/adapter#ChannelCapabilities",
+        "@open-mercato/core/modules/communication_channels/lib/adapter#ValidateCredentialsResult",
+        "@open-mercato/core/modules/integrations/lib/credentials-service#createCredentialsService",
+        "@open-mercato/queue#Queue",
+        "@open-mercato/shared/lib/commands#CommandBus",
+        "@open-mercato/shared/lib/di/container#createRequestContainer",
+        "@open-mercato/shared/lib/logger#createLogger",
+        "@open-mercato/shared/modules/registry#ModuleCli",
+        "@open-mercato/shared/modules/registry#PageMetadata",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig",
+        "@open-mercato/ui/backend/CrudForm#CrudForm",
+        "@open-mercato/ui/backend/injection/useGuardedMutation#useGuardedMutation"
+      ],
+      "declared": {
+        "range": "0.11.0",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "npm:@open-mercato/channel-discord@0.8.0": {
       "status": "drift",
       "checked": 111,
@@ -2907,6 +3028,21 @@
       },
       "hostDuplicates": []
     },
+    "npm:@open-mercato/channel-expo@0.11.0": {
+      "status": "drift",
+      "checked": 43,
+      "missing": [],
+      "drift": [
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig",
+        "@open-mercato/ui/backend/injection/useGuardedMutation#useGuardedMutation"
+      ],
+      "declared": {
+        "range": "0.11.0",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "npm:@open-mercato/channel-expo@0.8.0": {
       "status": "drift",
       "checked": 39,
@@ -2962,6 +3098,21 @@
       ],
       "declared": {
         "range": "0.10.1",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@open-mercato/channel-fcm@0.11.0": {
+      "status": "drift",
+      "checked": 45,
+      "missing": [],
+      "drift": [
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig",
+        "@open-mercato/ui/backend/injection/useGuardedMutation#useGuardedMutation"
+      ],
+      "declared": {
+        "range": "0.11.0",
         "kind": "exact-pin",
         "satisfied": false
       },
@@ -3030,6 +3181,50 @@
       ],
       "declared": {
         "range": "0.10.1",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@open-mercato/channel-gmail@0.11.0": {
+      "status": "no-fit",
+      "checked": 80,
+      "missing": [
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/communication_channels/lib/adapter",
+          "symbol": "ApplyInboundSourcesChangeInput",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/communication_channels/lib/adapter",
+          "symbol": "InboundSourceIssue",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/communication_channels/lib/adapter",
+          "symbol": "InboundSourceOption",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/communication_channels/lib/adapter",
+          "symbol": "ListInboundSourcesInput",
+          "kind": "symbol"
+        }
+      ],
+      "drift": [
+        "@open-mercato/core/modules/communication_channels/lib/adapter#ChannelCapabilities",
+        "@open-mercato/core/modules/communication_channels/lib/adapter#ExchangeOAuthCodeResult",
+        "@open-mercato/core/modules/communication_channels/lib/provider-health#makeClientConfigHealthCheck",
+        "@open-mercato/core/modules/communication_channels/lib/use-connect-channel#useConnectChannel",
+        "@open-mercato/shared/lib/logger#createLogger",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig"
+      ],
+      "declared": {
+        "range": "0.11.0",
         "kind": "exact-pin",
         "satisfied": false
       },
@@ -3111,6 +3306,62 @@
       },
       "hostDuplicates": []
     },
+    "npm:@open-mercato/channel-imap@0.11.0": {
+      "status": "no-fit",
+      "checked": 71,
+      "missing": [
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/communication_channels/lib/adapter",
+          "symbol": "ApplyInboundSourcesChangeInput",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/communication_channels/lib/adapter",
+          "symbol": "InboundSourceIssue",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/communication_channels/lib/adapter",
+          "symbol": "InboundSourceOption",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/communication_channels/lib/adapter",
+          "symbol": "InboundSourcesChangePlan",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/communication_channels/lib/adapter",
+          "symbol": "ListInboundSourcesInput",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/communication_channels/lib/adapter",
+          "symbol": "PrepareInboundSourcesChangeInput",
+          "kind": "symbol"
+        }
+      ],
+      "drift": [
+        "@open-mercato/core/modules/communication_channels/lib/adapter#ChannelCapabilities",
+        "@open-mercato/core/modules/communication_channels/lib/adapter#ValidateCredentialsResult",
+        "@open-mercato/shared/lib/logger#createLogger",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig",
+        "@open-mercato/ui/backend/CrudForm#CrudForm",
+        "@open-mercato/ui/backend/injection/useGuardedMutation#useGuardedMutation"
+      ],
+      "declared": {
+        "range": "0.11.0",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "npm:@open-mercato/channel-imap@0.8.0": {
       "status": "drift",
       "checked": 61,
@@ -3179,6 +3430,22 @@
       },
       "hostDuplicates": []
     },
+    "npm:@open-mercato/channel-resend@0.11.0": {
+      "status": "drift",
+      "checked": 35,
+      "missing": [],
+      "drift": [
+        "@open-mercato/core/modules/communication_channels/lib/adapter#ChannelCapabilities",
+        "@open-mercato/shared/lib/logger#createLogger",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig"
+      ],
+      "declared": {
+        "range": "0.11.0",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "npm:@open-mercato/channel-resend@0.8.0": {
       "status": "drift",
       "checked": 31,
@@ -3238,6 +3505,22 @@
       ],
       "declared": {
         "range": "0.10.1",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@open-mercato/channel-ses@0.11.0": {
+      "status": "drift",
+      "checked": 35,
+      "missing": [],
+      "drift": [
+        "@open-mercato/core/modules/communication_channels/lib/adapter#ChannelCapabilities",
+        "@open-mercato/shared/lib/logger#createLogger",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig"
+      ],
+      "declared": {
+        "range": "0.11.0",
         "kind": "exact-pin",
         "satisfied": false
       },
@@ -3326,6 +3609,23 @@
       },
       "hostDuplicates": []
     },
+    "npm:@open-mercato/channel-smtp@0.11.0": {
+      "status": "drift",
+      "checked": 40,
+      "missing": [],
+      "drift": [
+        "@open-mercato/core/modules/communication_channels/lib/adapter#ChannelCapabilities",
+        "@open-mercato/core/modules/communication_channels/lib/adapter#ValidateCredentialsResult",
+        "@open-mercato/shared/lib/logger#createLogger",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig"
+      ],
+      "declared": {
+        "range": "0.11.0",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "npm:@open-mercato/checkout@0.10.0": {
       "status": "no-fit",
       "checked": 184,
@@ -3401,6 +3701,48 @@
       ],
       "declared": {
         "range": "0.10.1",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@open-mercato/checkout@0.11.0": {
+      "status": "no-fit",
+      "checked": 221,
+      "missing": [
+        {
+          "pkg": "@open-mercato/checkout",
+          "subpath": "modules/checkout/i18n/en.json",
+          "symbol": "default",
+          "kind": "symbol"
+        }
+      ],
+      "drift": [
+        "@open-mercato/core/modules/attachments#AttachmentService",
+        "@open-mercato/core/modules/auth/services/rbacService#RbacService",
+        "@open-mercato/shared/lib/commands#CommandRuntimeContext",
+        "@open-mercato/shared/lib/commands/command-bus#CommandBus",
+        "@open-mercato/shared/lib/commands/helpers#setCustomFieldsIfAny",
+        "@open-mercato/shared/lib/commands/types#CommandRuntimeContext",
+        "@open-mercato/shared/lib/crud/errors#CrudHttpError",
+        "@open-mercato/shared/lib/crud/route-mutation-guard#runRouteMutationGuards",
+        "@open-mercato/shared/lib/data/engine#DataEngine",
+        "@open-mercato/shared/lib/di/container#createRequestContainer",
+        "@open-mercato/shared/lib/logger#createLogger",
+        "@open-mercato/shared/lib/search/tokenLookup#SearchTokenDatabase",
+        "@open-mercato/shared/lib/search/tokenLookup#findEntityIdsBySearchTokens",
+        "@open-mercato/shared/modules/entities#CustomFieldDefinition",
+        "@open-mercato/shared/modules/registry#ModuleInfo",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig",
+        "@open-mercato/ui/backend/CrudForm#CrudForm",
+        "@open-mercato/ui/backend/CrudForm#CrudFormGroupComponentProps",
+        "@open-mercato/ui/backend/CrudForm#CrudFormProps",
+        "@open-mercato/ui/backend/injection/InjectionSpot#useInjectionWidgets",
+        "@open-mercato/ui/backend/injection/useGuardedMutation#useGuardedMutation",
+        "@open-mercato/ui/backend/utils/serverErrors#mapCrudServerErrorToFormErrors"
+      ],
+      "declared": {
+        "range": "0.11.0",
         "kind": "exact-pin",
         "satisfied": false
       },
@@ -3498,6 +3840,46 @@
       },
       "hostDuplicates": []
     },
+    "npm:@open-mercato/content@0.11.0": {
+      "status": "no-fit",
+      "checked": 74,
+      "missing": [
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/hostname",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/ui",
+          "subpath": "primitives/dropdown-menu",
+          "symbol": null,
+          "kind": "subpath"
+        }
+      ],
+      "drift": [
+        "@open-mercato/shared/lib/auth/server#getAuthFromCookies",
+        "@open-mercato/shared/lib/commands#CommandBus",
+        "@open-mercato/shared/lib/commands#CommandRuntimeContext",
+        "@open-mercato/shared/lib/crud/errors#CrudHttpError",
+        "@open-mercato/shared/lib/crud/route-mutation-guard#runRouteMutationGuards",
+        "@open-mercato/shared/lib/data/engine#DataEngine",
+        "@open-mercato/shared/lib/di/container#createRequestContainer",
+        "@open-mercato/shared/lib/logger#createLogger",
+        "@open-mercato/shared/modules/registry#ModuleCli",
+        "@open-mercato/shared/modules/registry#ModuleInfo",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig",
+        "@open-mercato/ui/backend/SectionHeader#CollapsibleSection",
+        "@open-mercato/ui/backend/SectionHeader#SectionHeader",
+        "@open-mercato/ui/backend/injection/useGuardedMutation#useGuardedMutation"
+      ],
+      "declared": {
+        "range": "0.11.0",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "npm:@open-mercato/content@0.8.0": {
       "status": "drift",
       "checked": 3,
@@ -3584,6 +3966,48 @@
       },
       "hostDuplicates": []
     },
+    "npm:@open-mercato/documents@0.11.0": {
+      "status": "no-fit",
+      "checked": 164,
+      "missing": [
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/privacy-actor-retention",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/ui",
+          "subpath": "backend/unsavedNavigationGuard",
+          "symbol": null,
+          "kind": "subpath"
+        }
+      ],
+      "drift": [
+        "@open-mercato/core/modules/attachments#AttachmentAccessInput",
+        "@open-mercato/shared/lib/commands#CommandBus",
+        "@open-mercato/shared/lib/commands#CommandRuntimeContext",
+        "@open-mercato/shared/lib/commands/command-interceptor#CommandInterceptor",
+        "@open-mercato/shared/lib/crud/errors#CrudHttpError",
+        "@open-mercato/shared/lib/crud/route-mutation-guard#RouteMutationGuardPassed",
+        "@open-mercato/shared/lib/crud/route-mutation-guard#runRouteMutationGuards",
+        "@open-mercato/shared/lib/data/engine#DataEngine",
+        "@open-mercato/shared/lib/di/container#createRequestContainer",
+        "@open-mercato/shared/lib/logger#createLogger",
+        "@open-mercato/shared/lib/query/types#QueryOptions",
+        "@open-mercato/shared/modules/registry#ModuleInfo",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig",
+        "@open-mercato/ui/backend/RowActions#RowActionItem",
+        "@open-mercato/ui/backend/SectionHeader#SectionHeader",
+        "@open-mercato/ui/backend/injection/useGuardedMutation#useGuardedMutation"
+      ],
+      "declared": {
+        "range": "0.11.0",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "npm:@open-mercato/documents@0.8.0": {
       "status": "drift",
       "checked": 138,
@@ -3664,6 +4088,18 @@
       },
       "hostDuplicates": []
     },
+    "npm:@open-mercato/enterprise@0.11.0": {
+      "status": "ok",
+      "checked": 0,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": "0.11.0",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "npm:@open-mercato/enterprise@0.8.0": {
       "status": "ok",
       "checked": 0,
@@ -3708,6 +4144,23 @@
     "npm:@open-mercato/events@0.10.1": {
       "status": "drift",
       "checked": 25,
+      "missing": [],
+      "drift": [
+        "@open-mercato/queue#Queue",
+        "@open-mercato/shared/lib/db/ssl#getSslConfig",
+        "@open-mercato/shared/lib/logger#createLogger",
+        "@open-mercato/shared/modules/registry#ModuleInfo"
+      ],
+      "declared": {
+        "range": null,
+        "kind": "missing",
+        "satisfied": true
+      },
+      "hostDuplicates": []
+    },
+    "npm:@open-mercato/events@0.11.0": {
+      "status": "drift",
+      "checked": 50,
       "missing": [],
       "drift": [
         "@open-mercato/queue#Queue",
@@ -3835,6 +4288,24 @@
       },
       "hostDuplicates": []
     },
+    "npm:@open-mercato/gateway-autopay@0.11.0": {
+      "status": "drift",
+      "checked": 57,
+      "missing": [],
+      "drift": [
+        "@open-mercato/core/modules/integrations/lib/credentials-service#createCredentialsService",
+        "@open-mercato/shared/lib/di/container#createRequestContainer",
+        "@open-mercato/shared/lib/logger#createLogger",
+        "@open-mercato/shared/modules/registry#ModuleCli",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig"
+      ],
+      "declared": {
+        "range": "0.11.0",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "npm:@open-mercato/gateway-payu@0.4.6-canary-5eb138494e": {
       "status": "drift",
       "checked": 4,
@@ -3894,6 +4365,24 @@
       ],
       "declared": {
         "range": "0.10.1",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@open-mercato/gateway-stripe@0.11.0": {
+      "status": "drift",
+      "checked": 62,
+      "missing": [],
+      "drift": [
+        "@open-mercato/core/modules/integrations/lib/credentials-service#createCredentialsService",
+        "@open-mercato/shared/lib/di/container#createRequestContainer",
+        "@open-mercato/shared/lib/logger#createLogger",
+        "@open-mercato/shared/modules/registry#ModuleCli",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig"
+      ],
+      "declared": {
+        "range": "0.11.0",
         "kind": "exact-pin",
         "satisfied": false
       },
@@ -3973,6 +4462,25 @@
       },
       "hostDuplicates": []
     },
+    "npm:@open-mercato/gateway-tpay@0.11.0": {
+      "status": "drift",
+      "checked": 51,
+      "missing": [],
+      "drift": [
+        "@open-mercato/core/modules/integrations/lib/credentials-service#createCredentialsService",
+        "@open-mercato/shared/lib/crud/errors#CrudHttpError",
+        "@open-mercato/shared/lib/di/container#createRequestContainer",
+        "@open-mercato/shared/lib/logger#createLogger",
+        "@open-mercato/shared/modules/registry#ModuleCli",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig"
+      ],
+      "declared": {
+        "range": "0.11.0",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "npm:@open-mercato/gateway-tpay@0.8.1-develop.7442.1.4c1dbf1f0e": {
       "status": "drift",
       "checked": 31,
@@ -4027,6 +4535,57 @@
       ],
       "declared": {
         "range": "0.10.1",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@open-mercato/onboarding@0.11.0": {
+      "status": "no-fit",
+      "checked": 113,
+      "missing": [
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/auth/lib/consentLogService",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/onboarding",
+          "subpath": "modules/onboarding/lib/optionalLegalServices",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/onboarding",
+          "subpath": "modules/onboarding/lib/provisioning-lease",
+          "symbol": "ONBOARDING_PROCESSING_LOCK_MS",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/auth/userDeletedEvent",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/hostname",
+          "symbol": null,
+          "kind": "subpath"
+        }
+      ],
+      "drift": [
+        "@open-mercato/core/modules/auth/data/entities#User",
+        "@open-mercato/onboarding/modules/onboarding/lib/service#OnboardingService",
+        "@open-mercato/search#SearchIndexer",
+        "@open-mercato/shared/lib/auth/passwordPolicy#formatPasswordRequirements",
+        "@open-mercato/shared/lib/di/container#createRequestContainer",
+        "@open-mercato/shared/lib/logger#createLogger",
+        "@open-mercato/shared/modules/registry#ModuleInfo"
+      ],
+      "declared": {
+        "range": "0.11.0",
         "kind": "exact-pin",
         "satisfied": false
       },
@@ -4217,6 +4776,42 @@
       },
       "hostDuplicates": []
     },
+    "npm:@open-mercato/scheduler@0.11.0": {
+      "status": "no-fit",
+      "checked": 135,
+      "missing": [
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/privacy-actor-retention",
+          "symbol": null,
+          "kind": "subpath"
+        }
+      ],
+      "drift": [
+        "@open-mercato/queue#Queue",
+        "@open-mercato/shared/lib/commands#CommandBus",
+        "@open-mercato/shared/lib/commands#CommandRuntimeContext",
+        "@open-mercato/shared/lib/crud/errors#CrudHttpError",
+        "@open-mercato/shared/lib/data/engine#DataEngine",
+        "@open-mercato/shared/lib/di/container#createRequestContainer",
+        "@open-mercato/shared/lib/logger#createLogger",
+        "@open-mercato/shared/lib/openapi/crud#defaultCreateResponseSchema",
+        "@open-mercato/shared/lib/openapi/crud#defaultOkResponseSchema",
+        "@open-mercato/shared/modules/registry#ModuleCli",
+        "@open-mercato/shared/modules/registry#ModuleInfo",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig",
+        "@open-mercato/ui/backend/CrudForm#CrudCustomFieldRenderProps",
+        "@open-mercato/ui/backend/CrudForm#CrudForm",
+        "@open-mercato/ui/backend/JsonBuilder#JsonBuilder",
+        "@open-mercato/ui/backend/RowActions#RowActionItem"
+      ],
+      "declared": {
+        "range": "0.11.0",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "npm:@open-mercato/scheduler@0.8.0": {
       "status": "drift",
       "checked": 89,
@@ -4339,6 +4934,42 @@
       },
       "hostDuplicates": []
     },
+    "npm:@open-mercato/search@0.11.0": {
+      "status": "drift",
+      "checked": 217,
+      "missing": [],
+      "drift": [
+        "@open-mercato/core/modules/auth/services/rbacService#RbacService",
+        "@open-mercato/core/modules/configs/lib/module-config-service#ModuleConfigService",
+        "@open-mercato/core/modules/query_index/lib/coverage#refreshCoverageSnapshot",
+        "@open-mercato/queue#Queue",
+        "@open-mercato/search#SearchService",
+        "@open-mercato/search/indexer#SearchIndexer",
+        "@open-mercato/search/strategies#FullTextSearchStrategy",
+        "@open-mercato/shared/lib/di/container#createRequestContainer",
+        "@open-mercato/shared/lib/encryption/indexDoc#decryptIndexDocForSearch",
+        "@open-mercato/shared/lib/encryption/kms#KmsService",
+        "@open-mercato/shared/lib/encryption/tenantDataEncryptionService#TenantDataEncryptionService",
+        "@open-mercato/shared/lib/logger#createLogger",
+        "@open-mercato/shared/modules/registry#ModuleCli",
+        "@open-mercato/shared/modules/registry#ModuleInfo",
+        "@open-mercato/shared/modules/search#PresenterEnricherFn",
+        "@open-mercato/shared/modules/search#SearchEntityConfig",
+        "@open-mercato/shared/modules/search#SearchFieldPolicy",
+        "@open-mercato/shared/modules/search#SearchOptions",
+        "@open-mercato/shared/modules/search#SearchResult",
+        "@open-mercato/shared/modules/search#SearchServiceOptions",
+        "@open-mercato/shared/modules/search#SearchStrategy",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig",
+        "@open-mercato/ui/backend/injection/useGuardedMutation#useGuardedMutation"
+      ],
+      "declared": {
+        "range": "0.11.0",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "npm:@open-mercato/search@0.8.0": {
       "status": "drift",
       "checked": 115,
@@ -4443,6 +5074,25 @@
       },
       "hostDuplicates": []
     },
+    "npm:@open-mercato/storage-s3@0.11.0": {
+      "status": "drift",
+      "checked": 61,
+      "missing": [],
+      "drift": [
+        "@open-mercato/core/modules/attachments/lib/drivers#StorageDriver",
+        "@open-mercato/core/modules/integrations/lib/credentials-service#createCredentialsService",
+        "@open-mercato/shared/lib/di/container#createRequestContainer",
+        "@open-mercato/shared/lib/logger#createLogger",
+        "@open-mercato/shared/modules/registry#ModuleCli",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig"
+      ],
+      "declared": {
+        "range": "0.11.0",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "npm:@open-mercato/storage-s3@0.8.0": {
       "status": "drift",
       "checked": 49,
@@ -4530,6 +5180,46 @@
       ],
       "declared": {
         "range": "0.10.1",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@open-mercato/sync-akeneo@0.11.0": {
+      "status": "no-fit",
+      "checked": 115,
+      "missing": [
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/data_sync/lib/sync-run-service",
+          "symbol": "isSyncRunOverlapError",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/cache/tenantContext",
+          "symbol": null,
+          "kind": "subpath"
+        }
+      ],
+      "drift": [
+        "@open-mercato/core/modules/attachments#AttachmentService",
+        "@open-mercato/core/modules/catalog/commands/shared#emitCatalogQueryIndexEvent",
+        "@open-mercato/core/modules/data_sync/lib/adapter#DataSyncAdapter",
+        "@open-mercato/core/modules/data_sync/lib/start-run#startDataSyncRun",
+        "@open-mercato/core/modules/progress/lib/progressService#ProgressServiceContext",
+        "@open-mercato/shared/lib/commands#CommandBus",
+        "@open-mercato/shared/lib/commands#CommandRuntimeContext",
+        "@open-mercato/shared/lib/commands/helpers#setCustomFieldsIfAny",
+        "@open-mercato/shared/lib/data/engine#DataEngine",
+        "@open-mercato/shared/lib/di/container#createRequestContainer",
+        "@open-mercato/shared/lib/logger#createLogger",
+        "@open-mercato/shared/modules/entities#CustomFieldDefinition",
+        "@open-mercato/shared/modules/registry#ModuleCli",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig"
+      ],
+      "declared": {
+        "range": "0.11.0",
         "kind": "exact-pin",
         "satisfied": false
       },
@@ -4644,6 +5334,22 @@
       },
       "hostDuplicates": []
     },
+    "npm:@open-mercato/telemetry@0.11.0": {
+      "status": "drift",
+      "checked": 19,
+      "missing": [],
+      "drift": [
+        "@open-mercato/shared/lib/di/container#createRequestContainer",
+        "@open-mercato/shared/lib/logger#createLogger",
+        "@open-mercato/shared/modules/registry#ModuleInfo"
+      ],
+      "declared": {
+        "range": null,
+        "kind": "missing",
+        "satisfied": true
+      },
+      "hostDuplicates": []
+    },
     "npm:@open-mercato/telemetry@0.8.0": {
       "status": "ok",
       "checked": 0,
@@ -4715,6 +5421,30 @@
       ],
       "declared": {
         "range": "0.10.1",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@open-mercato/tillio@0.11.0": {
+      "status": "drift",
+      "checked": 81,
+      "missing": [],
+      "drift": [
+        "@open-mercato/core/modules/integrations/data/entities#IntegrationState",
+        "@open-mercato/core/modules/progress/lib/progressService#ProgressServiceContext",
+        "@open-mercato/queue#Queue",
+        "@open-mercato/shared/lib/commands#CommandBus",
+        "@open-mercato/shared/lib/commands#CommandRuntimeContext",
+        "@open-mercato/shared/lib/crud/route-mutation-guard#runRouteMutationGuards",
+        "@open-mercato/shared/lib/di/container#createRequestContainer",
+        "@open-mercato/shared/lib/logger#createLogger",
+        "@open-mercato/shared/modules/registry#ModuleCli",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig",
+        "@open-mercato/ui/backend/injection/useGuardedMutation#useGuardedMutation"
+      ],
+      "declared": {
+        "range": "0.11.0",
         "kind": "exact-pin",
         "satisfied": false
       },
@@ -4792,6 +5522,18 @@
       },
       "hostDuplicates": []
     },
+    "npm:@open-mercato/web-research-browser@0.11.0": {
+      "status": "ok",
+      "checked": 0,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": "^0.6.0",
+        "kind": "caret-0x",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "npm:@open-mercato/web-research-browser@0.8.0": {
       "status": "ok",
       "checked": 0,
@@ -4829,6 +5571,18 @@
       "hostDuplicates": []
     },
     "npm:@open-mercato/web-research-exa@0.10.1": {
+      "status": "ok",
+      "checked": 0,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": "^0.6.0",
+        "kind": "caret-0x",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@open-mercato/web-research-exa@0.11.0": {
       "status": "ok",
       "checked": 0,
       "missing": [],
@@ -4888,6 +5642,18 @@
       },
       "hostDuplicates": []
     },
+    "npm:@open-mercato/web-research-firecrawl@0.11.0": {
+      "status": "ok",
+      "checked": 0,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": "^0.6.0",
+        "kind": "caret-0x",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "npm:@open-mercato/web-research-firecrawl@0.8.0": {
       "status": "ok",
       "checked": 0,
@@ -4925,6 +5691,18 @@
       "hostDuplicates": []
     },
     "npm:@open-mercato/web-research-model@0.10.1": {
+      "status": "ok",
+      "checked": 0,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": "^0.6.0",
+        "kind": "caret-0x",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@open-mercato/web-research-model@0.11.0": {
       "status": "ok",
       "checked": 0,
       "missing": [],
@@ -4984,6 +5762,18 @@
       },
       "hostDuplicates": []
     },
+    "npm:@open-mercato/web-research-searxng@0.11.0": {
+      "status": "ok",
+      "checked": 0,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": "^0.6.0",
+        "kind": "caret-0x",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "npm:@open-mercato/web-research-searxng@0.8.0": {
       "status": "ok",
       "checked": 0,
@@ -5021,6 +5811,18 @@
       "hostDuplicates": []
     },
     "npm:@open-mercato/web-research-serp@0.10.1": {
+      "status": "ok",
+      "checked": 0,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": "^0.6.0",
+        "kind": "caret-0x",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@open-mercato/web-research-serp@0.11.0": {
       "status": "ok",
       "checked": 0,
       "missing": [],
@@ -5080,6 +5882,18 @@
       },
       "hostDuplicates": []
     },
+    "npm:@open-mercato/web-research-tavily@0.11.0": {
+      "status": "ok",
+      "checked": 0,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": "^0.6.0",
+        "kind": "caret-0x",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "npm:@open-mercato/web-research-tavily@0.8.0": {
       "status": "ok",
       "checked": 0,
@@ -5117,6 +5931,18 @@
       "hostDuplicates": []
     },
     "npm:@open-mercato/web-research@0.10.1": {
+      "status": "ok",
+      "checked": 0,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": null,
+        "kind": "missing",
+        "satisfied": true
+      },
+      "hostDuplicates": []
+    },
+    "npm:@open-mercato/web-research@0.11.0": {
       "status": "ok",
       "checked": 0,
       "missing": [],
@@ -5201,6 +6027,33 @@
       ],
       "declared": {
         "range": "0.10.1",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@open-mercato/webhooks@0.11.0": {
+      "status": "drift",
+      "checked": 124,
+      "missing": [],
+      "drift": [
+        "@open-mercato/core/modules/auth/services/rbacService#RbacService",
+        "@open-mercato/events/types#SubscriberContext",
+        "@open-mercato/queue#Queue",
+        "@open-mercato/shared/lib/crud/errors#CrudHttpError",
+        "@open-mercato/shared/lib/crud/factory#CrudCtx",
+        "@open-mercato/shared/lib/di/container#createRequestContainer",
+        "@open-mercato/shared/lib/logger#createLogger",
+        "@open-mercato/shared/modules/generators#GeneratorPlugin",
+        "@open-mercato/shared/modules/registry#ModuleInfo",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig",
+        "@open-mercato/ui/backend/CrudForm#CrudCustomFieldRenderProps",
+        "@open-mercato/ui/backend/CrudForm#CrudFieldOption",
+        "@open-mercato/ui/backend/CrudForm#CrudForm",
+        "@open-mercato/ui/backend/JsonBuilder#JsonBuilder"
+      ],
+      "declared": {
+        "range": "0.11.0",
         "kind": "exact-pin",
         "satisfied": false
       },

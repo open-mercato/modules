@@ -1,19 +1,19 @@
 {
   "locator": "npm:@open-mercato/web-research-tavily",
-  "checkedAt": "2026-12-21T04:22:11Z",
+  "checkedAt": "2026-12-22T18:21:19Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@open-mercato/web-research-tavily",
     "distTags": {
-      "latest": "0.10.1",
+      "latest": "0.11.0",
       "develop": "0.11.1-develop.9457.1.7c6230e651"
     },
-    "latestStable": "0.10.1",
-    "previousStable": "0.10.0",
+    "latestStable": "0.11.0",
+    "previousStable": "0.10.1",
     "preview": null,
     "publishedAt": {
-      "0.10.1": "2026-11-25T12:50:24Z",
-      "0.10.0": "2026-11-23T08:33:21Z"
+      "0.11.0": "2026-12-22T16:33:19Z",
+      "0.10.1": "2026-11-25T12:50:24Z"
     },
     "deprecated": null,
     "license": "MIT",
@@ -33,16 +33,16 @@
       "zod": "^4.6.6"
     },
     "installScripts": [],
-    "integrity": "sha512-rPWiYhQ6u02wdY4xVnWCbnON/rZUGY7zfT+eSkD71itHwMEjvuKvbDwQc/hpORZXmnCi+vC4L2tv1TqY+q/YGQ==",
-    "tarball": "https://registry.npmjs.org/@open-mercato/web-research-tavily/-/web-research-tavily-0.10.1.tgz"
+    "integrity": "sha512-+ciplLRsfgb9XwVG/MiZFrhz+91/Syg1buJVwO9kipYv8T/CNgDFKWj7od1UW+HiqtSGCwMpkgvnfKI5PS+w6g==",
+    "tarball": "https://registry.npmjs.org/@open-mercato/web-research-tavily/-/web-research-tavily-0.11.0.tgz"
   },
   "github": {
     "repo": "open-mercato/open-mercato",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-21T04:18:22Z",
+    "pushedAt": "2026-12-22T18:19:27Z",
     "defaultBranch": "main",
-    "stars": 2044,
+    "stars": 2056,
     "license": "MIT",
     "topics": [
       "crm",
@@ -59,6 +59,10 @@
     ],
     "ownerType": "Organization",
     "tags": [
+      {
+        "name": "v0.11.0",
+        "sha": "2aa284a483d41322aabcd0c259113d719f358a52"
+      },
       {
         "name": "green/2026-12-14",
         "sha": "1ef0f616f4865974681e6e283ac1a73af2fb8e1a"
@@ -236,12 +240,12 @@
   "provenance": {
     "status": "verified",
     "sourceRepo": "open-mercato/open-mercato",
-    "commit": "cafc9dec247e197830224e4ee8fd025a2c9171c7",
+    "commit": "2aa284a483d41322aabcd0c259113d719f358a52",
     "workflow": null
   },
   "advisories": [],
   "type": "official",
   "typeReason": "Scope @open-mercato.",
-  "downloads30d": 43950,
+  "downloads30d": 38773,
   "errors": []
 }

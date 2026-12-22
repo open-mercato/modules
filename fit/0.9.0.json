@@ -1,6 +1,6 @@
 {
   "om": "0.9.0",
-  "computedAt": "2026-12-21T18:21:25.508Z",
+  "computedAt": "2026-12-22T18:23:05.928Z",
   "driftAgainst": "0.10.1",
   "cells": {
     "github:TeamEnxoo/enxoo-om-docgen@0.1.2": {
@@ -2322,6 +2322,245 @@
       },
       "hostDuplicates": []
     },
+    "npm:@open-mercato/ai-assistant@0.11.0": {
+      "status": "no-fit",
+      "checked": 200,
+      "missing": [
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/api_keys/services/apiKeyService",
+          "symbol": "SessionApiKeyUnavailableReason",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/api_keys/services/apiKeyService",
+          "symbol": "lookupSessionApiKeyWithSecret",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/api_keys/services/kmsUnavailable",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/api_keys/services/sessionKeyRoles",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/attachments/lib/access-rows",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/attachments/lib/access-types",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/attachments/lib/aiToolAttachmentAccess",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/attachments/lib/parent-entity-access",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/auth/lib/tenantEligibility",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/directory/utils/aiToolScope",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/ai/api-backed-tool",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/ai/api-operation-runner",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/ai/citations",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/ai/decision-model",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/ai/tool-definition",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/ai/tool-types",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/auth/apiKeyVerificationFetch",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/auth/apiKeyVerificationRateLimit",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/bootstrap/next-subpath-resolve-hook",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/cli/parseModuleCliOptions",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/commands/auditCorrelationScope",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/db/accessLogCoreKinds",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/db/declarations",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/db/runtime",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/di/process-registrar",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/di/request-scope",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/di/tryResolve",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/encryption/encryptionUnavailableError",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/i18n/translate",
+          "symbol": "getZodIssueTranslation",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/telemetry/runtime",
+          "symbol": "reportTelemetryError",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/privacy",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/search",
+          "symbol": "SearchViewer",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "security/enabledModulesRegistry",
+          "symbol": "isModuleEnabled",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/ui",
+          "subpath": "ai/imagePolicy",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/ui",
+          "subpath": "ai/parts/CitationsPart",
+          "symbol": null,
+          "kind": "subpath"
+        }
+      ],
+      "drift": [
+        "@open-mercato/core/modules/api_keys/data/entities#ApiKey",
+        "@open-mercato/core/modules/attachments#AttachmentService",
+        "@open-mercato/core/modules/attachments/data/entities#Attachment",
+        "@open-mercato/core/modules/auth/services/rbacService#RbacService",
+        "@open-mercato/core/modules/notifications/lib/notificationService#NotificationService",
+        "@open-mercato/search/service#SearchService",
+        "@open-mercato/search/types#IndexableRecord",
+        "@open-mercato/search/types#SearchEntityConfig",
+        "@open-mercato/shared/lib/encryption/tenantDataEncryptionService#TenantDataEncryptionService",
+        "@open-mercato/shared/lib/ratelimit/service#RateLimiterService",
+        "@open-mercato/shared/modules/notifications/types#NotificationTypeDefinition",
+        "@open-mercato/shared/modules/registry#ModuleCli",
+        "@open-mercato/shared/modules/registry#ModuleInfo",
+        "@open-mercato/shared/modules/search#SearchOptions",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig"
+      ],
+      "declared": {
+        "range": "0.11.0",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "npm:@open-mercato/ai-assistant@0.8.0": {
       "status": "drift",
       "checked": 149,
@@ -2406,6 +2645,42 @@
       },
       "hostDuplicates": []
     },
+    "npm:@open-mercato/carrier-inpost@0.11.0": {
+      "status": "no-fit",
+      "checked": 35,
+      "missing": [
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/integrations/lib/credentials-service",
+          "symbol": "inspectStoredCredentials",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/di/process-registrar",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/privacy",
+          "symbol": null,
+          "kind": "subpath"
+        }
+      ],
+      "drift": [
+        "@open-mercato/core/modules/integrations/lib/credentials-service#createCredentialsService",
+        "@open-mercato/core/modules/shipping_carriers/lib/adapter#ShippingAdapter",
+        "@open-mercato/shared/modules/registry#ModuleInfo",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig"
+      ],
+      "declared": {
+        "range": "0.11.0",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "npm:@open-mercato/carrier-inpost@0.4.6-canary-5eb138494e": {
       "status": "drift",
       "checked": 8,
@@ -2444,6 +2719,33 @@
       ],
       "declared": {
         "range": "0.10.1",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@open-mercato/channel-apns@0.11.0": {
+      "status": "no-fit",
+      "checked": 46,
+      "missing": [
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/di/process-registrar",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/privacy",
+          "symbol": null,
+          "kind": "subpath"
+        }
+      ],
+      "drift": [
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig"
+      ],
+      "declared": {
+        "range": "0.11.0",
         "kind": "exact-pin",
         "satisfied": false
       },
@@ -2539,6 +2841,73 @@
       },
       "hostDuplicates": []
     },
+    "npm:@open-mercato/channel-discord@0.11.0": {
+      "status": "no-fit",
+      "checked": 117,
+      "missing": [
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/communication_channels/lib/channel-credentials",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/integrations/lib/credentials-service",
+          "symbol": "inspectStoredCredentials",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/messages/lib/routeHelpers",
+          "symbol": "resolveMessageReadAccess",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/queue",
+          "subpath": "factory",
+          "symbol": "resolveQueueStrategySetting",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/di/process-registrar",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/messages/compose-payload",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/privacy",
+          "symbol": null,
+          "kind": "subpath"
+        }
+      ],
+      "drift": [
+        "@open-mercato/ai-assistant/modules/ai_assistant/lib/ai-agent-definition#AiAgentDefinition",
+        "@open-mercato/core/modules/communication_channels/lib/adapter#ChannelCapabilities",
+        "@open-mercato/core/modules/communication_channels/lib/adapter#NormalizedAttachment",
+        "@open-mercato/core/modules/communication_channels/lib/adapter#NormalizedInboundMessage",
+        "@open-mercato/core/modules/integrations/lib/credentials-service#createCredentialsService",
+        "@open-mercato/queue#createModuleQueue",
+        "@open-mercato/shared/lib/commands#CommandBus",
+        "@open-mercato/shared/lib/commands#CommandHandler",
+        "@open-mercato/shared/modules/registry#ModuleCli",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig",
+        "@open-mercato/ui/backend/CrudForm#CrudForm"
+      ],
+      "declared": {
+        "range": "0.11.0",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "npm:@open-mercato/channel-discord@0.8.0": {
       "status": "drift",
       "checked": 111,
@@ -2615,6 +2984,33 @@
       },
       "hostDuplicates": []
     },
+    "npm:@open-mercato/channel-expo@0.11.0": {
+      "status": "no-fit",
+      "checked": 40,
+      "missing": [
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/di/process-registrar",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/privacy",
+          "symbol": null,
+          "kind": "subpath"
+        }
+      ],
+      "drift": [
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig"
+      ],
+      "declared": {
+        "range": "0.11.0",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "npm:@open-mercato/channel-expo@0.8.0": {
       "status": "drift",
       "checked": 39,
@@ -2666,6 +3062,33 @@
       ],
       "declared": {
         "range": "0.10.1",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@open-mercato/channel-fcm@0.11.0": {
+      "status": "no-fit",
+      "checked": 42,
+      "missing": [
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/di/process-registrar",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/privacy",
+          "symbol": null,
+          "kind": "subpath"
+        }
+      ],
+      "drift": [
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig"
+      ],
+      "declared": {
+        "range": "0.11.0",
         "kind": "exact-pin",
         "satisfied": false
       },
@@ -2754,6 +3177,84 @@
       ],
       "declared": {
         "range": "0.10.1",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@open-mercato/channel-gmail@0.11.0": {
+      "status": "no-fit",
+      "checked": 74,
+      "missing": [
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/communication_channels/components/OAuthProviderSetupHint",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/communication_channels/lib/adapter",
+          "symbol": "ApplyInboundSourcesChangeInput",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/communication_channels/lib/adapter",
+          "symbol": "InboundSourceIssue",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/communication_channels/lib/adapter",
+          "symbol": "InboundSourceOption",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/communication_channels/lib/adapter",
+          "symbol": "ListInboundSourcesInput",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/communication_channels/lib/email-mime",
+          "symbol": "composeEmailMessage",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/communication_channels/lib/outbound-attachments",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/communication_channels/lib/use-oauth-provider-status",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/di/process-registrar",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/privacy",
+          "symbol": null,
+          "kind": "subpath"
+        }
+      ],
+      "drift": [
+        "@open-mercato/core/modules/communication_channels/lib/adapter#ChannelCapabilities",
+        "@open-mercato/core/modules/communication_channels/lib/adapter#ImportHistoryInput",
+        "@open-mercato/core/modules/communication_channels/lib/adapter#NormalizedInboundMessage",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig"
+      ],
+      "declared": {
+        "range": "0.11.0",
         "kind": "exact-pin",
         "satisfied": false
       },
@@ -2854,6 +3355,85 @@
       },
       "hostDuplicates": []
     },
+    "npm:@open-mercato/channel-imap@0.11.0": {
+      "status": "no-fit",
+      "checked": 64,
+      "missing": [
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/communication_channels/lib/adapter",
+          "symbol": "ApplyInboundSourcesChangeInput",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/communication_channels/lib/adapter",
+          "symbol": "InboundSourceIssue",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/communication_channels/lib/adapter",
+          "symbol": "InboundSourceOption",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/communication_channels/lib/adapter",
+          "symbol": "InboundSourcesChangePlan",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/communication_channels/lib/adapter",
+          "symbol": "ListInboundSourcesInput",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/communication_channels/lib/adapter",
+          "symbol": "PrepareInboundSourcesChangeInput",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/communication_channels/lib/outbound-attachments",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/di/process-registrar",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/host-pinning",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/privacy",
+          "symbol": null,
+          "kind": "subpath"
+        }
+      ],
+      "drift": [
+        "@open-mercato/core/modules/communication_channels/lib/adapter#ChannelCapabilities",
+        "@open-mercato/core/modules/communication_channels/lib/adapter#ImportHistoryInput",
+        "@open-mercato/core/modules/communication_channels/lib/adapter#NormalizedInboundMessage",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig",
+        "@open-mercato/ui/backend/CrudForm#CrudForm"
+      ],
+      "declared": {
+        "range": "0.11.0",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "npm:@open-mercato/channel-imap@0.8.0": {
       "status": "drift",
       "checked": 61,
@@ -2920,6 +3500,35 @@
       },
       "hostDuplicates": []
     },
+    "npm:@open-mercato/channel-resend@0.11.0": {
+      "status": "no-fit",
+      "checked": 32,
+      "missing": [
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/di/process-registrar",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/privacy",
+          "symbol": null,
+          "kind": "subpath"
+        }
+      ],
+      "drift": [
+        "@open-mercato/core/modules/communication_channels/lib/adapter#ChannelCapabilities",
+        "@open-mercato/core/modules/communication_channels/lib/adapter#NormalizedInboundMessage",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig"
+      ],
+      "declared": {
+        "range": "0.11.0",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "npm:@open-mercato/channel-resend@0.8.0": {
       "status": "drift",
       "checked": 31,
@@ -2979,6 +3588,35 @@
       ],
       "declared": {
         "range": "0.10.1",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@open-mercato/channel-ses@0.11.0": {
+      "status": "no-fit",
+      "checked": 32,
+      "missing": [
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/di/process-registrar",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/privacy",
+          "symbol": null,
+          "kind": "subpath"
+        }
+      ],
+      "drift": [
+        "@open-mercato/core/modules/communication_channels/lib/adapter#ChannelCapabilities",
+        "@open-mercato/core/modules/communication_channels/lib/adapter#NormalizedInboundMessage",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig"
+      ],
+      "declared": {
+        "range": "0.11.0",
         "kind": "exact-pin",
         "satisfied": false
       },
@@ -3080,6 +3718,41 @@
       ],
       "declared": {
         "range": "0.10.1-develop.7749.1.ea3edf75e3",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@open-mercato/channel-smtp@0.11.0": {
+      "status": "no-fit",
+      "checked": 35,
+      "missing": [
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/di/process-registrar",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/host-pinning",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/privacy",
+          "symbol": null,
+          "kind": "subpath"
+        }
+      ],
+      "drift": [
+        "@open-mercato/core/modules/communication_channels/lib/adapter#ChannelCapabilities",
+        "@open-mercato/core/modules/communication_channels/lib/adapter#NormalizedInboundMessage",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig"
+      ],
+      "declared": {
+        "range": "0.11.0",
         "kind": "exact-pin",
         "satisfied": false
       },
@@ -3247,6 +3920,136 @@
       },
       "hostDuplicates": []
     },
+    "npm:@open-mercato/checkout@0.11.0": {
+      "status": "no-fit",
+      "checked": 185,
+      "missing": [
+        {
+          "pkg": "@open-mercato/checkout",
+          "subpath": "modules/checkout/i18n/en.json",
+          "symbol": "default",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/directory/utils/organizationScope",
+          "symbol": "resolveAuthorizedOrganizationIdForRequest",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/queue",
+          "subpath": "factory",
+          "symbol": "resolveQueueStrategySetting",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/currencyPrecision",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/db/exactDecimalType",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/decimal",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/di/process-registrar",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/number",
+          "symbol": "formatLocaleDecimalInput",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/number",
+          "symbol": "formatLocaleNumberInput",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/number",
+          "symbol": "parseLocaleDecimal",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/ratelimit/config",
+          "symbol": "readRateLimitEnabled",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/search/tokenKey",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/telemetry/runtime",
+          "symbol": "reportTelemetryError",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/payment_gateways/types",
+          "symbol": "PaymentGatewayPayerField",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/privacy",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/ui",
+          "subpath": "backend/hooks/useUrlSearchState",
+          "symbol": null,
+          "kind": "subpath"
+        }
+      ],
+      "drift": [
+        "@open-mercato/core/modules/attachments#AttachmentService",
+        "@open-mercato/core/modules/auth/services/rbacService#RbacService",
+        "@open-mercato/core/modules/payment_gateways/data/entities#GatewayTransaction",
+        "@open-mercato/queue#createQueue",
+        "@open-mercato/shared/lib/commands#CommandHandler",
+        "@open-mercato/shared/lib/commands#CommandRuntimeContext",
+        "@open-mercato/shared/lib/commands/command-bus#CommandBus",
+        "@open-mercato/shared/lib/commands/types#CommandRuntimeContext",
+        "@open-mercato/shared/lib/data/engine#DataEngine",
+        "@open-mercato/shared/lib/ratelimit/service#RateLimiterService",
+        "@open-mercato/shared/lib/ratelimit/types#RateLimitConfig",
+        "@open-mercato/shared/modules/notifications/types#NotificationTypeDefinition",
+        "@open-mercato/shared/modules/registry#ModuleInfo",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig",
+        "@open-mercato/ui/backend/CrudForm#CrudForm",
+        "@open-mercato/ui/backend/CrudForm#CrudFormGroupComponentProps",
+        "@open-mercato/ui/backend/CrudForm#CrudFormProps",
+        "@open-mercato/ui/backend/injection/InjectionSpot#useInjectionSpotEvents",
+        "@open-mercato/ui/backend/inputs#ComboboxInput",
+        "@open-mercato/ui/utils/format#formatCurrency"
+      ],
+      "declared": {
+        "range": "0.11.0",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "npm:@open-mercato/checkout@0.8.0": {
       "status": "drift",
       "checked": 156,
@@ -3330,6 +4133,69 @@
       ],
       "declared": {
         "range": "0.10.1",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@open-mercato/content@0.11.0": {
+      "status": "no-fit",
+      "checked": 70,
+      "missing": [
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/cli/parseModuleCliOptions",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/di/process-registrar",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/hostname",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/i18n/translate",
+          "symbol": "getZodIssueTranslation",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/telemetry/runtime",
+          "symbol": "reportTelemetryError",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/privacy",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/ui",
+          "subpath": "primitives/dropdown-menu",
+          "symbol": null,
+          "kind": "subpath"
+        }
+      ],
+      "drift": [
+        "@open-mercato/shared/lib/commands#CommandBus",
+        "@open-mercato/shared/lib/commands#CommandHandler",
+        "@open-mercato/shared/lib/commands#CommandRuntimeContext",
+        "@open-mercato/shared/lib/data/engine#DataEngine",
+        "@open-mercato/shared/modules/registry#ModuleCli",
+        "@open-mercato/shared/modules/registry#ModuleInfo",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig"
+      ],
+      "declared": {
+        "range": "0.11.0",
         "kind": "exact-pin",
         "satisfied": false
       },
@@ -3457,6 +4323,95 @@
       },
       "hostDuplicates": []
     },
+    "npm:@open-mercato/documents@0.11.0": {
+      "status": "no-fit",
+      "checked": 144,
+      "missing": [
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/attachments",
+          "symbol": "AttachmentAccessInput",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/attachments",
+          "symbol": "AttachmentAccessResolver",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/attachments",
+          "symbol": "ProtectedAttachmentTarget",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/attachments/lib/storageErrors",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/documents",
+          "subpath": "modules/documents/lib/constants",
+          "symbol": "DOCUMENTS_REALTIME_SETUP_GUIDE_URL",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/di/process-registrar",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/privacy",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/privacy-actor-retention",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/ui",
+          "subpath": "backend/hooks/useUrlSearchState",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/ui",
+          "subpath": "backend/unsavedNavigationGuard",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/ui",
+          "subpath": "theme/ContentSecurityPolicyProvider",
+          "symbol": null,
+          "kind": "subpath"
+        }
+      ],
+      "drift": [
+        "@open-mercato/shared/lib/commands#CommandBus",
+        "@open-mercato/shared/lib/commands#CommandHandler",
+        "@open-mercato/shared/lib/commands#CommandRuntimeContext",
+        "@open-mercato/shared/lib/commands/command-interceptor#CommandInterceptorContext",
+        "@open-mercato/shared/lib/data/engine#DataEngine",
+        "@open-mercato/shared/lib/query/types#QueryOptions",
+        "@open-mercato/shared/modules/notifications/types#NotificationTypeDefinition",
+        "@open-mercato/shared/modules/registry#ModuleInfo",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig"
+      ],
+      "declared": {
+        "range": "0.11.0",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "npm:@open-mercato/documents@0.8.0": {
       "status": "drift",
       "checked": 138,
@@ -3520,6 +4475,18 @@
       "drift": [],
       "declared": {
         "range": "0.10.1",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@open-mercato/enterprise@0.11.0": {
+      "status": "ok",
+      "checked": 0,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": "0.11.0",
         "kind": "exact-pin",
         "satisfied": false
       },
@@ -3592,6 +4559,118 @@
         "satisfied": true
       },
       "hostDuplicates": []
+    },
+    "npm:@open-mercato/events@0.11.0": {
+      "status": "no-fit",
+      "checked": 32,
+      "missing": [
+        {
+          "pkg": "@open-mercato/queue",
+          "subpath": "bullmqOptions",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/queue",
+          "subpath": "driver",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/queue",
+          "subpath": "driver-runtime",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/queue",
+          "subpath": "factory",
+          "symbol": "createRoutedQueueProducer",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/queue",
+          "subpath": "factory",
+          "symbol": "getQueueRedisConnectionOptions",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/queue",
+          "subpath": "factory",
+          "symbol": "resolveQueueStrategySetting",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/db/declarations",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/db/pool-instrumentation",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/db/runtime",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/di/scopedContainer",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/runtime/deferred-shutdown",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/sse/connectionBounds",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/telemetry/runtime",
+          "symbol": "reportTelemetryError",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/events",
+          "symbol": "getDeclaredEvent",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/privacy",
+          "symbol": null,
+          "kind": "subpath"
+        }
+      ],
+      "drift": [
+        "@open-mercato/queue#createQueue",
+        "@open-mercato/shared/modules/registry#ModuleInfo"
+      ],
+      "declared": {
+        "range": null,
+        "kind": "missing",
+        "satisfied": true
+      },
+      "hostDuplicates": [
+        {
+          "name": "zod",
+          "moduleRange": "^4.6.6",
+          "appVersion": "4.4.3"
+        }
+      ]
     },
     "npm:@open-mercato/events@0.8.0": {
       "status": "drift",
@@ -3754,6 +4833,70 @@
       },
       "hostDuplicates": []
     },
+    "npm:@open-mercato/gateway-autopay@0.11.0": {
+      "status": "no-fit",
+      "checked": 45,
+      "missing": [
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/integrations/lib/credentials-service",
+          "symbol": "inspectStoredCredentials",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/cli/parseModuleCliOptions",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/decimal",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/di/process-registrar",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/encryption/encryptionUnavailableError",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/privacy",
+          "symbol": null,
+          "kind": "subpath"
+        }
+      ],
+      "drift": [
+        "@open-mercato/core/modules/integrations/lib/credentials-service#createCredentialsService",
+        "@open-mercato/core/modules/payment_gateways/data/entities#GatewayTransaction",
+        "@open-mercato/shared/lib/ratelimit/service#RateLimiterService",
+        "@open-mercato/shared/modules/payment_gateways/types#CaptureInput",
+        "@open-mercato/shared/modules/payment_gateways/types#CaptureResult",
+        "@open-mercato/shared/modules/payment_gateways/types#CreateSessionInput",
+        "@open-mercato/shared/modules/payment_gateways/types#GatewayAdapter",
+        "@open-mercato/shared/modules/payment_gateways/types#GatewayPaymentStatus",
+        "@open-mercato/shared/modules/payment_gateways/types#RefundInput",
+        "@open-mercato/shared/modules/payment_gateways/types#RefundResult",
+        "@open-mercato/shared/modules/payment_gateways/types#VerifyWebhookInput",
+        "@open-mercato/shared/modules/payment_gateways/types#WebhookEvent",
+        "@open-mercato/shared/modules/registry#ModuleCli",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig"
+      ],
+      "declared": {
+        "range": "0.11.0",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "npm:@open-mercato/gateway-payu@0.4.6-canary-5eb138494e": {
       "status": "drift",
       "checked": 4,
@@ -3855,6 +4998,63 @@
       ],
       "declared": {
         "range": "0.10.1",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@open-mercato/gateway-stripe@0.11.0": {
+      "status": "no-fit",
+      "checked": 53,
+      "missing": [
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/integrations/lib/credentials-service",
+          "symbol": "inspectStoredCredentials",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/cli/parseModuleCliOptions",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/decimal",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/di/process-registrar",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/privacy",
+          "symbol": null,
+          "kind": "subpath"
+        }
+      ],
+      "drift": [
+        "@open-mercato/core/modules/integrations/lib/credentials-service#createCredentialsService",
+        "@open-mercato/shared/modules/payment_gateways/types#CaptureInput",
+        "@open-mercato/shared/modules/payment_gateways/types#CaptureResult",
+        "@open-mercato/shared/modules/payment_gateways/types#CreateSessionInput",
+        "@open-mercato/shared/modules/payment_gateways/types#GatewayAdapter",
+        "@open-mercato/shared/modules/payment_gateways/types#GatewayPaymentStatus",
+        "@open-mercato/shared/modules/payment_gateways/types#RefundInput",
+        "@open-mercato/shared/modules/payment_gateways/types#RefundResult",
+        "@open-mercato/shared/modules/payment_gateways/types#VerifyWebhookInput",
+        "@open-mercato/shared/modules/payment_gateways/types#WebhookEvent",
+        "@open-mercato/shared/modules/payment_gateways/types#registerWebhookHandler",
+        "@open-mercato/shared/modules/registry#ModuleCli",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig"
+      ],
+      "declared": {
+        "range": "0.11.0",
         "kind": "exact-pin",
         "satisfied": false
       },
@@ -4046,6 +5246,97 @@
         }
       ]
     },
+    "npm:@open-mercato/gateway-tpay@0.11.0": {
+      "status": "no-fit",
+      "checked": 42,
+      "missing": [
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/integrations/lib/credentials-service",
+          "symbol": "inspectStoredCredentials",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/cli/parseModuleCliOptions",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/decimal",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/di/process-registrar",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/money",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/payment_gateways/types",
+          "symbol": "WebhookHttpResponse",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/payment_gateways/types",
+          "symbol": "WebhookLocatorContext",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/payment_gateways/types",
+          "symbol": "WebhookResponseOutcome",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/payment_gateways/types",
+          "symbol": "WebhookVerificationUnavailableError",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/privacy",
+          "symbol": null,
+          "kind": "subpath"
+        }
+      ],
+      "drift": [
+        "@open-mercato/core/modules/integrations/lib/credentials-service#createCredentialsService",
+        "@open-mercato/shared/modules/payment_gateways/types#CaptureResult",
+        "@open-mercato/shared/modules/payment_gateways/types#CreateSessionInput",
+        "@open-mercato/shared/modules/payment_gateways/types#GatewayAdapter",
+        "@open-mercato/shared/modules/payment_gateways/types#GatewayPaymentStatus",
+        "@open-mercato/shared/modules/payment_gateways/types#RefundResult",
+        "@open-mercato/shared/modules/payment_gateways/types#VerifyWebhookInput",
+        "@open-mercato/shared/modules/payment_gateways/types#WebhookEvent",
+        "@open-mercato/shared/modules/payment_gateways/types#registerWebhookHandler",
+        "@open-mercato/shared/modules/registry#ModuleCli",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig"
+      ],
+      "declared": {
+        "range": "0.11.0",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": [
+        {
+          "name": "zod",
+          "moduleRange": "^4.6.6",
+          "appVersion": "4.4.3"
+        }
+      ]
+    },
     "npm:@open-mercato/gateway-tpay@0.8.1-develop.7442.1.4c1dbf1f0e": {
       "status": "drift",
       "checked": 31,
@@ -4095,6 +5386,106 @@
       ],
       "declared": {
         "range": "0.10.1",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@open-mercato/onboarding@0.11.0": {
+      "status": "no-fit",
+      "checked": 87,
+      "missing": [
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/auth/lib/consentLogService",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/onboarding",
+          "subpath": "modules/onboarding/lib/optionalLegalServices",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/onboarding",
+          "subpath": "modules/onboarding/lib/provisioning-lease",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/auth/passwordHasher",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/auth/userDeletedEvent",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/db/declarations",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/db/runtime",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/di/process-registrar",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/encryption/encryptionUnavailableError",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/encryption/tenantDataEncryptionService",
+          "symbol": "runWithSealedReadsKept",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/encryption/writeKeyPin",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/hostname",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/telemetry/runtime",
+          "symbol": "reportTelemetryError",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/privacy",
+          "symbol": null,
+          "kind": "subpath"
+        }
+      ],
+      "drift": [
+        "@open-mercato/search#SearchIndexer",
+        "@open-mercato/shared/modules/registry#ModuleInfo"
+      ],
+      "declared": {
+        "range": "0.11.0",
         "kind": "exact-pin",
         "satisfied": false
       },
@@ -4254,6 +5645,132 @@
       ],
       "declared": {
         "range": "0.10.1",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@open-mercato/scheduler@0.11.0": {
+      "status": "no-fit",
+      "checked": 114,
+      "missing": [
+        {
+          "pkg": "@open-mercato/queue",
+          "subpath": "bullmqOptions",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/queue",
+          "subpath": "driver-runtime",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/queue",
+          "subpath": "factory",
+          "symbol": "createRoutedQueueProducer",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/queue",
+          "subpath": "factory",
+          "symbol": "getQueueRedisConnectionOptions",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/queue",
+          "subpath": "factory",
+          "symbol": "resolveQueueRedisConnection",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/queue",
+          "subpath": "factory",
+          "symbol": "resolveQueueStrategySetting",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/auth/installationSuperAdmin",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/db/declarations",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/db/runtime",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/di/process-registrar",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/di/request-scope",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/runtime/worker-gate",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/telemetry/runtime",
+          "symbol": "reportTelemetryError",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/privacy",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/privacy-actor-retention",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/upgrade-actions",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/ui",
+          "subpath": "backend/hooks/useUrlSearchState",
+          "symbol": null,
+          "kind": "subpath"
+        }
+      ],
+      "drift": [
+        "@open-mercato/queue#createQueue",
+        "@open-mercato/shared/lib/commands#CommandBus",
+        "@open-mercato/shared/lib/commands#CommandHandler",
+        "@open-mercato/shared/lib/commands#CommandRuntimeContext",
+        "@open-mercato/shared/lib/data/engine#DataEngine",
+        "@open-mercato/shared/modules/registry#ModuleCli",
+        "@open-mercato/shared/modules/registry#ModuleInfo",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig",
+        "@open-mercato/ui/backend/CrudForm#CrudForm",
+        "@open-mercato/ui/backend/inputs/ComboboxInput#ComboboxInput"
+      ],
+      "declared": {
+        "range": "0.11.0",
         "kind": "exact-pin",
         "satisfied": false
       },
@@ -4465,6 +5982,300 @@
         }
       ]
     },
+    "npm:@open-mercato/search@0.11.0": {
+      "status": "no-fit",
+      "checked": 166,
+      "missing": [
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/directory/utils/organizationScope",
+          "symbol": "resolveFeatureScopedOrganizationIds",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/entities/lib/addressCustomFieldPolicy",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/query_index/lib/reindexer",
+          "symbol": "isTenantlessReindexTarget",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/query_index/lib/search-scope",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/queue",
+          "subpath": "factory",
+          "symbol": "getQueueRedisConnectionOptions",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/queue",
+          "subpath": "factory",
+          "symbol": "resolveQueueStrategySetting",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/access/aiTool",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/access/subject",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/access/terms",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/access/types",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/cli/parseModuleCliOptions",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/crud/http-error-response",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/crud/optimistic-lock-headers",
+          "symbol": "OPTIMISTIC_LOCK_NOT_YET_SAVED_VERSION",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/db/advisoryLock",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/db/declarations",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/db/pool-instrumentation",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/db/read-routing",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/db/recordScope",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/db/runtime",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/di/process-registrar",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/di/request-scope",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/di/tryResolve",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/encryption/encryptionUnavailableError",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/encryption/readGate",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/encryption/serviceKeys",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/query/overlap",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/runtime/deferred-shutdown",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/search/fieldPolicy",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/search/partialMatch",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/search/tokenKey",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/search/tokenProvider",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/telemetry/runtime",
+          "symbol": "reportTelemetryError",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/privacy",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/search",
+          "symbol": "PresenterEnricherContext",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/search",
+          "symbol": "SearchAccessHooks",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/search",
+          "symbol": "SearchAccessRestriction",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/search",
+          "symbol": "SearchIndexDocCondition",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/search",
+          "symbol": "SearchIndexDocFilter",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/search",
+          "symbol": "SearchResultVisibilityContext",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/search",
+          "symbol": "SearchViewer",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "security/enabledModulesRegistry",
+          "symbol": "isModuleEnabled",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/ui",
+          "subpath": "backend/injection/useAppEvent",
+          "symbol": "BRIDGE_RECONNECTED_EVENT_ID",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/ui",
+          "subpath": "backend/utils/optimisticLock",
+          "symbol": "buildUpsertOptimisticLockHeader",
+          "kind": "symbol"
+        }
+      ],
+      "drift": [
+        "@open-mercato/core/modules/auth/services/rbacService#RbacService",
+        "@open-mercato/core/modules/query_index/lib/reindexer#ReindexJobResult",
+        "@open-mercato/queue#AsyncQueueOptions",
+        "@open-mercato/queue#createQueue",
+        "@open-mercato/search#SearchService",
+        "@open-mercato/search/indexer#SearchIndexer",
+        "@open-mercato/search/strategies#FullTextSearchStrategy",
+        "@open-mercato/shared/lib/encryption/tenantDataEncryptionService#TenantDataEncryptionService",
+        "@open-mercato/shared/modules/registry#ModuleCli",
+        "@open-mercato/shared/modules/registry#ModuleInfo",
+        "@open-mercato/shared/modules/search#IndexableRecord",
+        "@open-mercato/shared/modules/search#SearchEntityConfig",
+        "@open-mercato/shared/modules/search#SearchOptions",
+        "@open-mercato/shared/modules/search#SearchServiceOptions",
+        "@open-mercato/shared/modules/search#SearchStrategy",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig"
+      ],
+      "declared": {
+        "range": "0.11.0",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": [
+        {
+          "name": "zod",
+          "moduleRange": "^4.6.6",
+          "appVersion": "4.4.3"
+        }
+      ]
+    },
     "npm:@open-mercato/search@0.8.0": {
       "status": "drift",
       "checked": 115,
@@ -4603,6 +6414,79 @@
       },
       "hostDuplicates": []
     },
+    "npm:@open-mercato/storage-s3@0.11.0": {
+      "status": "no-fit",
+      "checked": 55,
+      "missing": [
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/attachments/lib/drivers",
+          "symbol": "AttachmentStorageValidationContext",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/attachments/lib/drivers",
+          "symbol": "StoreFileStreamPayload",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/attachments/lib/drivers",
+          "symbol": "getAttachmentStoragePolicy",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/attachments/lib/drivers",
+          "symbol": "registerStorageDriverValidator",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/integrations/lib/credentials-service",
+          "symbol": "inspectStoredCredentials",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/cli/parseModuleCliOptions",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/di/process-registrar",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/di/request-scope",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/encryption/encryptionUnavailableError",
+          "symbol": null,
+          "kind": "subpath"
+        }
+      ],
+      "drift": [
+        "@open-mercato/core/modules/attachments/lib/drivers#registerExternalStorageDriver",
+        "@open-mercato/core/modules/integrations/lib/credentials-service#createCredentialsService",
+        "@open-mercato/queue#createModuleQueue",
+        "@open-mercato/shared/modules/registry#ModuleCli",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig"
+      ],
+      "declared": {
+        "range": "0.11.0",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "npm:@open-mercato/storage-s3@0.8.0": {
       "status": "drift",
       "checked": 49,
@@ -4702,6 +6586,82 @@
       ],
       "declared": {
         "range": "0.10.1",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@open-mercato/sync-akeneo@0.11.0": {
+      "status": "no-fit",
+      "checked": 109,
+      "missing": [
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/data_sync/lib/sync-run-service",
+          "symbol": "isSyncRunOverlapError",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/integrations/lib/credentials-service",
+          "symbol": "inspectStoredCredentials",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/cache/tenantContext",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/cli/parseModuleCliOptions",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/decimal",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/di/process-registrar",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/privacy",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "security/enabledModulesRegistry",
+          "symbol": "isModuleEnabled",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/ui",
+          "subpath": "backend/injection/useAppEvent",
+          "symbol": "BRIDGE_RECONNECTED_EVENT_ID",
+          "kind": "symbol"
+        }
+      ],
+      "drift": [
+        "@open-mercato/core/modules/attachments#AttachmentService",
+        "@open-mercato/core/modules/attachments/data/entities#Attachment",
+        "@open-mercato/core/modules/catalog/data/entities#CatalogProductPrice",
+        "@open-mercato/shared/lib/commands#CommandBus",
+        "@open-mercato/shared/lib/commands#CommandRuntimeContext",
+        "@open-mercato/shared/lib/data/engine#DataEngine",
+        "@open-mercato/shared/modules/registry#ModuleCli",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig"
+      ],
+      "declared": {
+        "range": "0.11.0",
         "kind": "exact-pin",
         "satisfied": false
       },
@@ -4839,6 +6799,48 @@
       },
       "hostDuplicates": []
     },
+    "npm:@open-mercato/telemetry@0.11.0": {
+      "status": "no-fit",
+      "checked": 18,
+      "missing": [
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/telemetry/runtime",
+          "symbol": "collectTelemetryMetrics",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/telemetry/runtime",
+          "symbol": "recordTelemetryMetric",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/telemetry/runtime",
+          "symbol": "registerTelemetryErrorReporter",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/privacy",
+          "symbol": null,
+          "kind": "subpath"
+        }
+      ],
+      "drift": [
+        "@open-mercato/shared/lib/ratelimit/service#RateLimiterService",
+        "@open-mercato/shared/lib/ratelimit/types#RateLimitConfig",
+        "@open-mercato/shared/lib/telemetry/runtime#TelemetryRuntime",
+        "@open-mercato/shared/modules/registry#ModuleInfo"
+      ],
+      "declared": {
+        "range": null,
+        "kind": "missing",
+        "satisfied": true
+      },
+      "hostDuplicates": []
+    },
     "npm:@open-mercato/telemetry@0.8.0": {
       "status": "ok",
       "checked": 0,
@@ -4920,6 +6922,56 @@
       },
       "hostDuplicates": []
     },
+    "npm:@open-mercato/tillio@0.11.0": {
+      "status": "no-fit",
+      "checked": 75,
+      "missing": [
+        {
+          "pkg": "@open-mercato/core",
+          "subpath": "modules/integrations/lib/credentials-service",
+          "symbol": "inspectStoredCredentials",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/cli/parseModuleCliOptions",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/db/advisoryLock",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/di/process-registrar",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/privacy",
+          "symbol": null,
+          "kind": "subpath"
+        }
+      ],
+      "drift": [
+        "@open-mercato/queue#createModuleQueue",
+        "@open-mercato/shared/lib/commands#CommandBus",
+        "@open-mercato/shared/lib/commands#CommandRuntimeContext",
+        "@open-mercato/shared/modules/registry#ModuleCli",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig",
+        "@open-mercato/ui/primitives/date-range-picker#DateRangePicker"
+      ],
+      "declared": {
+        "range": "0.11.0",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "npm:@open-mercato/tillio@0.8.0": {
       "status": "drift",
       "checked": 72,
@@ -4977,6 +7029,24 @@
       ]
     },
     "npm:@open-mercato/web-research-browser@0.10.1": {
+      "status": "ok",
+      "checked": 0,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": "^0.6.0",
+        "kind": "caret-0x",
+        "satisfied": false
+      },
+      "hostDuplicates": [
+        {
+          "name": "zod",
+          "moduleRange": "^4.6.6",
+          "appVersion": "4.4.3"
+        }
+      ]
+    },
+    "npm:@open-mercato/web-research-browser@0.11.0": {
       "status": "ok",
       "checked": 0,
       "missing": [],
@@ -5054,6 +7124,24 @@
         }
       ]
     },
+    "npm:@open-mercato/web-research-exa@0.11.0": {
+      "status": "ok",
+      "checked": 0,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": "^0.6.0",
+        "kind": "caret-0x",
+        "satisfied": false
+      },
+      "hostDuplicates": [
+        {
+          "name": "zod",
+          "moduleRange": "^4.6.6",
+          "appVersion": "4.4.3"
+        }
+      ]
+    },
     "npm:@open-mercato/web-research-exa@0.8.0": {
       "status": "ok",
       "checked": 0,
@@ -5097,6 +7185,24 @@
       ]
     },
     "npm:@open-mercato/web-research-firecrawl@0.10.1": {
+      "status": "ok",
+      "checked": 0,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": "^0.6.0",
+        "kind": "caret-0x",
+        "satisfied": false
+      },
+      "hostDuplicates": [
+        {
+          "name": "zod",
+          "moduleRange": "^4.6.6",
+          "appVersion": "4.4.3"
+        }
+      ]
+    },
+    "npm:@open-mercato/web-research-firecrawl@0.11.0": {
       "status": "ok",
       "checked": 0,
       "missing": [],
@@ -5174,6 +7280,24 @@
         }
       ]
     },
+    "npm:@open-mercato/web-research-model@0.11.0": {
+      "status": "ok",
+      "checked": 0,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": "^0.6.0",
+        "kind": "caret-0x",
+        "satisfied": false
+      },
+      "hostDuplicates": [
+        {
+          "name": "zod",
+          "moduleRange": "^4.6.6",
+          "appVersion": "4.4.3"
+        }
+      ]
+    },
     "npm:@open-mercato/web-research-model@0.8.0": {
       "status": "ok",
       "checked": 0,
@@ -5217,6 +7341,24 @@
       ]
     },
     "npm:@open-mercato/web-research-searxng@0.10.1": {
+      "status": "ok",
+      "checked": 0,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": "^0.6.0",
+        "kind": "caret-0x",
+        "satisfied": false
+      },
+      "hostDuplicates": [
+        {
+          "name": "zod",
+          "moduleRange": "^4.6.6",
+          "appVersion": "4.4.3"
+        }
+      ]
+    },
+    "npm:@open-mercato/web-research-searxng@0.11.0": {
       "status": "ok",
       "checked": 0,
       "missing": [],
@@ -5294,6 +7436,24 @@
         }
       ]
     },
+    "npm:@open-mercato/web-research-serp@0.11.0": {
+      "status": "ok",
+      "checked": 0,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": "^0.6.0",
+        "kind": "caret-0x",
+        "satisfied": false
+      },
+      "hostDuplicates": [
+        {
+          "name": "zod",
+          "moduleRange": "^4.6.6",
+          "appVersion": "4.4.3"
+        }
+      ]
+    },
     "npm:@open-mercato/web-research-serp@0.8.0": {
       "status": "ok",
       "checked": 0,
@@ -5354,6 +7514,24 @@
         }
       ]
     },
+    "npm:@open-mercato/web-research-tavily@0.11.0": {
+      "status": "ok",
+      "checked": 0,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": "^0.6.0",
+        "kind": "caret-0x",
+        "satisfied": false
+      },
+      "hostDuplicates": [
+        {
+          "name": "zod",
+          "moduleRange": "^4.6.6",
+          "appVersion": "4.4.3"
+        }
+      ]
+    },
     "npm:@open-mercato/web-research-tavily@0.8.0": {
       "status": "ok",
       "checked": 0,
@@ -5397,6 +7575,24 @@
       ]
     },
     "npm:@open-mercato/web-research@0.10.1": {
+      "status": "ok",
+      "checked": 0,
+      "missing": [],
+      "drift": [],
+      "declared": {
+        "range": null,
+        "kind": "missing",
+        "satisfied": true
+      },
+      "hostDuplicates": [
+        {
+          "name": "zod",
+          "moduleRange": "^4.6.6",
+          "appVersion": "4.4.3"
+        }
+      ]
+    },
+    "npm:@open-mercato/web-research@0.11.0": {
       "status": "ok",
       "checked": 0,
       "missing": [],
@@ -5475,6 +7671,52 @@
       ],
       "declared": {
         "range": "0.10.1",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@open-mercato/webhooks@0.11.0": {
+      "status": "no-fit",
+      "checked": 121,
+      "missing": [
+        {
+          "pkg": "@open-mercato/queue",
+          "subpath": "factory",
+          "symbol": "resolveQueueStrategySetting",
+          "kind": "symbol"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "lib/di/tryResolve",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/shared",
+          "subpath": "modules/privacy",
+          "symbol": null,
+          "kind": "subpath"
+        },
+        {
+          "pkg": "@open-mercato/ui",
+          "subpath": "backend/hooks/useUrlSearchState",
+          "symbol": null,
+          "kind": "subpath"
+        }
+      ],
+      "drift": [
+        "@open-mercato/core/modules/auth/services/rbacService#RbacService",
+        "@open-mercato/core/modules/notifications/lib/notificationService#NotificationService",
+        "@open-mercato/queue#createModuleQueue",
+        "@open-mercato/shared/lib/ratelimit/service#RateLimiterService",
+        "@open-mercato/shared/modules/notifications/types#NotificationTypeDefinition",
+        "@open-mercato/shared/modules/registry#ModuleInfo",
+        "@open-mercato/shared/modules/setup#ModuleSetupConfig",
+        "@open-mercato/ui/backend/CrudForm#CrudForm"
+      ],
+      "declared": {
+        "range": "0.11.0",
         "kind": "exact-pin",
         "satisfied": false
       },

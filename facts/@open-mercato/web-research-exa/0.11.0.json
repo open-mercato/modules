@@ -1,0 +1,62 @@
+{
+  "factsVersion": 1,
+  "extractor": {
+    "engine": "@open-mercato/cli@0.9.0 extractModuleFacts",
+    "factsContractVersion": 2,
+    "catalog": "om-modules rentgen 5",
+    "durationMs": 3
+  },
+  "package": {
+    "locator": "npm:@open-mercato/web-research-exa",
+    "name": "@open-mercato/web-research-exa",
+    "version": "0.11.0",
+    "integrity": "sha512-mgWeu6Z8vjNbkbj/lTF6LfFc4biYy6QdWq/e2D5WGCudrF708uO2z4cGHWN+PQbMVhlHZKOsETsvYuKn40YMUg==",
+    "source": "npm-tarball",
+    "gitRef": null
+  },
+  "gate": {
+    "installable": false,
+    "needsModuleFlag": false,
+    "reason": "Package has no src/modules and dist/modules pair.",
+    "modules": []
+  },
+  "kind": "provider",
+  "license": {
+    "value": "MIT",
+    "kind": "osi",
+    "mismatch": false,
+    "sources": {
+      "packageJson": "MIT",
+      "licenseFile": null,
+      "moduleInfo": null,
+      "integrationTs": null
+    }
+  },
+  "omPeers": {
+    "@open-mercato/web-research": "^0.6.0"
+  },
+  "dependencies": {
+    "zod": "^4.6.6"
+  },
+  "agentsMd": false,
+  "readmeExcerpt": null,
+  "modules": [],
+  "packageCode": {
+    "env": [],
+    "hosts": [
+      {
+        "host": "api.exa.ai",
+        "src": {
+          "file": "src/adapter.ts",
+          "line": 40
+        },
+        "confidence": "high"
+      }
+    ]
+  },
+  "coverage": {
+    "routesAuthResolved": 1,
+    "integrationTs": "absent"
+  },
+  "diagnostics": []
+}

@@ -1,0 +1,51 @@
+{
+  "factsVersion": 1,
+  "extractor": {
+    "engine": "@open-mercato/cli@0.9.0 extractModuleFacts",
+    "factsContractVersion": 2,
+    "catalog": "om-modules rentgen 5",
+    "durationMs": 22
+  },
+  "package": {
+    "locator": "npm:@open-mercato/web-research",
+    "name": "@open-mercato/web-research",
+    "version": "0.11.0",
+    "integrity": "sha512-gvsiqXb8ed7vM9hjGxLXYVY0m0JpHu0rERG6p86BLdAQP5JMdaHRcebB6dcMD/NnRIB3ylxhOjnrBiAF4egyxA==",
+    "source": "npm-tarball",
+    "gitRef": null
+  },
+  "gate": {
+    "installable": false,
+    "needsModuleFlag": false,
+    "reason": "Package has no src/modules and dist/modules pair.",
+    "modules": []
+  },
+  "kind": "library",
+  "license": {
+    "value": "MIT",
+    "kind": "osi",
+    "mismatch": false,
+    "sources": {
+      "packageJson": "MIT",
+      "licenseFile": null,
+      "moduleInfo": null,
+      "integrationTs": null
+    }
+  },
+  "omPeers": {},
+  "dependencies": {
+    "zod": "^4.6.6"
+  },
+  "agentsMd": true,
+  "readmeExcerpt": null,
+  "modules": [],
+  "packageCode": {
+    "env": [],
+    "hosts": []
+  },
+  "coverage": {
+    "routesAuthResolved": 1,
+    "integrationTs": "absent"
+  },
+  "diagnostics": []
+}

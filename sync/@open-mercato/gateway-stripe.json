@@ -1,21 +1,21 @@
 {
   "locator": "npm:@open-mercato/gateway-stripe",
-  "checkedAt": "2026-12-21T04:22:11Z",
+  "checkedAt": "2026-12-22T18:21:19Z",
   "firstSeenAt": "2026-10-23T02:10:17Z",
   "npm": {
     "name": "@open-mercato/gateway-stripe",
     "distTags": {
       "legacy": "1.0.1",
       "canary": "0.6.8-canary.322.1.0b9d350501",
-      "latest": "0.10.1",
+      "latest": "0.11.0",
       "develop": "0.11.1-develop.9457.1.7c6230e651"
     },
-    "latestStable": "0.10.1",
-    "previousStable": "0.10.0",
+    "latestStable": "0.11.0",
+    "previousStable": "0.10.1",
     "preview": null,
     "publishedAt": {
-      "0.10.1": "2026-11-25T12:49:21Z",
-      "0.10.0": "2026-11-23T08:30:14Z"
+      "0.11.0": "2026-12-22T16:32:32Z",
+      "0.10.1": "2026-11-25T12:49:21Z"
     },
     "deprecated": null,
     "license": "MIT",
@@ -32,29 +32,29 @@
       "react": "^19.0.0",
       "react-is": ">=18.0.0",
       "react-dom": "^19.0.0",
-      "@open-mercato/shared": "0.10.1",
+      "@open-mercato/shared": "0.11.0",
       "@mikro-orm/postgresql": "^7.0.14",
-      "@open-mercato/ai-assistant": "0.10.1"
+      "@open-mercato/ai-assistant": "0.11.0"
     },
     "dependencies": {
       "stripe": "^22.3.1",
-      "@open-mercato/ui": "0.10.1",
+      "@open-mercato/ui": "0.11.0",
       "@stripe/stripe-js": "^9.14.0",
-      "@open-mercato/core": "0.10.1",
-      "@open-mercato/queue": "0.10.1",
+      "@open-mercato/core": "0.11.0",
+      "@open-mercato/queue": "0.11.0",
       "@stripe/react-stripe-js": "^6.8.2"
     },
     "installScripts": [],
-    "integrity": "sha512-kh9AqXKQKiqCOyrfX79zKlIWIwBPcLaPDizmBgejwNSAdL8qSSXdzgZT2/eHFU3Q0WtX9avWA/lrmrMG6gxeDw==",
-    "tarball": "https://registry.npmjs.org/@open-mercato/gateway-stripe/-/gateway-stripe-0.10.1.tgz"
+    "integrity": "sha512-bvnTmWA0QwTHzwrSybjKD62FCMODP5dCPSheKsrht5X7hVmn2XrdM4ajp0kHzNKMIlTBHjTmMl9vETPpE2GEnw==",
+    "tarball": "https://registry.npmjs.org/@open-mercato/gateway-stripe/-/gateway-stripe-0.11.0.tgz"
   },
   "github": {
     "repo": "open-mercato/open-mercato",
     "redirectedFrom": null,
     "archived": false,
-    "pushedAt": "2026-12-21T04:18:22Z",
+    "pushedAt": "2026-12-22T18:19:27Z",
     "defaultBranch": "main",
-    "stars": 2044,
+    "stars": 2056,
     "license": "MIT",
     "topics": [
       "crm",
@@ -71,6 +71,10 @@
     ],
     "ownerType": "Organization",
     "tags": [
+      {
+        "name": "v0.11.0",
+        "sha": "2aa284a483d41322aabcd0c259113d719f358a52"
+      },
       {
         "name": "green/2026-12-14",
         "sha": "1ef0f616f4865974681e6e283ac1a73af2fb8e1a"
@@ -248,13 +252,13 @@
   "provenance": {
     "status": "verified",
     "sourceRepo": "open-mercato/open-mercato",
-    "commit": "cafc9dec247e197830224e4ee8fd025a2c9171c7",
+    "commit": "2aa284a483d41322aabcd0c259113d719f358a52",
     "workflow": null
   },
   "advisories": [],
   "type": "official",
   "typeReason": "Scope @open-mercato.",
-  "downloads30d": 118166,
+  "downloads30d": 114729,
   "errors": [
     "npm: highest stable 1.0.1 is deprecated (\"published by mistake, use 0.4.x\"); latestStable skips deprecated versions"
   ]

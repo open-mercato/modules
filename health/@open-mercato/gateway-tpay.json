@@ -1,7 +1,7 @@
 {
   "locator": "npm:@open-mercato/gateway-tpay",
-  "version": "0.10.1",
-  "computedAt": "2026-12-21T04:23:59Z",
+  "version": "0.11.0",
+  "computedAt": "2026-12-22T18:23:07Z",
   "identity": {
     "type": "official",
     "typeReason": "Scope @open-mercato.",
@@ -14,7 +14,7 @@
     "builtFrom": {
       "status": "verified",
       "repo": "open-mercato/open-mercato",
-      "commit": "cafc9dec247e197830224e4ee8fd025a2c9171c7",
+      "commit": "2aa284a483d41322aabcd0c259113d719f358a52",
       "workflow": null
     },
     "claimed": {
@@ -28,7 +28,7 @@
   "signals": {
     "receipt": {
       "0.10": "verified",
-      "0.9": "harness-red",
+      "0.9": "untested",
       "next": "verified"
     },
     "fit": {
@@ -49,7 +49,7 @@
     },
     "maintenance": {
       "status": "current",
-      "lastRelease": "2026-11-25",
+      "lastRelease": "2026-12-22",
       "catchUpDays": null
     },
     "declaredVsObserved": {
@@ -133,10 +133,10 @@
       "reasons": [
         {
           "code": "NOT_VERIFIED",
-          "text": "Not judged on 0.9: our test app failed on 13 Dec."
+          "text": "No receipt for 0.11.0 on 0.9 yet; the receipt is for 0.10.1 (not judged, 13 Dec)."
         }
       ],
-      "consentText": "Install @open-mercato/gateway-tpay@0.10.1"
+      "consentText": "Install @open-mercato/gateway-tpay@0.11.0"
     },
     "next": {
       "decision": "allow",
@@ -156,7 +156,7 @@
   },
   "evaluated": {
     "0.10": "0.10.1",
-    "0.9": "0.10.1",
+    "0.9": "0.11.0",
     "next": "0.10.1"
   },
   "verdictPreset": "classic"
