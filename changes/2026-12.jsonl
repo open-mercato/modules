@@ -63,3 +63,13 @@
 {"at":"2026-12-23T00:29:00Z","type":"tier-change","locator":"npm:@open-mercato/telemetry","from":"verified","to":"listed"}
 {"at":"2026-12-23T00:29:00Z","type":"tier-change","locator":"npm:@open-mercato/tillio","from":"verified","to":"listed"}
 {"at":"2026-12-23T00:29:00Z","type":"tier-change","locator":"npm:@open-mercato/webhooks","from":"verified","to":"listed"}
+{"at":"2026-12-23T03:18:51Z","type":"tier-change","locator":"npm:@dainamite/billing","from":"listed","to":"verified"}
+{"at":"2026-12-23T03:18:51Z","type":"tier-change","locator":"npm:@dainamite/cpq-billing-connector","from":"listed","to":"verified"}
+{"at":"2026-12-23T03:18:51Z","type":"tier-change","locator":"npm:@dainamite/cpq","from":"listed","to":"verified"}
+{"at":"2026-12-23T03:18:51Z","type":"tier-change","locator":"npm:@fastwhitecat/integration-ksef-direct","from":"listed","to":"verified"}
+{"at":"2026-12-23T03:18:51Z","type":"tier-change","locator":"npm:@fullstackhouse/open-mercato-data-sync-durable","from":"listed","to":"verified"}
+{"at":"2026-12-23T03:18:51Z","type":"tier-change","locator":"npm:@fullstackhouse/open-mercato-durable-work","from":"listed","to":"verified"}
+{"at":"2026-12-23T03:18:51Z","type":"tier-change","locator":"npm:@northbound-run/channel-cloudflare-email","from":"listed","to":"verified"}
+{"at":"2026-12-23T03:18:51Z","type":"tier-change","locator":"npm:@northbound-run/search-cloudflare","from":"listed","to":"verified"}
+{"at":"2026-12-23T03:18:51Z","type":"tier-change","locator":"npm:@northbound-run/sync-google-sheets","from":"listed","to":"verified"}
+{"at":"2026-12-23T03:18:51Z","type":"tier-change","locator":"npm:@northbound-run/sync-shopify","from":"listed","to":"verified"}
