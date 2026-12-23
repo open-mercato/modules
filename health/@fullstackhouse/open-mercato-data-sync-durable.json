@@ -1,7 +1,7 @@
 {
   "locator": "npm:@fullstackhouse/open-mercato-data-sync-durable",
   "version": "0.6.0",
-  "computedAt": "2026-12-21T04:23:59Z",
+  "computedAt": "2026-12-23T00:29:00Z",
   "identity": {
     "type": "community",
     "typeReason": "Repository fullstackhouse/open-mercato-durable returns 404; npm scope @fullstackhouse is listed in policy/community.yml.",
@@ -27,13 +27,13 @@
   },
   "signals": {
     "receipt": {
+      "0.11": "untested",
       "0.10": "verified",
-      "0.9": "harness-red",
       "next": "verified"
     },
     "fit": {
-      "0.10": "ok",
-      "0.9": "ok",
+      "0.11": "ok",
+      "0.10": "drift",
       "next": "drift"
     },
     "anatomy": "partial",
@@ -92,13 +92,13 @@
     },
     {
       "id": "VER-1",
-      "pass": true,
-      "detail": "Receipt on 0.10: verified (0.6.0)."
+      "pass": false,
+      "detail": "Not yet tested in a new app on 0.11."
     },
     {
       "id": "VER-2",
       "pass": true,
-      "detail": "Fits statically on 0.10: ok."
+      "detail": "Fits statically on 0.11: ok."
     },
     {
       "id": "VER-3",
@@ -116,24 +116,10 @@
       "detail": "No repository in the descriptor to compare."
     }
   ],
-  "tier": "verified",
+  "tier": "listed",
   "quality": null,
   "agentPolicy": {
-    "0.10": {
-      "decision": "ask",
-      "reasons": [
-        {
-          "code": "THIRD_PARTY",
-          "text": "Third-party code runs with access to all tenants' data."
-        },
-        {
-          "code": "REPLACES",
-          "text": "Replaces core data_sync. Remove the core registration first."
-        }
-      ],
-      "consentText": "Install @fullstackhouse/open-mercato-data-sync-durable@0.6.0"
-    },
-    "0.9": {
+    "0.11": {
       "decision": "ask",
       "reasons": [
         {
@@ -142,7 +128,21 @@
         },
         {
           "code": "NOT_VERIFIED",
-          "text": "Not judged on 0.9: our test app failed on 13 Dec."
+          "text": "Not yet tested in a new app on 0.11."
+        },
+        {
+          "code": "REPLACES",
+          "text": "Replaces core data_sync. Remove the core registration first."
+        }
+      ],
+      "consentText": "Install @fullstackhouse/open-mercato-data-sync-durable@0.6.0"
+    },
+    "0.10": {
+      "decision": "ask",
+      "reasons": [
+        {
+          "code": "THIRD_PARTY",
+          "text": "Third-party code runs with access to all tenants' data."
         },
         {
           "code": "REPLACES",
@@ -168,13 +168,13 @@
   },
   "state": "active",
   "recommended": {
+    "0.11": null,
     "0.10": "0.6.0",
-    "0.9": "0.6.0",
     "next": "0.6.0"
   },
   "evaluated": {
+    "0.11": "0.6.0",
     "0.10": "0.6.0",
-    "0.9": "0.6.0",
     "next": "0.6.0"
   },
   "verdictPreset": "classic"

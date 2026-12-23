@@ -1,7 +1,7 @@
 {
   "locator": "npm:@dainamite/cpq-billing-connector",
   "version": "6.4.2",
-  "computedAt": "2026-12-22T03:05:34Z",
+  "computedAt": "2026-12-23T00:29:00Z",
   "identity": {
     "type": "3rd-party",
     "typeReason": "Owner dainamite-technologies is not a public member of open-mercato and not in policy/community.yml.",
@@ -27,13 +27,13 @@
   },
   "signals": {
     "receipt": {
+      "0.11": "untested",
       "0.10": "verified",
-      "0.9": "quarantine",
       "next": "verified"
     },
     "fit": {
-      "0.10": "ok",
-      "0.9": "drift",
+      "0.11": "ok",
+      "0.10": "drift",
       "next": "drift"
     },
     "anatomy": "full",
@@ -53,7 +53,7 @@
     "declaredVsObserved": {
       "status": "mismatch",
       "notes": [
-        "Built for 0.9, 0.10; verified on 0.10, next."
+        "Built for 0.10; verified on 0.10, next."
       ]
     }
   },
@@ -90,13 +90,13 @@
     },
     {
       "id": "VER-1",
-      "pass": true,
-      "detail": "Receipt on 0.10: verified (6.4.1)."
+      "pass": false,
+      "detail": "Not yet tested in a new app on 0.11."
     },
     {
       "id": "VER-2",
       "pass": true,
-      "detail": "Fits statically on 0.10: ok."
+      "detail": "Fits statically on 0.11: ok."
     },
     {
       "id": "VER-3",
@@ -114,20 +114,10 @@
       "detail": "Tarball repository.url matches the descriptor."
     }
   ],
-  "tier": "verified",
+  "tier": "listed",
   "quality": null,
   "agentPolicy": {
-    "0.10": {
-      "decision": "ask",
-      "reasons": [
-        {
-          "code": "THIRD_PARTY",
-          "text": "Third-party code runs with access to all tenants' data."
-        }
-      ],
-      "consentText": "Install @dainamite/cpq-billing-connector@6.4.1"
-    },
-    "0.9": {
+    "0.11": {
       "decision": "ask",
       "reasons": [
         {
@@ -136,7 +126,17 @@
         },
         {
           "code": "NOT_VERIFIED",
-          "text": "Not yet tested in a new app on 0.9. In isolation (empty preset): in the age gate on 20 Dec."
+          "text": "Not yet tested in a new app on 0.11."
+        }
+      ],
+      "consentText": "Install @dainamite/cpq-billing-connector@6.4.1"
+    },
+    "0.10": {
+      "decision": "ask",
+      "reasons": [
+        {
+          "code": "THIRD_PARTY",
+          "text": "Third-party code runs with access to all tenants' data."
         }
       ],
       "consentText": "Install @dainamite/cpq-billing-connector@6.4.1"
@@ -154,13 +154,13 @@
   },
   "state": "active",
   "recommended": {
+    "0.11": null,
     "0.10": "6.4.1",
-    "0.9": null,
     "next": "6.4.1"
   },
   "evaluated": {
+    "0.11": "6.4.1",
     "0.10": "6.4.1",
-    "0.9": "6.4.1",
     "next": "6.4.1"
   },
   "verdictPreset": "classic"

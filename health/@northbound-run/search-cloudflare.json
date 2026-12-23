@@ -1,7 +1,7 @@
 {
   "locator": "npm:@northbound-run/search-cloudflare",
   "version": "0.1.1",
-  "computedAt": "2026-12-21T04:23:59Z",
+  "computedAt": "2026-12-23T00:29:00Z",
   "identity": {
     "type": "3rd-party",
     "typeReason": "Owner Northbound-Run is not a public member of open-mercato and not in policy/community.yml.",
@@ -27,13 +27,13 @@
   },
   "signals": {
     "receipt": {
+      "0.11": "untested",
       "0.10": "verified",
-      "0.9": "harness-red",
       "next": "verified"
     },
     "fit": {
-      "0.10": "ok",
-      "0.9": "drift",
+      "0.11": "ok",
+      "0.10": "drift",
       "next": "drift"
     },
     "anatomy": "partial",
@@ -90,13 +90,13 @@
     },
     {
       "id": "VER-1",
-      "pass": true,
-      "detail": "Receipt on 0.10: verified (0.1.1)."
+      "pass": false,
+      "detail": "Not yet tested in a new app on 0.11."
     },
     {
       "id": "VER-2",
       "pass": true,
-      "detail": "Fits statically on 0.10: ok."
+      "detail": "Fits statically on 0.11: ok."
     },
     {
       "id": "VER-3",
@@ -114,20 +114,10 @@
       "detail": "Tarball repository.url matches the descriptor."
     }
   ],
-  "tier": "verified",
+  "tier": "listed",
   "quality": null,
   "agentPolicy": {
-    "0.10": {
-      "decision": "ask",
-      "reasons": [
-        {
-          "code": "THIRD_PARTY",
-          "text": "Third-party code runs with access to all tenants' data."
-        }
-      ],
-      "consentText": "Install @northbound-run/search-cloudflare@0.1.1"
-    },
-    "0.9": {
+    "0.11": {
       "decision": "ask",
       "reasons": [
         {
@@ -136,7 +126,17 @@
         },
         {
           "code": "NOT_VERIFIED",
-          "text": "Not judged on 0.9: our test app failed on 13 Dec."
+          "text": "Not yet tested in a new app on 0.11."
+        }
+      ],
+      "consentText": "Install @northbound-run/search-cloudflare@0.1.1"
+    },
+    "0.10": {
+      "decision": "ask",
+      "reasons": [
+        {
+          "code": "THIRD_PARTY",
+          "text": "Third-party code runs with access to all tenants' data."
         }
       ],
       "consentText": "Install @northbound-run/search-cloudflare@0.1.1"
@@ -154,13 +154,13 @@
   },
   "state": "active",
   "recommended": {
+    "0.11": null,
     "0.10": "0.1.1",
-    "0.9": "0.1.1",
     "next": "0.1.1"
   },
   "evaluated": {
+    "0.11": "0.1.1",
     "0.10": "0.1.1",
-    "0.9": "0.1.1",
     "next": "0.1.1"
   },
   "verdictPreset": "classic"
