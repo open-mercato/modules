@@ -1,0 +1,18 @@
+npm: "@piotrkarwatka/marketing-automation"
+github: pkarw/marketing-automation
+category: marketing-loyalty
+tags: [marketing, automation, email, campaigns, journeys, broadcasts]
+summary: Visual email builder, broadcasts, and event-driven customer journeys built natively on Open Mercato CRM, sales, and catalog data.
+whenToUse: Use when marketers need visual email campaigns, broadcasts, and automated customer journeys inside Open Mercato without external SaaS sync.
+whenNotToUse: Customer messages are email only. Use another tool when you need SMS, WhatsApp or push.
+links:
+  docs: https://github.com/pkarw/marketing-automation#readme
+screenshots:
+  - src: https://raw.githubusercontent.com/pkarw/marketing-automation/main/docs/screenshots/01-email-studio-wysiwyg.png
+    alt: Email Studio with a product email on the canvas, the block palette, and product card settings.
+  - src: https://raw.githubusercontent.com/pkarw/marketing-automation/main/docs/screenshots/07-journey-canvas-2.0.png
+    alt: Welcome journey canvas with an if/else branch and a wait-for-event step.
+  - src: https://raw.githubusercontent.com/pkarw/marketing-automation/main/docs/screenshots/04b-broadcast-wizard-review.png
+    alt: Broadcast review step with pre-flight checks and the email preview before sending.
+  - src: https://raw.githubusercontent.com/pkarw/marketing-automation/main/docs/screenshots/08-journey-stopped-early-results.png
+    alt: Journey results with sends, open rate, click rate, early exits, and the conversion funnel.
