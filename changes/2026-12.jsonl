@@ -73,3 +73,15 @@
 {"at":"2026-12-23T03:18:51Z","type":"tier-change","locator":"npm:@northbound-run/search-cloudflare","from":"listed","to":"verified"}
 {"at":"2026-12-23T03:18:51Z","type":"tier-change","locator":"npm:@northbound-run/sync-google-sheets","from":"listed","to":"verified"}
 {"at":"2026-12-23T03:18:51Z","type":"tier-change","locator":"npm:@northbound-run/sync-shopify","from":"listed","to":"verified"}
+{"at":"2026-12-24T03:03:26Z","type":"receipt-transition","locator":"npm:@open-mercato/carrier-inpost","line":"next","from":"verified","to":"broken","version":"0.11.0"}
+{"at":"2026-12-24T03:03:26Z","type":"receipt-transition","locator":"npm:@open-mercato/gateway-autopay","line":"next","from":"verified","to":"broken","version":"0.11.0"}
+{"at":"2026-12-24T03:03:26Z","type":"receipt-transition","locator":"npm:@open-mercato/gateway-tpay","line":"next","from":"verified","to":"broken","version":"0.11.0"}
+{"at":"2026-12-24T03:16:41Z","type":"tier-change","locator":"npm:@open-mercato/ai-assistant","from":"listed","to":"verified"}
+{"at":"2026-12-24T03:16:41Z","type":"tier-change","locator":"npm:@open-mercato/carrier-inpost","from":"listed","to":"verified"}
+{"at":"2026-12-24T03:16:41Z","type":"tier-change","locator":"npm:@open-mercato/channel-apns","from":"listed","to":"verified"}
+{"at":"2026-12-24T03:16:41Z","type":"tier-change","locator":"npm:@open-mercato/channel-discord","from":"listed","to":"verified"}
+{"at":"2026-12-24T03:16:41Z","type":"tier-change","locator":"npm:@open-mercato/channel-expo","from":"listed","to":"verified"}
+{"at":"2026-12-24T03:16:41Z","type":"tier-change","locator":"npm:@open-mercato/channel-fcm","from":"listed","to":"verified"}
+{"at":"2026-12-24T03:16:41Z","type":"tier-change","locator":"npm:@open-mercato/gateway-autopay","from":"listed","to":"verified"}
+{"at":"2026-12-24T03:16:41Z","type":"tier-change","locator":"npm:@open-mercato/gateway-tpay","from":"listed","to":"verified"}
+{"at":"2026-12-24T03:16:41Z","type":"tier-change","locator":"npm:@open-mercato/storage-s3","from":"listed","to":"verified"}
