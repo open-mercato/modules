@@ -1,7 +1,7 @@
 {
   "locator": "npm:@freighttech/terminal-tracking",
-  "version": "0.7.7",
-  "computedAt": "2026-12-28T04:25:59Z",
+  "version": "0.7.8",
+  "computedAt": "2026-12-28T12:26:12Z",
   "identity": {
     "type": "community",
     "typeReason": "No repository; npm scope @freighttech is listed in policy/community.yml.",
@@ -50,7 +50,7 @@
     },
     "maintenance": {
       "status": "current",
-      "lastRelease": "2026-12-02",
+      "lastRelease": "2026-12-28",
       "catchUpDays": null
     },
     "declaredVsObserved": {
