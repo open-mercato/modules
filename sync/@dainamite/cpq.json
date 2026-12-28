@@ -1,6 +1,6 @@
 {
   "locator": "npm:@dainamite/cpq",
-  "checkedAt": "2026-12-21T18:20:47Z",
+  "checkedAt": "2026-12-28T04:24:04Z",
   "firstSeenAt": "2026-10-23T02:34:30Z",
   "npm": {
     "name": "@dainamite/cpq",
@@ -270,6 +270,6 @@
   "advisories": [],
   "type": "3rd-party",
   "typeReason": "Owner dainamite-technologies is not a public member of open-mercato and not in policy/community.yml.",
-  "downloads30d": 3154,
+  "downloads30d": 3441,
   "errors": []
 }

@@ -9,8 +9,8 @@
   },
   "omVersion": "0.9.0",
   "omLine": "0.9",
-  "linesBehind": 1,
-  "latestStable": "0.10.1",
+  "linesBehind": 2,
+  "latestStable": "0.11.0",
   "engines": {
     "node": ">=24.0.0"
   },
