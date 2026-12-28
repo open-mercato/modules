@@ -101,3 +101,6 @@
 {"at":"2026-12-25T03:12:52Z","type":"tier-change","locator":"npm:@open-mercato/telemetry","from":"listed","to":"verified"}
 {"at":"2026-12-25T03:12:52Z","type":"tier-change","locator":"npm:@open-mercato/tillio","from":"listed","to":"verified"}
 {"at":"2026-12-25T03:12:52Z","type":"tier-change","locator":"npm:@open-mercato/webhooks","from":"listed","to":"verified"}
+{"at":"2026-12-28T03:11:01Z","type":"receipt-transition","locator":"npm:@open-mercato/checkout","line":"next","from":"verified","to":"broken","version":"0.11.1-develop.9457.1.7c6230e651"}
+{"at":"2026-12-28T03:11:01Z","type":"receipt-transition","locator":"npm:@open-mercato/channel-resend","line":"0.10","from":"verified","to":"broken","version":"0.10.1"}
+{"at":"2026-12-28T03:11:01Z","type":"receipt-transition","locator":"npm:@open-mercato/channel-ses","line":"0.10","from":"verified","to":"broken","version":"0.10.1"}

@@ -1,7 +1,7 @@
 {
   "locator": "npm:@open-mercato/checkout",
   "version": "0.11.0",
-  "computedAt": "2026-12-28T03:09:57Z",
+  "computedAt": "2026-12-28T03:22:45Z",
   "identity": {
     "type": "official",
     "typeReason": "Scope @open-mercato.",
@@ -29,7 +29,7 @@
     "receipt": {
       "0.11": "verified",
       "0.10": "verified",
-      "next": "harness-red"
+      "next": "broken"
     },
     "fit": {
       "0.11": "no-fit",
@@ -144,11 +144,11 @@
       ]
     },
     "next": {
-      "decision": "ask",
+      "decision": "refuse",
       "reasons": [
         {
-          "code": "NOT_VERIFIED",
-          "text": "Not judged on next: our test app failed on 28 Dec."
+          "code": "BROKEN",
+          "text": "Broken at smoke on next since 28 Dec."
         },
         {
           "code": "IN_PRESET",
