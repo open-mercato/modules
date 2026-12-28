@@ -1,7 +1,7 @@
 {
   "locator": "npm:@open-mercato/content",
   "version": "0.11.0",
-  "computedAt": "2026-12-25T03:12:52Z",
+  "computedAt": "2026-12-28T03:09:57Z",
   "identity": {
     "type": "official",
     "typeReason": "Scope @open-mercato.",
@@ -29,7 +29,7 @@
     "receipt": {
       "0.11": "verified",
       "0.10": "verified",
-      "next": "verified"
+      "next": "harness-red"
     },
     "fit": {
       "0.11": "ok",
@@ -53,10 +53,8 @@
       "catchUpDays": null
     },
     "declaredVsObserved": {
-      "status": "mismatch",
-      "notes": [
-        "Built for 0.10, 0.11; verified on 0.10, 0.11, next."
-      ]
+      "status": "match",
+      "notes": []
     }
   },
   "rules": [
@@ -146,11 +144,11 @@
       ]
     },
     "next": {
-      "decision": "allow",
+      "decision": "ask",
       "reasons": [
         {
-          "code": "OFFICIAL_VERIFIED",
-          "text": "Official, verified on next."
+          "code": "NOT_VERIFIED",
+          "text": "Not judged on next: our test app failed on 28 Dec."
         },
         {
           "code": "IN_PRESET",
