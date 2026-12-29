@@ -1,7 +1,7 @@
 {
   "locator": "npm:@fastwhitecat/integration-ksef-direct",
   "version": "0.1.8",
-  "computedAt": "2026-12-28T04:25:59Z",
+  "computedAt": "2026-12-29T03:14:27Z",
   "identity": {
     "type": "community",
     "typeReason": "Repository owner FastWhiteCat is the GitHub org of certified partner Fast White Cat (policy/community.yml).",
@@ -29,7 +29,7 @@
     "receipt": {
       "0.11": "verified",
       "0.10": "verified",
-      "next": "harness-red"
+      "next": "verified"
     },
     "fit": {
       "0.11": "ok",
@@ -55,7 +55,7 @@
     "declaredVsObserved": {
       "status": "mismatch",
       "notes": [
-        "Built for no tested line; verified on 0.10, 0.11."
+        "Built for no tested line; verified on 0.10, 0.11, next."
       ]
     }
   },
@@ -145,10 +145,6 @@
         {
           "code": "THIRD_PARTY",
           "text": "Third-party code runs with access to all tenants' data."
-        },
-        {
-          "code": "NOT_VERIFIED",
-          "text": "Not judged on next: our test app failed on 28 Dec."
         }
       ],
       "consentText": "Install @fastwhitecat/integration-ksef-direct@0.1.8"
