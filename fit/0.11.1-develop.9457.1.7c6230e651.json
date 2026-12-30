@@ -1,6 +1,6 @@
 {
   "om": "0.11.1-develop.9457.1.7c6230e651",
-  "computedAt": "2026-12-28T18:22:27.695Z",
+  "computedAt": "2026-12-30T12:24:57.519Z",
   "driftAgainst": "0.11.0",
   "cells": {
     "github:TeamEnxoo/enxoo-om-docgen@0.1.2": {
@@ -517,6 +517,30 @@
       },
       "hostDuplicates": []
     },
+    "npm:@dainamite/billing@2.9.0": {
+      "status": "drift",
+      "checked": 154,
+      "missing": [],
+      "drift": [
+        "@open-mercato/ai-assistant/modules/ai_assistant/lib/types#AiToolDefinition",
+        "@open-mercato/ai-assistant/modules/ai_assistant/lib/types#McpToolContext",
+        "@open-mercato/core/modules/auth/services/rbacService#RbacService",
+        "@open-mercato/shared/lib/commands#CommandBus",
+        "@open-mercato/shared/lib/crud/mutation-guard-registry#bridgeLegacyGuard",
+        "@open-mercato/ui/backend/DataTable#DataTableProps",
+        "@open-mercato/ui/backend/FilterBar#FilterDef",
+        "@open-mercato/ui/backend/FilterOverlay#FilterDef",
+        "@open-mercato/ui/primitives/table#Table",
+        "@open-mercato/ui/primitives/tabs#TabsList",
+        "@open-mercato/ui/primitives/tabs#TabsTrigger"
+      ],
+      "declared": {
+        "range": ">=0.9.0 <0.11.0",
+        "kind": "bounded",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
     "npm:@dainamite/cpq-billing-connector@0.1.1": {
       "status": "drift",
       "checked": 6,
@@ -808,6 +832,23 @@
       "hostDuplicates": []
     },
     "npm:@dainamite/cpq-billing-connector@6.4.2": {
+      "status": "drift",
+      "checked": 53,
+      "missing": [],
+      "drift": [
+        "@open-mercato/ai-assistant/modules/ai_assistant/lib/types#AiToolDefinition",
+        "@open-mercato/shared/lib/commands#CommandBus",
+        "@open-mercato/shared/lib/commands/command-bus#CommandBus",
+        "@open-mercato/shared/lib/crud/route-mutation-guard#runRouteMutationGuards"
+      ],
+      "declared": {
+        "range": ">=0.9.0 <0.11.0",
+        "kind": "bounded",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@dainamite/cpq-billing-connector@6.4.3": {
       "status": "drift",
       "checked": 53,
       "missing": [],
@@ -1133,6 +1174,32 @@
       "hostDuplicates": []
     },
     "npm:@dainamite/cpq@1.13.0": {
+      "status": "drift",
+      "checked": 142,
+      "missing": [],
+      "drift": [
+        "@open-mercato/ai-assistant/modules/ai_assistant/lib/types#AiToolDefinition",
+        "@open-mercato/ai-assistant/modules/ai_assistant/lib/types#McpToolContext",
+        "@open-mercato/core/modules/auth/services/rbacService#RbacService",
+        "@open-mercato/core/modules/sales/data/entities#SalesOrderLine",
+        "@open-mercato/core/modules/sales/data/entities#SalesQuoteLine",
+        "@open-mercato/shared/lib/commands#CommandBus",
+        "@open-mercato/shared/lib/crud/route-mutation-guard#runRouteMutationGuards",
+        "@open-mercato/ui/backend/DataTable#DataTableProps",
+        "@open-mercato/ui/backend/FilterBar#FilterDef",
+        "@open-mercato/ui/backend/FilterOverlay#FilterDef",
+        "@open-mercato/ui/primitives/tabs#TabsContent",
+        "@open-mercato/ui/primitives/tabs#TabsList",
+        "@open-mercato/ui/primitives/tabs#TabsTrigger"
+      ],
+      "declared": {
+        "range": ">=0.9.0 <0.11.0",
+        "kind": "bounded",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@dainamite/cpq@1.14.0": {
       "status": "drift",
       "checked": 142,
       "missing": [],

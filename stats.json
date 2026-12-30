@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-28T18:21:30Z",
+  "at": "2026-12-30T12:24:12Z",
   "entries": {
     "github:Chmarusso/open-mercato-enrichment-treg": {
       "downloads30d": null,
@@ -14,11 +14,11 @@
       "stars": 0
     },
     "npm:@dainamite/billing": {
-      "downloads30d": 3217,
+      "downloads30d": 3616,
       "stars": 2
     },
     "npm:@dainamite/cpq": {
-      "downloads30d": 3477,
+      "downloads30d": 3850,
       "stars": 2
     },
     "npm:@dainamite/cpq-billing-connector": {

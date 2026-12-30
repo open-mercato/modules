@@ -1,7 +1,7 @@
 {
   "locator": "npm:@dainamite/cpq",
-  "version": "1.13.0",
-  "computedAt": "2026-12-28T18:22:29Z",
+  "version": "1.14.0",
+  "computedAt": "2026-12-30T12:24:59Z",
   "identity": {
     "type": "3rd-party",
     "typeReason": "Owner dainamite-technologies is not a public member of open-mercato and not in policy/community.yml.",
@@ -49,7 +49,7 @@
     },
     "maintenance": {
       "status": "current",
-      "lastRelease": "2026-12-28",
+      "lastRelease": "2026-12-30",
       "catchUpDays": null
     },
     "declaredVsObserved": {
