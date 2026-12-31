@@ -1,6 +1,6 @@
 {
   "om": "0.11.1-develop.9457.1.7c6230e651",
-  "computedAt": "2026-12-30T12:24:57.519Z",
+  "computedAt": "2026-12-31T12:24:37.436Z",
   "driftAgainst": "0.11.0",
   "cells": {
     "github:TeamEnxoo/enxoo-om-docgen@0.1.2": {
@@ -1511,6 +1511,21 @@
       "hostDuplicates": []
     },
     "npm:@freighttech/shipment-tracking@0.10.7": {
+      "status": "drift",
+      "checked": 40,
+      "missing": [],
+      "drift": [
+        "@open-mercato/events#EventBus",
+        "@open-mercato/shared/lib/commands#CommandBus"
+      ],
+      "declared": {
+        "range": "0.9.0",
+        "kind": "exact-pin",
+        "satisfied": false
+      },
+      "hostDuplicates": []
+    },
+    "npm:@freighttech/shipment-tracking@0.10.8": {
       "status": "drift",
       "checked": 40,
       "missing": [],
