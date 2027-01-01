@@ -1,7 +1,7 @@
 {
   "locator": "npm:@freighttech/shipment-tracking",
   "version": "0.10.8",
-  "computedAt": "2026-12-31T12:24:39Z",
+  "computedAt": "2027-01-01T03:00:52Z",
   "identity": {
     "type": "community",
     "typeReason": "No repository; npm scope @freighttech is listed in policy/community.yml.",
@@ -27,9 +27,9 @@
   },
   "signals": {
     "receipt": {
-      "0.11": "untested",
+      "0.11": "quarantine",
       "0.10": "untested",
-      "next": "untested"
+      "next": "quarantine"
     },
     "fit": {
       "0.11": "ok",
@@ -133,7 +133,7 @@
         },
         {
           "code": "NOT_VERIFIED",
-          "text": "No receipt for 0.10.8 on 0.11 yet; the receipt is for 0.10.4 (broken at add, 31 Dec)."
+          "text": "Not yet tested in a new app on 0.11. In isolation (empty preset): in the age gate on 1 Jan."
         },
         {
           "code": "ROUTE_COLLISION",
@@ -177,7 +177,7 @@
         },
         {
           "code": "NOT_VERIFIED",
-          "text": "Not yet tested in a new app on next. In isolation (empty preset): 0.10.7 in the age gate on 29 Dec."
+          "text": "Not yet tested in a new app on next. In isolation (empty preset): in the age gate on 1 Jan."
         },
         {
           "code": "ROUTE_COLLISION",
