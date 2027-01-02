@@ -1,7 +1,7 @@
 {
   "locator": "npm:@freighttech/terminal-tracking",
   "version": "0.7.8",
-  "computedAt": "2026-12-28T12:26:12Z",
+  "computedAt": "2027-01-02T12:21:36Z",
   "identity": {
     "type": "community",
     "typeReason": "No repository; npm scope @freighttech is listed in policy/community.yml.",
@@ -27,9 +27,9 @@
   },
   "signals": {
     "receipt": {
-      "0.11": "broken",
-      "0.10": "broken",
-      "next": "broken"
+      "0.11": "quarantine",
+      "0.10": "untested",
+      "next": "quarantine"
     },
     "fit": {
       "0.11": "ok",
@@ -92,7 +92,7 @@
     {
       "id": "VER-1",
       "pass": false,
-      "detail": "Broken at typecheck on 0.11 since 23 Dec."
+      "detail": "Receipt on 0.11: new release in the install age gate on 1 Jan."
     },
     {
       "id": "VER-2",
@@ -119,43 +119,46 @@
   "quality": null,
   "agentPolicy": {
     "0.11": {
-      "decision": "refuse",
+      "decision": "ask",
       "reasons": [
-        {
-          "code": "BROKEN",
-          "text": "Broken at typecheck on 0.11 since 23 Dec."
-        },
         {
           "code": "THIRD_PARTY",
           "text": "Third-party code runs with access to all tenants' data."
+        },
+        {
+          "code": "NOT_VERIFIED",
+          "text": "Not yet tested in a new app on 0.11. In isolation (empty preset): in the age gate on 2 Jan."
         }
-      ]
+      ],
+      "consentText": "Install @freighttech/terminal-tracking@0.7.8"
     },
     "0.10": {
-      "decision": "refuse",
+      "decision": "ask",
       "reasons": [
-        {
-          "code": "BROKEN",
-          "text": "Broken at typecheck on 0.10 since 8 Dec."
-        },
         {
           "code": "THIRD_PARTY",
           "text": "Third-party code runs with access to all tenants' data."
+        },
+        {
+          "code": "NOT_VERIFIED",
+          "text": "No receipt for 0.7.8 on 0.10 yet; the receipt is for 0.7.7 (broken at typecheck, 27 Dec)."
         }
-      ]
+      ],
+      "consentText": "Install @freighttech/terminal-tracking@0.7.8"
     },
     "next": {
-      "decision": "refuse",
+      "decision": "ask",
       "reasons": [
-        {
-          "code": "BROKEN",
-          "text": "Broken at typecheck on next since 8 Dec."
-        },
         {
           "code": "THIRD_PARTY",
           "text": "Third-party code runs with access to all tenants' data."
+        },
+        {
+          "code": "NOT_VERIFIED",
+          "text": "Not yet tested in a new app on next. In isolation (empty preset): in the age gate on 29 Dec."
         }
-      ]
+      ],
+      "consentText": "Install @freighttech/terminal-tracking@0.7.8"
     }
   },
   "state": "active",
@@ -165,9 +168,9 @@
     "next": null
   },
   "evaluated": {
-    "0.11": "0.7.7",
-    "0.10": "0.7.7",
-    "next": "0.7.7"
+    "0.11": "0.7.8",
+    "0.10": "0.7.8",
+    "next": "0.7.8"
   },
   "verdictPreset": "classic"
 }

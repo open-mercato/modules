@@ -1,7 +1,7 @@
 {
   "locator": "npm:@freighttech/shipment-tracking",
   "version": "0.10.8",
-  "computedAt": "2027-01-01T03:00:52Z",
+  "computedAt": "2027-01-02T12:21:36Z",
   "identity": {
     "type": "community",
     "typeReason": "No repository; npm scope @freighttech is listed in policy/community.yml.",
@@ -94,7 +94,7 @@
     {
       "id": "VER-1",
       "pass": false,
-      "detail": "No installable version on 0.11."
+      "detail": "Receipt on 0.11: new release in the install age gate on 29 Dec."
     },
     {
       "id": "VER-2",
@@ -121,70 +121,58 @@
   "quality": null,
   "agentPolicy": {
     "0.11": {
-      "decision": "refuse",
+      "decision": "ask",
       "reasons": [
-        {
-          "code": "QUARANTINE",
-          "text": "Installs from 5 Jan (Yarn 5-day age gate)."
-        },
         {
           "code": "THIRD_PARTY",
           "text": "Third-party code runs with access to all tenants' data."
         },
         {
           "code": "NOT_VERIFIED",
-          "text": "Not yet tested in a new app on 0.11. In isolation (empty preset): in the age gate on 1 Jan."
+          "text": "Not yet tested in a new app on 0.11. In isolation (empty preset): 0.10.8 in the age gate on 1 Jan."
         },
         {
           "code": "ROUTE_COLLISION",
           "text": "Static check: the module adds the backend route /backend/webhooks, which a new app already has from the webhooks module (@open-mercato/webhooks)."
         }
       ],
-      "until": "2027-01-05"
+      "consentText": "Install @freighttech/shipment-tracking@0.10.7"
     },
     "0.10": {
-      "decision": "refuse",
+      "decision": "ask",
       "reasons": [
-        {
-          "code": "QUARANTINE",
-          "text": "Installs from 5 Jan (Yarn 5-day age gate)."
-        },
         {
           "code": "THIRD_PARTY",
           "text": "Third-party code runs with access to all tenants' data."
         },
         {
           "code": "NOT_VERIFIED",
-          "text": "No receipt for 0.10.8 on 0.10 yet; the receipt is for 0.10.1 (broken at add, 27 Dec)."
+          "text": "No receipt for 0.10.7 on 0.10 yet; the receipt is for 0.10.1 (broken at add, 27 Dec)."
         },
         {
           "code": "ROUTE_COLLISION",
           "text": "Static check: the module adds the backend route /backend/webhooks, which a new app already has from the webhooks module (@open-mercato/webhooks)."
         }
       ],
-      "until": "2027-01-05"
+      "consentText": "Install @freighttech/shipment-tracking@0.10.7"
     },
     "next": {
-      "decision": "refuse",
+      "decision": "ask",
       "reasons": [
-        {
-          "code": "QUARANTINE",
-          "text": "Installs from 5 Jan (Yarn 5-day age gate)."
-        },
         {
           "code": "THIRD_PARTY",
           "text": "Third-party code runs with access to all tenants' data."
         },
         {
           "code": "NOT_VERIFIED",
-          "text": "Not yet tested in a new app on next. In isolation (empty preset): in the age gate on 1 Jan."
+          "text": "Not yet tested in a new app on next. In isolation (empty preset): 0.10.8 in the age gate on 1 Jan."
         },
         {
           "code": "ROUTE_COLLISION",
           "text": "Static check: the module adds the backend route /backend/webhooks, which a new app already has from the webhooks module (@open-mercato/webhooks)."
         }
       ],
-      "until": "2027-01-05"
+      "consentText": "Install @freighttech/shipment-tracking@0.10.7"
     }
   },
   "state": "active",
@@ -194,9 +182,9 @@
     "next": null
   },
   "evaluated": {
-    "0.11": "0.10.8",
-    "0.10": "0.10.8",
-    "next": "0.10.8"
+    "0.11": "0.10.7",
+    "0.10": "0.10.7",
+    "next": "0.10.7"
   },
   "verdictPreset": "classic"
 }
